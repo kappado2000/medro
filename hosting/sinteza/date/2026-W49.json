@@ -1,0 +1,563 @@
+{
+ "id": "2026-W49",
+ "data": "2026-12-05",
+ "de_la": "2026-11-28",
+ "pana_la": "2026-12-05",
+ "interval": "28 noiembrie – 5 decembrie 2026",
+ "titlu": "Bretisilocin și regula DEA pentru telemedicină; apoi expunerea la îngrijorare, 26 de găuri negre Gaia, London Museum și Kanal",
+ "introducere": "Ediția acoperă 28 noiembrie – 5 decembrie 2026. La psihiatrie: rezultatele de fază 2 pentru bretisilocin, regula definitivă a DEA privind prescrierea la distanță a stimulantelor și un studiu pe șobolani despre receptorul 5-HT2B. Urmează trei studii de psihoterapie, trei de psihologie, trei de medicină, între care cloroquina în Ghana, apoi Gaia și transportul de wallaby-i pe mare, două muzee noi, la Londra și Bruxelles, și patru proiecte de arhitectură. Secțiunea de siguranță a medicamentelor lipsește: în interval nu am găsit o comunicare oficială relevantă pe care s-o pot citi la sursă.",
+ "articole": [
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Bretisilocin: rezultate de fază 2 în depresia majoră, fără placebo; faza 3 e planificată până la final de an",
+   "rezumat": "AbbVie raportează scăderi mari ale scorului MADRS la 24 de ore după prima doză de bretisilocin, un agonist serotoninergic 5-HT2A, dar comparația este nominală și studiul nu are placebo.",
+   "text": "AbbVie a anunțat pe 1 decembrie 2026 rezultatele preliminare ale unui studiu de fază 2 cu bretisilocin, un agonist al receptorului serotoninergic 5-HT2A aflat în investigație, la adulți cu tulburare depresivă majoră moderată sau severă. Studiul a avut două cohorte de monoterapie, cu randomizare între o doză mare și una mică, administrate în două ședințe la interval de două săptămâni. Doza mare a fost de 10 mg, apoi 15 mg; doza mică a fost de 1 mg în prima cohortă și 0,34 mg în a doua. Numărul participanților nu este precizat în relatare.\n\nLa aproximativ 24 de ore după prima doză de 10 mg, scorul MADRS a scăzut cu 18,5 puncte în grupul cu doză mare, față de 11,7 puncte în grupul cu doză mică (P unilateral nominal = 0,037), în prima cohortă. În a doua cohortă, scăderile au fost de 15,5, respectiv 9,8 puncte (P unilateral nominal = 0,023). În ziua 14, grupul cu doză mare din a doua cohortă a avut o scădere de 17,9 puncte, numeric mai mare decât în grupul cu doză mică, dar nesemnificativă statistic. În prima cohortă, scăderea față de valoarea inițială a fost de 20,2 puncte în ziua 99, la 12 săptămâni după a doua doză.\n\nPotrivit articolului, nu au apărut semnale noi de siguranță, iar toate evenimentele adverse apărute în timpul tratamentului au fost ușoare sau moderate. Peste 70% dintre participanți au putut pleca după două ore. Valorile P sunt unilaterale și nominale, fără ajustare pentru comparații multiple, iar grupul cu doză mică a avut răspunsuri mai mari decât se anticipase, ceea ce face dificilă interpretarea diferenței dintre doze.\n\nAbbVie intenționează să înceapă până la sfârșitul lui 2026 un program de fază 3, cu studii controlate cu placebo, pentru un singur curs de tratament în depresia acută, și un studiu de fază 2b cu doze repetate în depresia cronică. Urmează studii de fază 2 în PTSD, anxietate generalizată și tulburarea obsesiv-compulsivă.",
+   "de_ce_conteaza": "Datele vin dintr-un studiu de fază 2 fără placebo, prezentat de sponsor; efectul real față de placebo va fi stabilit abia de studiile de fază 3.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/bretisilocin-for-major-depressive-disorder-phase-2-results-encourage-phase-3-development",
+    "data": "2026-12-01"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Psychiatric Times: rezultate de fază 3 pentru DT-120 (lysergide) în anxietate și depresie, 19 noiembrie 2026",
+     "url": "https://www.psychiatrictimes.com/view/dt-120-in-anxiety-and-depression-phase-3-efficacy-and-safety-findings"
+    },
+    {
+     "titlu": "Psilocibina, un alt agonist al receptorului 5-HT2A (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Psilocibin%C4%83"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/12afb68a2e23bf6626f2cacaeeae2c9e9f69c13a-5376x3584.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a1"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "DEA: stimulantele pot fi prescrise la distanță doar cu înregistrare specială, din 1 ianuarie 2027",
+   "rezumat": "Din 1 ianuarie 2027, medicii americani care prescriu la distanță substanțe controlate pacienților neexaminați personal au nevoie de o înregistrare specială; psihiatria este printre cele șapte specialități eligibile pentru Lista II.",
+   "text": "Agenția americană pentru combaterea drogurilor (DEA) a semnat pe 30 noiembrie 2026 regula definitivă „Special Registrations for Telemedicine and Limited State Telemedicine Registrations”, publicată în Federal Register pe 2 decembrie. Regula intră în vigoare la 1 ianuarie 2027, adică a doua zi după expirarea flexibilităților din perioada COVID-19, prelungite de patru ori. Legea Ryan Haight cere în principiu o evaluare în persoană înainte de prescrierea unei substanțe controlate; înregistrarea specială este una dintre excepțiile limitate.\n\nRegula prevede două niveluri. Înregistrarea pentru prescriere prin telemedicină acoperă substanțele din Listele III–V, între care benzodiazepinele, multe somnifere și buprenorfina. Înregistrarea avansată adaugă Lista II, deci și stimulantele, și este limitată la șapte specialități: psihiatrie, îngrijiri paliative, îngrijiri de tip hospice, îngrijire pe termen lung, pediatrie, neurologie și oncologie; oncologia a fost adăugată în versiunea finală. Asistenții medicali psihiatri și asistenții medicali (PA) pot prescrie substanțe din Lista II dacă au certificare activă în specialitate; fără ea, au nevoie de un acord de practică cu un medic înregistrat.\n\nPentru fiecare stat în care se află pacienții, practicianul trebuie să obțină o înregistrare de stat de la DEA, de 55 de dolari, reînnoită la trei ani, și să păstreze evidența prescripțiilor. Legislația statelor, a prescriptorului și a pacientului, rămâne aplicabilă. Față de propunerea din ianuarie 2025, versiunea finală renunță la plafonul de 50% pentru ponderea telemedicinei în prescripțiile din Lista II, la cerința ca prescriptorul și pacientul să fie în același stat și la înregistrarea separată a platformelor.\n\nDEA preconizează că ferestra de depunere a cererilor se va deschide pe 15 iunie 2027. Cine depune cererea până la 15 august 2027 poate continua să prescrie prin telemedicină cât timp cererea este în curs, ceea ce evită un gol în îngrijire la 1 ianuarie. Articolul amintește că unele prevederi rămase ar putea totuși limita accesul pacienților, în timp ce comentariile publice au ridicat îngrijorări legate de supraprescrierea stimulantelor.",
+   "de_ce_conteaza": "Regula privește direct practica din Statele Unite; pentru medicii din România este un exemplu de echilibru între accesul la tratament la distanță și controlul prescrierii stimulantelor.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/telehealth-stimulant-prescribing-survives-the-deas-final-rule-with-new-hoops-for-psychiatry",
+    "data": "2026-12-02"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Documentul 2026-24421 din Federal Register (regula definitivă)",
+     "url": "https://www.federalregister.gov/d/2026-24421"
+    },
+    {
+     "titlu": "Versiunea din inspecția publică a documentului (PDF)",
+     "url": "https://public-inspection.federalregister.gov/2026-24421.pdf"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/e242747cec72b021e8a49e2757395fa44b700b94-7000x3734.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a2"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "La șobolani, blocarea receptorului 5-HT2B anulează efectul de tip antidepresiv al psilocibinei",
+   "rezumat": "Un studiu pe animale din Praga arată că un antagonist al receptorului 5-HT2B anulează efectul psilocibinei în testul înotului forțat, fără să schimbe răspunsul de tip halucinogen.",
+   "text": "Un studiu publicat în Journal of Psychopharmacology, condus de Lenka Seillier la Universitatea Charles din Praga, a testat pe șobolani masculi Wistar rolul receptorului serotoninergic 5-HT2B în efectele psilocibinei. Animalele au primit, în opt grupuri experimentale, fie placebo, fie RS-127445, un antagonist selectiv al receptorului 5-HT2B, iar după 30 de minute fie ser fiziologic, fie o doză mică de psilocibină. Relatarea PsyPost nu precizează numărul de animale.\n\nEfectul de tip halucinogen a fost măsurat prin numărarea răspunsurilor de scuturare a capului, iar cel de tip antidepresiv prin timpul de imobilitate în testul înotului forțat, la 1 și la 21 de zile după injecție. Psilocibina a crescut clar răspunsurile de scuturare a capului, iar blocantul 5-HT2B nu a modificat acest efect. Psilocibina singură a redus semnificativ imobilitatea în ambele momente. Blocantul a anulat efectul în funcție de doză: la dozele cele mai mari, șobolanii au rămas imobili cât cei care nu primiseră psilocibină.\n\nNici psilocibina, nici blocantul nu au modificat locomoția, greutatea corporală sau temperatura. Autorii concluzionează că efectul de tip antidepresiv pare să depindă de receptorul 5-HT2B, separat de cel responsabil de răspunsul de tip halucinogen; titlul lucrării vorbește despre „abolirea eficacității” prin blocarea 5-HT2B.\n\nLimitele sunt importante: testul înotului forțat este un model animal, nu reproduce depresia umană; s-au folosit doar masculi și o singură doză mică de psilocibină. Legătura propusă în articol cu astrocitele, microglia și repararea structurală a creierului este speculativă și nu a fost testată în acest studiu.",
+   "de_ce_conteaza": "Rezultatul este preclinic și nu spune nimic despre eficacitatea la oameni; el sugerează însă o țintă farmacologică pentru separarea efectului antidepresiv de cel psihedelic.",
+   "loc": "Praga, Cehia",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/psilocybin-s-antidepressant-effects-might-not-require-a-psychedelic-trip/",
+    "data": "2026-12-03"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din Journal of Psychopharmacology (DOI)",
+     "url": "https://doi.org/10.1177/02698811261458349"
+    },
+    {
+     "titlu": "Psilocibina (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Psilocibin%C4%83"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2024/11/psychedelic-psilocybin-mushrooms-1.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a3"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Terapia de cuplu scurtă reduce acomodarea partenerilor la simptomele PTSD, față de psihoeducație",
+   "rezumat": "Într-un studiu randomizat cu 90 de parteneri ai veteranilor cu PTSD, terapia de cuplu scurtă a redus acomodarea legată de furie, spre deosebire de educația pentru familie.",
+   "text": "Partenerii persoanelor cu tulburare de stres posttraumatic (PTSD) se adaptează adesea simptomelor: evită subiecte, își înăbușă propriile opinii pentru a preveni conflictele sau se alătură comportamentelor de evitare. Această acomodare le afectează starea de bine și prezice rezultate mai slabe în terapia individuală centrată pe traumă. Un studiu publicat pe 30 noiembrie 2026 în European Journal of Psychotraumatology a testat dacă terapia cognitiv-comportamentală conjugală (CBCT) în variantă scurtă o reduce.\n\nEchipa condusă de Steffany Fredman (Pennsylvania State University), cu colegi de la centrul național american pentru PTSD, de la VA San Diego, din Denver și din Toronto, a randomizat 90 de parteneri ai veteranilor cu PTSD, în proporție de 81,1% femei, fie la CBCT scurtă, fie la un control activ de psihoeducație pentru familie (PTSD Family Education, PFE). Evaluările au avut loc la început, după tratament și la șase luni.\n\nCBCT scurtă a redus semnificativ acomodarea totală (d = −0,31 după tratament și −0,50 la șase luni) și pe cea legată de furie (d = −0,44, respectiv −0,77). În grupul PFE, scăderile acomodării totale (d = −0,11 și −0,03) și ale celei legate de furie la șase luni (d = −0,18) nu au fost semnificative. La șase luni, acomodarea legată de furie era mai mică în grupul CBCT decât în grupul PFE, după ajustarea pentru valoarea inițială (d = −0,44). Acomodarea legată de anxietate nu a scăzut semnificativ în niciun grup.\n\nAutorii consideră că interacțiunile de cuplu legate de PTSD ar putea necesita abordări de cuplu specifice tulburării, nu doar informare. Din rezumatul consultat nu reies alte limite, de pildă cele ale eșantionului, alcătuit din partenerii veteranilor americani.",
+   "de_ce_conteaza": "Rezultatul susține ideea că implicarea partenerului în terapie trebuie să urmeze un model structurat, nu doar psihoeducația; în rezumat nu apare însă o comparație directă a evoluției simptomelor veteranilor.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "European Journal of Psychotraumatology (prin Europe PMC)",
+    "url": "https://doi.org/10.1080/20008066.2026.2752719",
+    "data": "2026-11-30"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Tulburarea de stres posttraumatic (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Tulburare_de_stres_posttraumatic"
+    },
+    {
+     "titlu": "Înregistrarea PubMed a studiului (PMID 43109404)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43109404/"
+    }
+   ],
+   "imagine": null,
+   "id": "a4"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Mindfulness în schizofrenie în remisiune: câștiguri exploratorii la atenție și latența P300, la 70 de pacienți",
+   "rezumat": "Un studiu randomizat din China, cu opt săptămâni de intervenție, raportează câștiguri exploratorii la atenție și la un indicator electrofiziologic, dar fără efect semnificativ asupra calității vieții.",
+   "text": "Un studiu randomizat, simplu-orb, de la Spitalul Universitar Afiliat Nr. 1 al Universității din Zhengzhou, China, a evaluat o intervenție bazată pe mindfulness (MBI) la 70 de pacienți cu schizofrenie în remisiune. Pacienții au fost repartizați la MBI sau la un grup de control, timp de opt săptămâni, iar măsurătorile au fost făcute la început și în săptămâna 8. Studiul a fost publicat pe 1 decembrie 2026 în International Journal of Methods in Psychiatric Research și înregistrat în registrul chinez de studii clinice (ChiCTR2500106735) în iulie 2025.\n\nRezultatul principal a fost scorul la chestionarul de mindfulness FFMQ (Five-Factor Mindfulness Questionnaire), care a crescut cu β = 16,75 (IC 95%: 7,77–25,73; p < 0,001) în grupul MBI. Rezultatele exploratorii au fost latența P300, un indicator electrofiziologic al vitezei de procesare, care s-a îmbunătățit (β = −63,60; IC 95%: −88,65 până la −38,55; p < 0,001), și performanța la testul de atenție susținută CPT-IP (β = 8,22; IC 95%: 4,00–12,43; p < 0,001).\n\nRecunoașterea emoțiilor faciale și amplitudinea P300 au arătat doar îmbunătățiri nominale, iar scala de calitate a vieții în schizofrenie (SQLS) a avut o tendință nesemnificativă. Analiza de mediere a indicat că schimbarea în recunoașterea emoțiilor a mediat în parte schimbarea calității vieții (efect indirect −6,34; IC 95%: −11,47 până la −2,29).\n\nRezumatul nu descrie natura grupului de control, iar rezultatul principal este un scor de mindfulness, adică măsoară deprinderea intervenției, nu un beneficiu clinic. Câștigurile cognitive sunt exploratorii, pe un eșantion mic și pe opt săptămâni; autorii le prezintă ca promițătoare pentru reabilitarea cognitivă.",
+   "de_ce_conteaza": "Pentru pacienții cu schizofrenie în remisiune, abordările psihologice care vizează cogniția rămân puțin studiate; rezultatul cere replicare cu un control activ și cu urmărire pe termen mai lung.",
+   "loc": "Zhengzhou, China",
+   "sursa": {
+    "nume": "International Journal of Methods in Psychiatric Research (prin Europe PMC)",
+    "url": "https://doi.org/10.1002/mpr.70117",
+    "data": "2026-12-01"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Textul articolului în PubMed Central (PMC13741143)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13741143/"
+    },
+    {
+     "titlu": "Schizofrenia (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Schizofrenie"
+    }
+   ],
+   "imagine": null,
+   "id": "a5"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Meta-analiză: expunerea la îngrijorare reduce moderat îngrijorarea și anxietatea în anxietatea generalizată",
+   "rezumat": "Treisprezece studii incluse într-o meta-analiză a Universității din Sydney arată efecte mici spre moderate (g între −0,28 și −0,33) față de condițiile de control.",
+   "text": "O meta-analiză publicată pe 1 decembrie 2026 în Journal of Affective Disorders, de cercetători de la Școala de Psihologie a Universității din Sydney, a evaluat intervențiile de „expunere la îngrijorare” la adulți cu tulburare de anxietate generalizată sau cu un nivel ridicat al trăsăturii de îngrijorare. Expunerea la îngrijorare înseamnă că pacientul se confruntă în mod deliberat cu scenariile temute, în loc să le evite sau să încerce să le neutralizeze.\n\nProtocolul a fost înregistrat în PROSPERO (CRD42022347062) și a urmat ghidul PRISMA. Au fost căutate șase baze de date, cu 2.551 de studii identificate; din 47 de texte integrale analizate, 13 articole au fost incluse. Analizele au folosit modele cu efecte aleatorii, iar riscul de părtinire a fost evaluat cu instrumentele RoB-2 pentru studiile randomizate și ROBINS-I-V2 pentru cele nerandomizate.\n\nLa finalul intervenției, expunerea la îngrijorare a fost superioară condițiilor de control pentru îngrijorare (g = −0,30), anxietate (g = −0,28) și simptome depresive (g = −0,33), cu efecte între grupuri mici spre moderate. Rezultatele au rămas stabile în analizele de sensibilitate, iar niciun studiu singur nu a determinat efectele asupra îngrijorării sau anxietății. Pentru intoleranța la incertitudine și evitarea cognitivă nu s-au găsit efecte între grupuri.\n\nAutorii propun expunerea la îngrijorare atât ca intervenție de sine stătătoare, cât și ca ingredient activ al terapiei cognitiv-comportamentale. Rezumatul nu indică numărul total de participanți și nici natura condițiilor de control; cele 13 studii includ și lucrări nerandomizate.",
+   "de_ce_conteaza": "Dimensiunile de efect sunt modeste, dar sprijină un ingredient terapeutic clar definit; numărul mic de studii limitează concluziile.",
+   "loc": "Sydney, Australia",
+   "sursa": {
+    "nume": "Journal of Affective Disorders (prin Europe PMC)",
+    "url": "https://doi.org/10.1016/j.jad.2026.122809",
+    "data": "2026-12-01"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Înregistrarea PubMed a meta-analizei (PMID 43119164)",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/43119164/"
+    },
+    {
+     "titlu": "Tulburarea de anxietate generalizată (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Tulburare_de_anxietate_generalizat%C4%83"
+    }
+   ],
+   "imagine": null,
+   "id": "a6"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "O pauză de 14 zile de la ChatGPT a redus ușor singurătatea, într-un experiment cu 625 de participanți",
+   "rezumat": "Un studiu randomizat condus de Stanford, publicat ca preprint, raportează o scădere mică a singurătății (aproximativ 0,10 abateri standard) la cei care au renunțat la asistenții AI timp de 14 zile.",
+   "text": "Un experiment de dezactivare randomizat, semnat de Dora Zhao și colegi de la Stanford, Oxford și Carnegie Mellon, a testat ce se întâmplă când oamenii renunță la asistenții bazați pe inteligență artificială. Au fost recrutați 625 de participanți din Statele Unite: 306 în grupul care a renunțat 14 zile și 319 în grupul de control, care a renunțat o singură zi. O extensie de browser a blocat 36 de site-uri AI și a verificat conturile ChatGPT pentru acces de pe alte dispozitive. Analiza a fost preînregistrată, iar autorii menționează că analiza principală s-a abătut de la plan, dar o verificare cu abordarea inițială a dat estimări similare.\n\nSingurătatea a scăzut mai mult în grupul de două săptămâni, cu aproximativ 0,10 abateri standard, adică circa o jumătate de punct pe o scară 0–18. Studiul a fost dimensionat pentru a detecta diferențe de cel puțin 0,30 abateri standard. Grupul de două săptămâni a interacționat cu aproximativ o persoană în plus la două zile, iar sprijinul social zilnic și contactul în persoană au fost mai mari. La urmărirea de după două săptămâni, singurătatea rămânea mai mică (aproximativ 0,16 abateri standard). Orele de muncă, starea emoțională și bunăstarea generală nu au diferit semnificativ.\n\nLimitele sunt serioase. Lucrarea este un preprint, fără evaluare colegială. Eșantionul este format din utilizatori americani de Chrome recrutați prin Prolific și plătiți pentru a renunța, deci oamenii dependenți de AI, de exemplu cei pentru care slujba o cere, sunt probabil subreprezentați. Abandonul a fost inegal (aproximativ 14% față de 26%), extensia nu putea detecta chatboturile de pe telefon, iar analiza căilor prin care apare efectul este observațională.\n\nFinanțarea a venit parțial dintr-un grant OpenAI Mental Health. Un autor principal a avut stagii în 2026 la Microsoft și Apple, iar un coautor lucrează la Google DeepMind; autorii spun că aceste companii nu au avut niciun rol în studiu.",
+   "de_ce_conteaza": "Efectul este mic și necesită confirmare după evaluarea colegială, dar este unul dintre primele experimente randomizate despre efectele sociale ale renunțării la asistenții AI.",
+   "loc": "Stanford, Statele Unite",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/a-two-week-break-from-chatgpt-reduces-loneliness-and-boosts-in-person-socializing-stanford-led-experiment-finds/",
+    "data": "2026-12-04"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Preprintul original (DOI)",
+     "url": "https://doi.org/10.48550/arXiv.2611.25263"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/03/chatgpt.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a7"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Japonia, cinci ani de sondaje: neîncrederea în presă se leagă de conspirațiile „instituționale” antivaccin",
+   "rezumat": "Un studiu longitudinal cu cinci valuri, din 2020 până în 2024, separă conspirațiile despre vaccinuri în două tipuri și arată că scepticismul față de mass-media se asociază cu cel instituțional.",
+   "text": "Hitoshi Yamamoto (Universitatea Rissho), Takahisa Suzuki și colegii au publicat în Scientific Reports un studiu de panel cu cinci valuri, desfășurat anual în aprilie, din 2020 până în 2024, în Japonia. Au fost recrutați 2.000 de adulți prin Yahoo! Crowdsourcing, dintre care au rămas 600 în 2024. Vârsta medie a crescut de la 46,5 la 53,1 de ani, iar ponderea bărbaților de la 61,7% la 71,8%, deoarece femeile și adulții mai tineri au abandonat mai des studiul.\n\nAutorii disting două tipuri de credințe conspiraționiste. Cele „instituționale” susțin că guvernele sau companiile farmaceutice ascund informații nefavorabile despre vaccinuri. Cele „neplauzibile” vorbesc despre microcipuri sau controlul minții. Credințele neplauzibile au fost susținute doar de o mică minoritate, în timp ce cele instituționale au variat mult între respondenți.\n\nFolosirea mass-media era asociată singură cu credințele instituționale, dar legătura dispărea după ce în model au fost adăugate scepticismul față de media și alfabetizarea media. Credințele instituționale au fost cel mai strâns legate de scepticismul față de presa tradițională în 2020 și de creșterea lui în următorii patru ani. Participanții mai tineri au avut scoruri mai mari pentru ambele tipuri de credințe. Articolul PsyPost nu raportează dimensiuni de efect sau coeficienți.\n\nLimitele: credințele conspiraționiste au fost măsurate doar în ultimul val, deci cauzalitatea nu poate fi stabilită; datele sunt autoraportate; platformele media au fost grupate în indici largi; încrederea în știință și normele sociale nu au fost măsurate; iar efectele vârstei pot reflecta diferențe între generații sau abandon selectiv.",
+   "de_ce_conteaza": "Rezultatele sugerează că neîncrederea în instituții, nu credulitatea față de afirmațiile absurde, hrănește cea mai răspândită formă de conspiraționism despre vaccinuri, dar designul nu permite concluzii cauzale.",
+   "loc": "Japonia",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/a-five-year-study-uncovers-two-very-different-kinds-of-vaccine-conspiracy-beliefs/",
+    "data": "2026-12-04"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din Scientific Reports (DOI)",
+     "url": "https://doi.org/10.1038/s41598-026-57049-5"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2022/04/anti-vaccine-1.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a8"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Memoria de lucru și citirea în grabă: cititorii cu capacitate mare petrec mai puțin timp pe începutul textului",
+   "rezumat": "Două experimente de la Oregon State University, pe 87 și 24 de participanți, arată că cititorii cu memorie de lucru mai bună parcurg textul mai strategic atunci când timpul este limitat.",
+   "text": "Christopher Sanchez și Courtney Powell, de la Oregon State University, au publicat în Applied Cognitive Psychology două experimente despre felul în care citim când nu avem timp suficient. Participanții au făcut mai întâi teste de capacitate a memoriei de lucru, în care o sarcină de procesare (judecarea unor propoziții sau a simetriei unor forme) se combina cu reținerea unor litere sau locații. Apoi au citit în 70 de secunde, adică aproximativ 600 de cuvinte pe minut, un text de 700 de cuvinte despre formarea stelelor, împărțit în șapte paragrafe, și au răspuns la 14 întrebări cu variante multiple.\n\nÎn primul experiment, cu 87 de studenți, o capacitate mai mare a memoriei de lucru s-a asociat cu rezultate mai bune la test. Aproape toți cititorii au petrecut cel mai mult timp pe primele paragrafe, dar cei cu capacitate mare au stat mai puțin pe primul paragraf și mai mult pe al cincilea și al șaselea.\n\nÎn al doilea experiment, cu 24 de participanți aleși de la extremele distribuției memoriei de lucru, textul a apărut integral pe un singur ecran, iar mișcările ochilor au fost urmărite. Cititorii cu capacitate mare au avut mai puține fixări pe primele două paragrafe și mai multe pe al patrulea și al cincilea, iar cei cu capacitate mică au rămas blocați în primele secțiuni.\n\nLimitele sunt clare: s-a folosit un singur text științific, deci rezultatele nu se extind automat la narațiuni sau texte persuasive; testul a măsurat reamintirea de fapte, nu înțelegerea profundă; cunoștințele anterioare și raționamentul spațial nu au fost analizate; urmărirea ochilor arată unde se uită cititorul, nu neapărat unde se îndreaptă atenția; iar al doilea experiment este mic. Articolul nu raportează valori statistice.",
+   "de_ce_conteaza": "Studiul indică diferențe individuale în strategia de citire rapidă, dar este mic, cu un singur text și fără valori statistice raportate în relatarea consultată.",
+   "loc": "Oregon, Statele Unite",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/strong-working-memory-helps-readers-skim-texts-more-efficiently/",
+    "data": "2026-12-04"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din Applied Cognitive Psychology (DOI)",
+     "url": "https://doi.org/10.1002/acp.70226"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/03/eye.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a9"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Organoizi cerebrali cu mutații de Alzheimer, 40 de zile pe Stația Spațială: modificări metabolice și de tau",
+   "rezumat": "Un studiu exploratoriu din Science Advances, condus la UC San Diego, a comparat organoizi corticali umani aflați pe orbită cu omologi rămași pe Pământ; autorii nu pot spune că zborul spațial crește riscul de Alzheimer.",
+   "text": "Echipa lui Alysson Muotri, de la Universitatea California San Diego, a trimis pe Stația Spațială Internațională, la bordul unei misiuni de aprovizionare SpaceX din martie 2024, organoizi corticali umani cu vârsta de o lună. Au fost patru linii genetic compatibile: una martor și trei editate prin CRISPR cu mutații asociate Alzheimerului familial (APP V717G, PSEN1 M233L, PSEN2 N141I). Câte 12 organoizi pe grup și mediu au stat 40 de zile în vase sigilate, cu aproximativ 2 mL de mediu nutritiv și fără schimbarea mediului, iar un set identic a rămas pe Pământ.\n\nOrganoizii din zbor au consumat cu aproximativ 20% mai puțină glucoză. Toate cele trei linii cu mutații au eliberat mai mult glutamat în spațiu decât martorul. Amiloidul-beta 42 a crescut în medie cu 15,2 pg/mL, iar la mutanții APP de la 79,4 la 100,6 pg/mL; tau fosforilat 181 a fost în medie cu 8,7 pg/mL mai mare, iar la organoizii PSEN2 a crescut de la 26,9 la 37,5 pg/mL. Tau total nu a diferit semnificativ. Au fost modificate și proteinele CIRBP și RBM3, legate de răspunsul la stres, dar legătura este corelațională.\n\nLimitele sunt numeroase: studiul este exploratoriu; majoritatea testelor biochimice au folosit doar trei organoizi pe grup; fiecare linie mutantă provine dintr-un singur clon editat; organoizii nu au vase de sânge și nici microglie; iar lipsa schimbării mediului timp de 40 de zile poate fi, singură, la originea unei părți din efecte, împreună cu microgravitația. Rezultatele la nivel de căi moleculare au fost slabe, iar unele valori q erau 1,0 sau aproape.\n\nComentatoarea Arpita Joshi a subliniat că studiul nu arată că astronauții au un risc mai mare de Alzheimer și nici că zborul spațial produce plăci sau încâlceli neurofibrilare. Muotri deține acțiuni la TISMOO, o companie de analiză genetică și organoizi cerebrali, iar doi autori sunt afiliați Promega, care produce trusele de teste metabolice folosite.",
+   "de_ce_conteaza": "Este un proiect de tip „model în laborator, în condiții extreme”: utilă pentru formularea de ipoteze, nu pentru concluzii despre boala la om.",
+   "loc": "Stația Spațială Internațională / San Diego, Statele Unite",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/scientists-sent-lab-grown-human-brain-tissue-into-orbit-to-study-alzheimers-disease-with-unexpected-results/",
+    "data": "2026-12-04"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din Science Advances (DOI)",
+     "url": "https://doi.org/10.1126/sciadv.aei3430"
+    },
+    {
+     "titlu": "Boala Alzheimer (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Boala_Alzheimer"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2025/05/neurons-3.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a10"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Cloroquina ar putea funcționa din nou în Ghana: 1,3% dintre paraziți au markeri de rezistență (preliminar)",
+   "rezumat": "O prezentare la congresul american de medicină tropicală sugerează că rezistența la cloroquină a regresat după douăzeci de ani fără utilizare; susceptibilitatea este dedusă genetic, nu confirmată clinic.",
+   "text": "Kwesi Tandoh, epidemiolog molecular la Institutul Memorial Noguchi pentru Cercetări Medicale al Universității din Ghana (Accra), a prezentat pe 21 noiembrie 2026, la reuniunea anuală a Societății Americane de Medicină Tropicală și Igienă, rezultatele unei analize genetice a parazitului malariei Plasmodium falciparum. Eșantionul a inclus peste 1.000 de paraziți colectați în Ghana între 2018 și 2023, analizați prin secvențiere profundă de amplicoane. Science News a relatat rezultatele pe 3 decembrie; nu există o lucrare publicată într-un jurnal.\n\nAproximativ 98% dintre probe ar putea fi din nou susceptibile la cloroquină; doar 1,3% purtau markeri genetici de rezistență. Un număr mic purtau markeri de rezistență la artemisinină, medicamentul cel mai folosit în Ghana, mai frecvent în paraziții din regiunea forestieră. Cloroquina nu a mai fost prescrisă în Ghana de aproximativ 20 de ani, iar parazitul rezistent tinde să piardă competiția în absența medicamentului.\n\nDatele sunt genetice și preliminare: susceptibilitatea este dedusă din markeri și încă nu a fost confirmată, iar nu este descris niciun test clinic de tratament. Pruritul sever provocat de cloroquină duce adesea la oprirea tratamentului, problemă care ar trebui rezolvată înainte de o eventuală reintroducere. Tandoh notează că parazitul dezvoltă rezistență la fiecare medicament introdus, deci rezultatele privind artemisinina sunt un semnal de alarmă timpuriu, nu o urgență; terapiile combinate pe bază de artemisinină vindecă în continuare peste 90% dintre cazuri.\n\nOMS a raportat în 2024 în Ghana 6,7 milioane de cazuri de malarie și 11.600 de decese. Rezistența parțială la artemisinină a fost raportată mai ales în Africa de Est și în Asia de Sud-Est.",
+   "de_ce_conteaza": "Dacă se confirmă clinic, ar exista o opțiune ieftină și bine cunoscută; până atunci, rezultatul este un indiciu genetic, nu o recomandare de tratament.",
+   "loc": "Accra, Ghana",
+   "sursa": {
+    "nume": "Science News",
+    "url": "https://www.sciencenews.org/article/chloroquine-malaria-drug-artemisinin",
+    "data": "2026-12-03"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Articol de sinteză despre mutațiile K13 la artemisinină în Africa subsahariană (Parasites, Hosts and Diseases, 2025)",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12127821/"
+    },
+    {
+     "titlu": "Malaria (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Malarie"
+    }
+   ],
+   "imagine": {
+    "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_TS_malaria-resistance_main.jpg",
+    "credit": "Science News"
+   },
+   "id": "a11"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Cohorta CARDIA, 35 de ani: consumul cumulat de cannabis se asociază cu somn mai fragmentat la vârsta mijlocie",
+   "rezumat": "În cohorta CARDIA din SUA, fiecare „an-cannabis” de consum a fost legat de șanse cu 21% mai mari de veghe prelungită după adormire; studiul este observațional.",
+   "text": "Un studiu din JAMA Network Open, semnat de Thanh-Huyen Vu, Kristen Knutson, Mercedes Carnethon și colegii, a folosit date longitudinale de 35 de ani din cohorta CARDIA (Coronary Artery Risk Development in Young Adults), din patru orașe americane: Birmingham, Chicago, Minneapolis și Oakland. Somnul a fost măsurat o singură dată, la examinarea din 2020–2022, cu actigrafie la încheietura mâinii timp de șapte zile și jurnal de somn; au fost analizați 1.266 de adulți de vârstă mijlocie, dintre care 891 cu date obiective de somn.\n\nFiecare „an-cannabis” de consum pe parcursul vieții s-a asociat cu 10% mai multe șanse de procent scăzut de somn și cu 21% mai multe șanse de veghe prelungită după adormire, plus circa 0,85 minute în plus de veghe. Cei mai expuși (peste 2 ani-cannabis) au petrecut în medie 57,3 minute treji după adormire, față de 39,3 la cei care nu au consumat niciodată (valori neajustate), cu un procent de somn de 87,7% față de 91,2%. Consumatorii din ultima lună au dormit cu aproximativ 20 de minute mai mult, dar au avut cu circa 11 minute mai multă veghe. Foștii consumatori nu s-au deosebit semnificativ de cei care nu au consumat niciodată, iar calitatea somnului autoraportată nu a fost asociată semnificativ cu consumul.\n\nAutorul principal subliniază că studiul arată asocieri, nu cauzalitate. Somnul a fost înregistrat doar o săptămână, deci nu se știe ce a precedat ce. Consumatorii intenși fumau și beau mult mai mult (au fumat vreodată 56,7% dintre ei, față de 5,0% dintre cei care nu consumaseră cannabis), deci rămâne confuzie reziduală. Istoricul de consum a fost autoraportat, fără date despre potență sau ora consumului; produsele actuale conțin mai mult THC decât cele din anii 1980–1990, iar pandemia a redus participarea în persoană.",
+   "de_ce_conteaza": "Mulți folosesc cannabisul pentru somn; datele arată că la nivel de populație asocierea este cu somn mai fragmentat, dar nu dovedesc că produsul îl provoacă.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/people-often-use-cannabis-hoping-for-better-rest-but-a-35-year-study-tells-a-different-story/",
+    "data": "2026-12-04"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din JAMA Network Open (DOI)",
+     "url": "https://doi.org/10.1001/jamanetworkopen.2026.38303"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2024/06/woman-smoking-marijuana-cannabis-joint-in-bed.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a12"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Gaia a identificat 26 de găuri negre dormante după mișcarea stelelor, între ele una cu o pitică albă",
+   "rezumat": "Noua publicație a colaborării Gaia descrie 23 de găuri negre noi, deduse din orbitele stelelor; cea mai apropiată, de circa 10 mase solare, se află la aproximativ 650 de ani-lumină.",
+   "text": "Colaborarea Gaia a publicat în Astronomy & Astrophysics lucrarea „Gaia data release 4: Dormant black holes discovered in binaries”, care aduce numărul de găuri negre dormante identificate cu telescopul spațial la 26: trei fuseseră anunțate în 2022 și 2024, iar 23 sunt noi. „Dormante” înseamnă că nu emit raze X prin hrănirea cu materie de la o stea și nu au fost detectate prin unde gravitaționale de la fuziuni. Relatarea apare în Science News, cu comentarii de la Kareem El-Badry (Caltech) și Pasquale Panuzzo (Observatorul din Paris).\n\nGaia a măsurat cu mare precizie pozițiile și luminozitatea a aproximativ două miliarde de stele din Calea Lactee; imaginea din articol se bazează pe 5,5 ani de date. O stea singură se mișcă în linie dreaptă, în timp ce o stea cu un companion descrie bucle. Cercetătorii au căutat stele ale căror bucle implică un companion invizibil prea masiv pentru a fi altceva decât o gaură neagră. Existența lor este deci dedusă din matematica orbitelor, nu observată direct.\n\nCea mai mare gaură neagră dormantă de masă stelară cunoscută are aproximativ 37 de mase solare, iar companionul ei este o stea veche, mai mică decât Soarele, formată aproape numai din hidrogen și heliu; astronomii nu sunt convinși că s-a format dintr-o stea obișnuită. Cea mai apropiată dintre noile găuri negre se află la aproximativ 650 de ani-lumină, are circa 10 mase solare și este orbitată de o pitică albă mică; articolul o descrie drept primul exemplu definitiv de gaură neagră asociată cu o pitică albă.\n\nEl-Badry spune că lucrarea a luat în calcul doar cele mai evidente cazuri și că, probabil, căutări mai adânci vor găsi mai multe. Asocierea cu piticele albe sugerează că astfel de sisteme ar putea fi destul de frecvente, dar concluzia se bazează pe un singur caz clar.",
+   "de_ce_conteaza": "Găurile negre dormante, care nu emit nimic ușor de văzut, sunt greu de numărat; fiecare nouă detecție ajută la înțelegerea modului în care se formează.",
+   "loc": "Cosmosul, 650 de ani-lumină (cea mai apropiată)",
+   "sursa": {
+    "nume": "Science News",
+    "url": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
+    "data": "2026-12-02"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Lucrarea Gaia Collaboration în Astronomy & Astrophysics",
+     "url": "https://www.aanda.org/10.1051/0004-6361/202662927"
+    },
+    {
+     "titlu": "Gaura neagră (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Gaur%C4%83_neagr%C4%83"
+    }
+   ],
+   "imagine": {
+    "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_MB_GAIA_main.jpg",
+    "credit": "Science News"
+   },
+   "id": "a13"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Wallaby-i transportați pe mare acum 42.000 de ani spre insula Fordata, din Indonezia, după un studiu Science",
+   "rezumat": "Oase găsite într-un sondaj arheologic de 1 × 1 metri ar putea fi cea mai veche dovadă de transport deliberat de animale pe mare, cu aproape 20.000 de ani mai veche decât recordul anterior.",
+   "text": "Un studiu publicat pe 3 decembrie 2026 în revista Science, semnat de H.A.F. Kaharudin, Shimona Kealy și colegi de la Universitatea Națională Australiană din Canberra, descrie oase de wallaby din insula Fordata, din arhipelagul Tanimbar, Indonezia. În 2022, echipa a excavat un șanț de 1 × 1 metri sub o streașină de stâncă și a recuperat sute de fragmente de oase pulverizate. Analiza a identificat două specii: wallaby-ul agil (Notamacropus agilis) și un pademelon (Thylogale). Datarea cu radiocarbon a plasat resturile la aproximativ 42.000 de ani, în jurul momentului în care oamenii au ajuns probabil pe insulă.\n\nCea mai apropiată populație continentală de wallaby se află la aproximativ 100 km de acolo, peste mare deschisă. Recordurile anterioare de transport pe mare al animalelor cu ajutorul oamenilor sunt cuscus-ul (un marsupial) mutat într-o insulă din largul Noii Guinee, acum aproximativ 20.000 de ani, și mistrețul adus în Okinawa, cu 24.000 de ani în urmă; descoperirea ar împinge recordul înapoi cu circa 20.000 de ani. Cercetătorii consideră că oamenii au dus animalele cu barca, probabil ca sursă de hrană, din Noua Guinee sau Australia.\n\nDacă interpretarea este corectă, oamenii dispuneau de ambarcațiuni capabile să transporte atât oameni, cât și încărcătură. Totuși, ecologul Corey Bradshaw (Universitatea Flinders) sugerează că wallaby-ii ar fi putut ajunge înot, pentru că nivelul mării era mai scăzut și distanța mai mică; Kealy consideră că acest lucru este „incredibil de puțin probabil”, pentru că wallaby-ii nu sunt cunoscuți ca înotători de distanțe lungi.\n\nDatele provin dintr-un singur sondaj de un metru pătrat, pe o singură insulă, deci imaginea de ansamblu rămâne incertă. Wallaby-ul agil a dispărut de pe Fordata, iar nu există nicio mențiune istorică a prezenței lui acolo; echipa a crezut inițial că oasele sunt de capră.",
+   "de_ce_conteaza": "Un transport deliberat de animale ar arăta navigație mai veche și mai capabilă decât se știa, dar dovada se bazează pe un singur sit.",
+   "loc": "Fordata, Indonezia",
+   "sursa": {
+    "nume": "Science News",
+    "url": "https://www.sciencenews.org/article/earliest-animal-transport-wallabies-sea",
+    "data": "2026-12-03"
+   },
+   "alte_surse": [],
+   "trimiteri": [],
+   "imagine": {
+    "url": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120326_JB_wallabies_main.jpg",
+    "credit": "Science News"
+   },
+   "id": "a14"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "London Museum deschide la Smithfield Market, după zece ani de lucrări și un cost de 437 de milioane de lire",
+   "rezumat": "Fostul Museum of London a deschis pe 28 noiembrie 2026 prima fază a noii clădiri din piața victoriană Smithfield; a doua fază, în fosta piață a păsărilor, va urma în 2028.",
+   "text": "Muzeul, numit acum London Museum, a deschis pe 28 noiembrie 2026 prima fază a noului sediu din Smithfield Market, în Farringdon, într-o hală victoriană din anii 1880 care adăpostește galeriile permanente. Înainte de închiderea din decembrie 2022, muzeul se afla la London Wall, lângă Barbican. Arhitecții sunt Stanton Williams și Asif Khan, cu arhitecții-conservatori Julian Harrap; Dezeen notează că proiectul a durat zece ani.\n\nCostul total este de 437 de milioane de lire, față de bugetul inițial din 2019 de 337 de milioane. Autoritatea Londrei Mari a contribuit cu 95 de milioane, Corporația City of London cu 222 de milioane, iar printre sponsori se numără Bloomberg Philanthropies, Goldsmiths' Foundation, Linbury Trust și National Lottery Heritage Fund. Faza a doua, în piața de păsări din anii 1960, va cuprinde un centru educațional, săli pentru expoziții temporare și un depozit interactiv al colecției, în 2028.\n\nGaleria „Past Time” acoperă aproximativ 2.000 de ani de istorie, de la Marele Incendiu din 1666 la Jocurile Olimpice din 2012. Printre piesele evidențiate: Cheapside Hoard, o colecție de bijuterii elisabetane și iacobine, medalia de grevă a foamei din 1912 a lui Emmeline Pankhurst, o probă din „fatberg-ul” din Whitechapel, un bloc de 250 de metri de grăsime și șervețele umede, și tăblițe romane de scris. „Our Time”, în Linbury Hall, este un spațiu social cu 13 instalații mari, restaurant și magazin.\n\nDirectoarea Sharon Ament spune că muzeul folosește timpul ca principiu de organizare. Ținta este de peste două milioane de vizitatori pe an. The Art Newspaper nu precizează prețul biletelor sau dacă intrarea este liberă; pentru acest detaliu cititorul poate consulta pagina muzeului.",
+   "de_ce_conteaza": "Este unul dintre cele mai mari proiecte culturale europene ale deceniului și un exemplu de reconversie a unui monument victorian într-un muzeu al orașului.",
+   "loc": "Londra, Regatul Unit",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/11/24/fatbergs-pigeons-and-pankhurst-rebranded-london-museum-opens-new-%c2%a3437m-home",
+    "data": "2026-11-24"
+   },
+   "alte_surse": [
+    {
+     "nume": "Dezeen",
+     "url": "https://www.dezeen.com/2026/11/28/london-museum-opened-this-week/"
+    }
+   ],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul London Museum despre deschiderea la Smithfield",
+     "url": "https://www.londonmuseum.org.uk/about/press/press-releases/london-museum-smithfield-will-open-doors/"
+    },
+    {
+     "titlu": "Wallpaper: noul sediu al London Museum",
+     "url": "https://www.wallpaper.com/architecture/public-buildings/london-museum-opens-uk"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/ad4aed5b86644e23c72541ae29638a52702c81ab-8968x5515.jpg?rect=0,68,8968,5381&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a15"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Kanal-Centre Pompidou se deschide la Bruxelles într-un garaj Citroën din 1934, cu 40.000 de metri pătrați",
+   "rezumat": "Fostul garaj și showroom de pe canalul din Bruxelles a fost transformat în muzeu de artă modernă și arhitectură, cu expoziții dezvoltate împreună cu Centre Pompidou din Paris.",
+   "text": "Kanal, uneori numit Kanal-Centre Pompidou, s-a deschis pe 28 noiembrie 2026 într-un fost garaj și showroom Citroën construit în 1934, pe malul canalului din Bruxelles. Complexul are 40.000 de metri pătrați și reunește artă vizuală, performance, dans, muzică, film și arhitectură; programul expozițional anual a fost dezvoltat împreună cu Centre Pompidou din Paris. Titlul articolului Dezeen îl numește „cea mai mare dezvoltare muzeală din Europa”, fără alte date în sprijinul afirmației. Costul nu este menționat în articol.\n\nProiectul aparține consorțiului Atelier Kanal, format din EM2N, noAarchitecten și Sergison Bates Architects. Abordarea a fost „cu atingere ușoară”: clădirea existentă a fost în mare parte restaurată, reparată și îmbunătățită pentru confort climatic și acustic. Fostul showroom, o clădire modernistă cu sticlă curbată și interioare înalte de 20 de metri, a devenit spațiu de galerie cu o terasă publică pe acoperiș.\n\nÎn structura veche au fost introduse trei volume noi: unul de patru etaje și subsol pentru galerii de artă; unul cu un auditoriu de 378 de locuri și birourile Kanal; și unul de nouă etaje pe latura nord-estică, pentru expoziții, bibliotecă, arhive, centru de cercetare, librărie și ateliere. În ultimul își are noul sediu Kanal Architecture, muzeul și arhiva de arhitectură a Bruxelles-ului, cunoscut anterior ca CIVA.\n\nColectivul Assemble a conceput un loc de joacă la primul etaj, inspirat de vulcani, planete și grămezile de cărbune transportate pe canal. Arhitecții spun că Kanal se îndepărtează de muzeul tradițional pentru a fi „un loc de întâlnire civică”.",
+   "de_ce_conteaza": "Kanal arată cum o clădire industrială din secolul al XX-lea poate deveni centrul cultural al unui oraș; complexul face din Bruxelles o nouă destinație pentru colecțiile Centre Pompidou.",
+   "loc": "Bruxelles, Belgia",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/11/26/kanal-museum-brussels-renovation-atelier-kanal/",
+    "data": "2026-11-26"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Pagina Centre Pompidou despre Kanal",
+     "url": "https://www.centrepompidou.fr/en/lieu/kanal-centre-pompidou"
+    },
+    {
+     "titlu": "The Art Newspaper: Kanal, în fostul garaj Citroën",
+     "url": "https://www.theartnewspaper.com/2026/11/27/brusselss-expansive-kanal-art-complex-set-to-open-in-former-citroen-garage"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/11/kanal-museum-brussels-renovation-atelier-kanal-sq2_dezeen_2364_col_0.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a16"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Herzog & de Meuron: Memphis Art Museum, inspirat de malul abrupt al Mississippi, se deschide pe 6 decembrie",
+   "rezumat": "Muzeul, pe malul fluviului, are un soclu din cărămidă silico-calcară care evocă un mal, un pavilion cu structură din lemn masiv și o fațadă de sticlă spre strada Front.",
+   "text": "Memphis Art Museum, proiectat de Herzog & de Meuron cu archimania ca arhitect de execuție și OLIN pentru peisaj, se deschide publicului pe 6 decembrie 2026 la 55 Front Street, pe malul înalt al Mississippi, pe locul unui fost garaj și al unei stații de pompieri. Muzeul își mută birourile și colecțiile din Overton Park. Partenerul Herzog & de Meuron însărcinat cu proiectul este Ascan Mergenthaler.\n\nClădirea combină un soclu trapezoidal, descris drept un „mal reconstituit”, care găzduiește parcarea, depozitele și rampele de încărcare, cu un pavilion dreptunghiular în care se află galeriile, spațiile educative, holul, magazinul și cafeneaua, pe un singur nivel. O curte centrală coboară într-o scară comună. Spre fluviu clădirea este închisă, „ca un mal”, iar spre strada Front are o piață de sticlă, transparentă. Mergenthaler spune că locul „a condus proiectul”.\n\nFațada este din cărămizi silico-calcare turnate special, fabricate în Fort Valley, Georgia, arse fără cuptoare la temperaturi ridicate, ceea ce poate reduce carbonul înglobat. Structura este din lemn laminat masiv, în principal pin galben sudic, lăsat la vedere; interiorul central este placat cu lemn de salcâm negru. Mergenthaler spune că structura din lemn urmează principiul clădirilor din centrul orașului.\n\nDezeen nu menționează suprafața construită și nici costul.",
+   "de_ce_conteaza": "Alegerea materialelor, cărămidă cu amprentă redusă și lemn masiv, leagă clădirea de contextul local și de preocuparea pentru carbonul înglobat.",
+   "loc": "Memphis, Tennessee, Statele Unite",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/02/herzog-de-meuron-the-memphis-art-museum-tennesseee/",
+    "data": "2026-12-02"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "ArchDaily: Memphis Art Museum se deschide pe 6 decembrie 2026",
+     "url": "https://www.archdaily.com/1189702/herzog-and-de-meurons-memphis-art-museum-opens-to-the-public-on-december-6-2026"
+    },
+    {
+     "titlu": "Herzog & de Meuron, biroul de arhitectură (Wikipedia, în română)",
+     "url": "https://ro.wikipedia.org/wiki/Herzog_%26_de_Meuron"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/12/memphis-art-museum-tennessee-herzog-meuron_dezeen_2364_sq-1.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a17"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Lagos și Alexandria se scufundă mai repede decât estimările IPCC: 6 mm pe an, respectiv 5 mm",
+   "rezumat": "Un studiu din Science Advances, bazat pe imagini radar Sentinel-1 pentru 20 de orașe costiere africane, cere o planificare urbană care să țină cont de scufundarea locală a terenului.",
+   "text": "Cercetători conduși de Oluwaseyi Dasho și Manoochehr Shirzaei au măsurat mișcarea terenului sub 20 de orașe costiere africane, cu imagini radar de la sateliții Sentinel-1 ai Agenției Spațiale Europene. Studiul, „Sinking cities: Latent flood risk in Africa's coastal megacities”, a apărut în Science Advances și a fost relatat de Dezeen pe 30 noiembrie 2026. Cele mai rapide scufundări medii anuale au fost de 6 mm în Alexandria, Egipt, de 5 mm în Lagos, Nigeria, și de 3,8 mm în Luanda, Angola. Durban, Africa de Sud, are o mișcare verticală stabilă.\n\nAutorii susțin că unele dintre cele mai mari orașe costiere ale Africii se scufundă mai repede decât estimase IPCC în 2021 și că ritmul din Alexandria și Lagos depășește ceea ce ar produce procese naturale precum ajustarea izostatică post-glaciară. Printre cauzele suspectate este extracția apei subterane; cercetătorii spun că este nevoie de mai multe date de la sol pentru confirmare. Ei argumentează că mediile globale pot subestima impactul local, mai ales unde datele de mediu sunt puține.\n\nÎn scenariul cel mai extrem, cu nivelul apei la percentila 98, peste 7 milioane de oameni, peste un milion de clădiri și active de aproximativ 180 de miliarde de dolari (circa 137 de miliarde de lire) ar fi afectate, cifre care cuprind toate cele 20 de orașe.\n\nDezeen amintește și alte exemple: 35 de clădiri din insulele-barieră din Miami s-au scufundat semnificativ din 2016, greutatea zgârie-norilor contribuie la riscul de inundații în New York, iar Jakarta este descrisă drept orașul cu cea mai rapidă scufundare din lume.",
+   "de_ce_conteaza": "Pentru arhitecți și urbaniști, studiul arată că riscul de inundație depinde nu doar de creșterea nivelului mării, ci și de sub ce se scufundă propriul oraș.",
+   "loc": "Alexandria și Lagos, Africa",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/11/30/lagos-alexandria-africa-cities-sinking-research/",
+    "data": "2026-11-30"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original din Science Advances (DOI)",
+     "url": "https://www.science.org/doi/10.1126/sciadv.aeh6538"
+    },
+    {
+     "titlu": "Dezeen: zgârie-norii care se scufundă în Miami (2024)",
+     "url": "https://www.dezeen.com/2024/12/19/sinking-skyscrapers-miami/"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/11/africa-cities-sinking-research_dezeen_2364_col_3.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a18"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Grimshaw încheie Oman Botanic Garden, cu două sere-biom în formă de semilună, la poalele munților Al Hajar",
+   "rezumat": "Grădina de 496 de hectare, la Muscat, reproduce opt habitate omaneze și se deschide publicului pe 10 decembrie 2026, după peste douăzeci de ani de dezvoltare.",
+   "text": "Oman Botanic Garden, proiectat de Grimshaw cu Arup pentru inginerie și peisaj, se află la poalele munților Al Hajar, într-un loc despre care Grimshaw spune că este unul dintre puținele de pe glob unde se vede vechiul fund de mare. Grădina ocupă 496 de hectare. Dezeen a publicat proiectul pe 2 decembrie 2026 și indică deschiderea oficială pe 10 decembrie. Clientul este guvernul Sultanatului Oman, iar grădina a fost comandată de regretatul sultan Qaboos bin Said.\n\nDouă clădiri-biom în formă de semilună, comparate de Dezeen cu Eden Project din Cornwall, reproduc habitate din nordul și sudul țării. Biomul Dhofar, de 17.600 de metri pătrați, este atins printr-o punte umbrită de 55 de metri și include un perete stâncos interior de 15 metri, modelat după valea Wadi Darbat. Biomul Hajar este legat de el printr-o punte pietonală umbrită de 210 metri. Ambele au deschideri structurale mari pentru plante mature.\n\nGrădina reproduce opt habitate omaneze, dintre care șase în aer liber, în ravene și pe creste semi-aride, și două sub sticlă. Sunt prevăzute aproape 1.500 de specii native. Trei pavilioane (Visitor Centre, Desert Habitats Pavilion și Head of State Pavilion) întrerup traseul, iar o pepinieră înființată în 2005 crește plante native din răsaduri.\n\nGrimshaw și Arup au proiectat clădirile pentru a controla lumina, temperatura și umiditatea pentru plante, păstrând confortul vizitatorilor, cu fațade performante, umbrire exterioară și ventilație mixtă. Keith Brewis, partener Grimshaw, spune că scara grădinii este „impresionantă”. Dezeen nu specifică materialele de construcție, în afara fațadelor și a umbririi.",
+   "de_ce_conteaza": "Proiectul arată cum un tip de clădire asociat climatelor temperate, seră-biom, este adaptat unui climat arid, cu accent pe control climatic și pe specii locale.",
+   "loc": "Muscat, Oman",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/02/grimshaw-oman-botanic-gardens/",
+    "data": "2026-12-02"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Oman Observer: Majestatea Sa inaugurează Oman Botanic Garden",
+     "url": "https://www.omanobserver.om/article/1200477/oman/his-majesty/his-majesty-inaugurates-oman-botanic-garden"
+    },
+    {
+     "titlu": "TradeArabia: Oman Botanic Garden se deschide pe 10 decembrie",
+     "url": "https://tradearabia.com/News/490700/Oman-Botanic-Garden-to-open-on-December-10-as-new-tourism-destination"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/12/oman-botanical-gardens-grimshaw-architecture-public-ecological-destination-arup_dezeen_1704_hero.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a19"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "PCA-Stream termină anexa Centre Pompidou de la Massy: grilaj de nouă metri și depozit pentru 150.000 de opere",
+   "rezumat": "Centre Pompidou Francilien – Fabrique de l'Art, de 30.000 de metri pătrați, cuprinde depozite, expoziții temporare și ateliere de conservare; deschiderea este programată în primăvara lui 2027.",
+   "text": "Anexa Centre Pompidou Francilien – Fabrique de l'Art, din Massy, în regiunea Île-de-France, este proiectată de PCA-Stream, biroul lui Philippe Chiambaretta, și este prima anexă Pompidou din regiune. Dezeen a publicat proiectul pe 28 noiembrie 2026. Clădirea are 30.000 de metri pătrați și va fi deschisă publicului în primăvara lui 2027; costul nu este menționat.\n\nProgramul include depozitarea a peste 150.000 de piese din rezervele colecției Pompidou, spații pentru expoziții temporare și zone private de conservare și restaurare. Clădirea privește spre un mic lac. Organizarea se bazează pe un grilaj cubic de nouă metri, pe care studioul îl numește „un Sol LeWitt uriaș”, cu spații deschise și flexibile pentru depozit și expoziții și cu referire la caracterul high-tech al clădirii Pompidou din Paris.\n\nFațada este fronteată de un cadru deschis de lemn. O scară exterioară numită „omida” face aluzie la tuburile de sticlă cu scări rulante din clădirea pariziană; o altă scară deschisă din lemn, pe latura vestică, leagă cafeneaua și librăria de la parter de nivelul expozițional și de o terasă pe acoperiș. Zonele mai închise, de depozit și restaurare, au jaluzele metalice curbe pentru controlul luminii, iar restul exteriorului este din panouri de beton prefabricat. Tavanele spațiilor expoziționale au grinzi din oțel negru.\n\nChiambaretta spune că tema proiectului era o întrebare paradoxală: „cum expui ceea ce în mod normal rămâne invizibil?”. Dezeen notează că V&A East Storehouse (Diller Scofidio + Renfro) și Depot Boijmans Van Beuningen (MVRDV) combină și ele depozitul cu expunerea, iar clădirea Pompidou din Paris este închisă pentru cinci ani de renovare.",
+   "de_ce_conteaza": "Depozitele de artă devin spații vizitabile; anexa de la Massy aparține aceluiași curent ca V&A East Storehouse și Depot Boijmans Van Beuningen.",
+   "loc": "Massy, Franța",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/11/28/centre-pompidou-francilien-pca-stream/",
+    "data": "2026-11-28"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Pagina Centre Pompidou despre Centre Pompidou Francilien – Fabrique de l'Art",
+     "url": "https://www.centrepompidou.fr/en/lieu/centre-pompidou-francilien-fabrique-de-lart"
+    },
+    {
+     "titlu": "Pagina proiectului pe Archello",
+     "url": "https://archello.com/project/fabrique-de-lart"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/11/centre-pompidou-francilien-pca-stream-architecture-storage-exhibitions-france-cultural-infrastructure_dezeen_2364_hero.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a20"
+  }
+ ],
+ "versiune": "16a40e084ebd"
+}
