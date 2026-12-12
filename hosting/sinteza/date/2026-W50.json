@@ -1,0 +1,442 @@
+{
+ "id": "2026-W50",
+ "data": "2026-12-12",
+ "de_la": "2026-12-05",
+ "pana_la": "2026-12-12",
+ "interval": "5–12 decembrie 2026",
+ "titlu": "Deep TMS pentru depresia cu simptome PTSD și atomoxetină lichidă; apoi terapii pentru trauma din copilărie, tau fără efect, nichelați supraconductori, Guggenheim Abu Dhabi și Plantin-Moretus",
+ "introducere": "Ediția acoperă 5–12 decembrie 2026. La psihiatrie: autorizarea FDA pentru Deep TMS în depresia cu simptome PTSD, pe date necontrolate, soluția orală de atomoxetină și un studiu german despre personalitate în timpul tratamentului depresiei. Urmează un studiu randomizat despre terapiile traumei din copilărie, o meta-analiză despre inteligența emoțională, două rezultate din cercetarea Alzheimer, pâini amazoniene vechi de secole și supraconductibilitate în nichelați, două muzee și patru proiecte de arhitectură. Secțiunea de siguranță a medicamentelor lipsește: nu am verificat în această ediție comunicări oficiale ale agențiilor.",
+ "articole": [
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "FDA autorizează Deep TMS pentru depresia cu simptome PTSD, pe baza unui studiu fără grup de control",
+   "rezumat": "BrainsWay a primit extinderea indicației dispozitivului Deep TMS pentru adulți cu depresie majoră și simptome PTSD comorbide, dar dovezile provin dintr-un studiu retrospectiv, necontrolat.",
+   "text": "FDA a autorizat o indicație extinsă pentru sistemul Deep TMS al companiei BrainsWay: depresia majoră cu simptome PTSD comorbide, la adulți de 22 de ani sau mai mult, care nu au răspuns satisfăcător la antidepresive în episodul curent. Sistemul folosește o bobină H în formă de cască, care ajunge la regiuni corticale mai profunde și mai extinse decât bobinele în „8”. Pentru depresie, ținta obișnuită este cortexul prefrontal dorsolateral, iar ședințele sunt zilnice, ambulatorii, timp de mai multe săptămâni, fără anestezie.\n\nPotrivit Psychiatric Times, dovezile provin dintr-un studiu retrospectiv, în condiții reale, fără comparator, desfășurat în 28 de centre clinice din Statele Unite. Au fost tratați 661 de pacienți, iar 424 au intrat în analiza modificată pe intenție de tratament, evaluată la șase săptămâni. Compania raportează o ameliorare clinic semnificativă a simptomelor depresive la 76% dintre pacienți și a celor de PTSD la 77%, cu scăderi medii de aproximativ 9 puncte la PHQ-9 și 23 de puncte la PCL-5. Evenimentele adverse sunt descrise ca fiind în linie cu literatura despre TMS.\n\nLimitele sunt importante pentru un clinician: lipsește un grup sham, deci câștigul nu poate fi separat de răspunsul la placebo, evoluția naturală sau tratamentele concomitente; cifrele provin de la sponsor; comunicatul nu explică excluderea a 237 de pacienți din eșantionul tratat și nu definește „semnificativ clinic”; protocolul de stimulare nu este descris. Indicația nu acoperă pacienții fără tratament anterior. Rămân deschise întrebările despre durabilitatea efectului și despre eficacitatea în PTSD fără depresie.",
+   "de_ce_conteaza": "Este una dintre puținele indicații de neuromodulare formulate explicit pentru comorbiditatea depresie–PTSD, dar bazată pe date observaționale; un studiu controlat sham ar fi probele de care are nevoie practica.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/fda-clears-deep-tms-for-major-depression-with-comorbid-ptsd-symptoms",
+    "data": "2026-12-07"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul BrainsWay despre autorizarea FDA (7 decembrie 2026)",
+     "url": "https://www.brainsway.com/news_events/brainsway-announces-fda-clearance-expanding-deep-tms-indications-to-treat-major-depression-and-comorbid-ptsd-symptoms/"
+    },
+    {
+     "titlu": "Meta-analiza Rytwinski et al. (2013) despre comorbiditatea PTSD–depresie, J Trauma Stress",
+     "url": "https://pubmed.ncbi.nlm.nih.gov/23696449/"
+    },
+    {
+     "titlu": "Stimularea magnetică transcraniană (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Transcranial_magnetic_stimulation"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/540a737c2f726addaec00d56af66d7a0e72ba559-8448x4608.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a1"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Arayhu: FDA aprobă atomoxetina în soluție orală pentru ADHD, la copii de la 6 ani și adulți",
+   "rezumat": "Aprobarea privește o formă farmaceutică nouă, nu o moleculă nouă: soluție orală de atomoxetină pentru pacienții care înghit greu capsulele.",
+   "text": "Rosemont Pharmaceuticals a anunțat pe 7 decembrie 2026 aprobarea FDA pentru Arayhu, o soluție orală de atomoxetină, descrisă de Psychiatric Times drept alternativă lichidă la capsulele clasice. Indicația este cea cunoscută a atomoxetinei: ADHD la adulți și la pacienți pediatrici de la 6 ani în sus.\n\nProdusul va avea două concentrații: 8 mg/mL, așteptată în primul trimestru din 2027, și 4 mg/mL, în al doilea trimestru din 2027. Corespondența cu dozele capsulelor va fi stabilită prin etichetă. Rosemont intenționează să comercializeze produsul în baza unui acord exclusiv de licențiere și aprovizionare cu Hyloris Pharmaceuticals, semnat în decembrie 2025.\n\nAprobarea nu aduce un mecanism nou și niciun semnal nou de eficacitate. Argumentul companiei, bazat pe date din practica reală, vizează pacienții cu dificultăți la înghițirea formelor solide. Atomoxetina este un inhibitor selectiv al recaptării noradrenalinei, nu un stimulant și nu este substanță controlată; efectul se instalează în săptămâni, iar monitorizarea uzuală a frecvenței cardiace și a tensiunii arteriale rămâne valabilă. Compania citează peste 22 de milioane de oameni cu ADHD în SUA, dintre care circa 15,5 milioane adulți și 7 milioane copii.\n\nArticolul notează și considerații practice pentru familii: acuratețea măsurării dozei, gustul și păstrarea soluției. Aprobarea nu schimbă cine este eligibil pentru atomoxetină.",
+   "de_ce_conteaza": "Este o noutate de formulare, utilă practic pentru cine nu poate lua capsule; nu schimbă eficacitatea sau indicațiile atomoxetinei.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/fda-approves-arayhu-atomoxetine-oral-solution-for-adhd",
+    "data": "2026-12-07"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Atomoxetina (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Atomoxetine"
+    },
+    {
+     "titlu": "Tulburarea de deficit de atenție și hiperactivitate (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/16ad21cb352cfbc32d27dedada4c3c6dc56b8998-6240x3510.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a2"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Personalitatea se schimbă odată cu simptomele depresive în internare: neuroticismul scade, extraversia crește",
+   "rezumat": "Într-un studiu naturalist german cu 334 de pacienți internați, ameliorarea depresiei a mers împreună cu scăderea neuroticismului și creșterea extraversiei și a conștiinciozității.",
+   "text": "Un studiu publicat în Journal of Affective Disorders, de grupul lui Nils Opel și Mitja Back, a urmărit relația dintre cele cinci mari dimensiuni de personalitate și severitatea simptomelor depresive pe parcursul tratamentului. Datele provin de la 334 de pacienți cu tulburări afective sau psihotice, în principal depresie majoră, internați cel puțin patru săptămâni într-un spital universitar din Germania, sub tratament psihiatric obișnuit.\n\nPacienții au completat chestionare digitale la fiecare două săptămâni, de 3–5 ori, cu un instrument de 21 de itemi pentru depresie și unul de 15 itemi pentru Big Five. Scorurile de depresie au scăzut substanțial de la internare la externare. Neuroticismul mediu a scăzut, iar conștiinciozitatea și extraversia au crescut. Scăderile mai mari ale depresiei au însoțit scăderi mai mari ale neuroticismului și creșteri mai mari ale agreabilității, conștiinciozității și extraversiei.\n\nLa nivelul simptomelor individuale, un neuroticism mai ridicat în timpul tratamentului s-a asociat cu o ameliorare mai lentă a multor simptome, între care tristețea, vinovăția, iritabilitatea, insomnia și pierderea apetitului. Agreabilitatea s-a legat de o ameliorare mai rapidă a autoblamării și a vinovăției, iar extraversia, de o ameliorare mai rapidă a capacității de muncă, a tristeții și a pesimismului. Conștiinciozitatea nu a arătat o legătură solidă cu ritmul de recuperare al simptomelor individuale.\n\nAutorii și relatarea notează limitele: studiu fără grup de control, deci nu poate stabili cauzalitatea; măsurători prin autoraportare, posibil colorate de starea afectivă; un instrument de personalitate scurt. Rezultatele sunt medii și nu prezic evoluția unui pacient anume.",
+   "de_ce_conteaza": "Datele sugerează că părți din ceea ce se numește „personalitate” se mișcă împreună cu episodul depresiv, ceea ce cere prudență în interpretarea trăsăturilor evaluate în plină criză.",
+   "loc": "Germania",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/personality-traits-shift-alongside-depression-symptoms-during-psychiatric-treatm/",
+    "data": "2026-12-10"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, Journal of Affective Disorders (DOI)",
+     "url": "https://doi.org/10.1016/j.jad.2026.122173"
+    },
+    {
+     "titlu": "Modelul celor cinci mari factori de personalitate (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Big_Five_personality_traits"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2025/09/psychiatrist-or-therapist.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a3"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Terapia psihodinamică pentru traumă, non-inferioară terapiei STAIR în PTSD după maltratare în copilărie",
+   "rezumat": "Într-un studiu randomizat german cu 363 de adulți, ambele terapii au redus mult simptomele PTSD față de lista de așteptare, cu efecte practic identice.",
+   "text": "JAMA Psychiatry a publicat pe 9 decembrie 2026 studiul ENHANCE, un trial randomizat, cu evaluatori orbi, de non-inferioritate, desfășurat în universități din cinci orașe germane între august 2020 și august 2024. Participanții au fost adulți de 18–65 de ani cu PTSD legat de maltratarea în copilărie: 363 randomizați, 341 analizați (vârsta medie 38,5 ani; 270 de femei, 63 de bărbați, 7 persoane non-binare).\n\nAu fost comparate două terapii cu manual, de până la 24 de ședințe sau 24 de săptămâni: psihoterapia psihodinamică centrată pe traumă (TF-PDT) și terapia narativă STAIR (SNT), ambele față de o listă de așteptare cu atenție minimă. Rezultatul principal a fost scorul total CAPS-5, cu o margine de non-inferioritate predefinită de 4,11 puncte.\n\nAmbele terapii au fost superioare listei de așteptare, cu aceeași mărime de efect mare (d = −1,18; P < 0,001). Diferența dintre SNT și TF-PDT după tratament a fost de −0,05 puncte CAPS-5 (IÎ 97,5%: −3,83 până la 3,72), deci TF-PDT este non-inferioară; analizele per-protocol și de sensibilitate au concordat. Superioritatea uneia dintre terapii nu a fost semnificativă (P ≥ 0,49). Răspunsul a fost de 39% (55 din 140) la SNT și 42% (57 din 135) la TF-PDT; remisiunea, 26% (36 din 140), respectiv 24% (32 din 135).\n\nAutorii concluzionează că ambele tratamente sunt eficiente și că ratele aproape identice de răspuns și remisiune sugerează lipsa unei diferențe de eficacitate la nivel individual, dar subliniază nevoia de confirmare în alte studii. Finanțarea nu apare în textul consultat.",
+   "de_ce_conteaza": "Pentru pacienții cu traumă complexă din copilărie, rezultatul arată că o abordare psihodinamică structurată este o opțiune de primă linie la fel de eficace ca una narativ-cognitivă; remisiunea, de circa un sfert, rămâne totuși modestă.",
+   "loc": "Germania",
+   "sursa": {
+    "nume": "JAMA Psychiatry",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857840",
+    "data": "2026-12-09"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Protocolul studiului (BMJ Open, 2020)",
+     "url": "https://bmjopen.bmj.com/content/10/12/e040123"
+    },
+    {
+     "titlu": "Stresul posttraumatic complex (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Complex_post-traumatic_stress_disorder"
+    }
+   ],
+   "imagine": null,
+   "id": "a4"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Meta-analiză pe 609.000 de oameni: avantajul femeilor la inteligența emoțională e mic și depinde de test",
+   "rezumat": "Avantajul femeilor este mic și depinde mult de felul de măsurare: la testele de performanță diferența este mult mai mare decât la chestionare.",
+   "text": "Mary Hausfeld, Vera Hampel, Leon Bach și Jochen Menges au publicat în revista Emotion o meta-analiză despre diferențele de gen în inteligența emoțională, relatată de PsyPost pe 11 decembrie 2026. Analiza reunește 1.279 de articole, 1.428 de eșantioane și 609.278 de participanți, copii și adulți, din 76 de țări, pe aproximativ 28 de ani de cercetare. Au fost căutate articole, teze și disertații până la sfârșitul lui 2023, iar autorii au cerut cercetătorilor statistici nepublicate. Eșantioanele clinice au fost excluse.\n\nFemeile au avut scoruri ușor mai mari la inteligența emoțională generală. Avantajul a fost mic spre moderat la înțelegerea emoțiilor, mic la recunoaștere și foarte mic la reglare. A fost mai mare pentru abilitățile orientate spre ceilalți; la reglarea orientată spre sine, diferența a favorizat ușor bărbații.\n\nFormatul măsurării contează: la testele de performanță avantajul femeilor este mult mai mare, de aproximativ patru ori față de chestionare, iar la reglare, autoraportarea nu arată o diferență semnificativă. Diferența generală este mai mare în America de Nord și Centrală și în Europa și aproape zero în alte regiuni, crește în eșantioanele mai vârstnice și s-a redus în datele mai recente, mai ales la copii și adolescenți. La femeile lider, avantajul la recunoaștere a părut mai mare, dar după corectarea pentru datele suprapuse, diferențele legate de funcție nu au fost semnificative.\n\nMeta-analiza este observațională și nu poate stabili cauze; socializarea și factorii biologici rămân ambele posibile. Relatarea nu raportează mărimi de efect numerice și nu spune dacă studiul a fost preînregistrat. Majoritatea studiilor nu au raportat medii separate pe sexe, iar în unele regiuni predomină autoraportarea.",
+   "de_ce_conteaza": "Concluzia utilă este metodologică: o parte din „diferența de gen” depinde de instrumentul folosit, ceea ce face riscante generalizările dintr-un singur tip de test.",
+   "loc": "76 de țări (meta-analiză)",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/new-psychology-research-on-609000-people-challenges-the-idea-that-women-are-more-emotionally-intelligent-across-the-board/",
+    "data": "2026-12-11"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Meta-analiza originală, Emotion (DOI)",
+     "url": "https://doi.org/10.1037/emo0001733"
+    },
+    {
+     "titlu": "Inteligența emoțională (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Emotional_intelligence"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/12/emotional-intelligence-regulation.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a5"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Voyager oprește anticorpul anti-tau VY7523 în Alzheimer: tau din LCR a scăzut peste 70%, dar nu și pe PET",
+   "rezumat": "Studiul cu doze multiple crescânde, pe 56 de participanți, a îndeplinit criteriul de siguranță, dar nu a încetinit acumularea de tau măsurată prin PET.",
+   "text": "Voyager Therapeutics a anunțat pe 10 decembrie 2026 că oprește dezvoltarea lui VY7523, un anticorp anti-tau care ține de regiunea C-terminală și care ar trebui să blocheze răspândirea tau patologic. Studiul a fost multicentric, randomizat, dublu-orb, controlat cu placebo, cu doze multiple crescânde administrate lunar intravenos, la persoane cu Alzheimer incipient (deficit cognitiv ușor din boala Alzheimer sau Alzheimer ușor). Articolul nu precizează faza studiului.\n\nAu participat 56 de persoane în trei cohorte de doză. Criteriul principal, siguranța și tolerabilitatea, a fost îndeplinit: medicamentul a fost bine tolerat, fără anomalii imagistice legate de amiloid (ARIA) și fără anticorpi anti-medicament apăruți sub tratament, iar expunerea serică a fost proporțională cu doza.\n\nCriteriul secundar-cheie, încetinirea acumulării de tau patologic pe PET, nu a fost atins. Angajarea țintei a fost totuși evidentă: nivelurile din lichidul cefalorahidian ale tau care conține domeniul de legare la microtubuli au scăzut cu peste 70%. Compania va prezenta rezultatele detaliate la o reuniune medicală viitoare.\n\nVoyager își mută atenția pe VY1706, o terapie genică administrată într-o singură doză intravenoasă, capabilă să traverseze bariera hematoencefalică și să scadă producția de tau; a primit aprobare IND de la FDA în 2026, iar compania așteaptă o actualizare privind dozarea în lunile următoare, în funcție de înrolare.",
+   "de_ce_conteaza": "Rezultatul reamintește că reducerea unui biomarker din LCR nu garantează efect pe imagistică sau clinic, iar ținta tau rămâne nevalidată.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/vy7523-for-alzheimer-disease-fails-to-meet-key-secondary-endpoint-development-discontinued",
+    "data": "2026-12-10"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Proteina tau (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Tau_protein"
+    },
+    {
+     "titlu": "Boala Alzheimer (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Alzheimer%27s_disease"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/ba550d7dc43ac460719547b82ae2258d1953d638-8500x4000.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a6"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Placa amiloidă reapare lent după oprirea donanemabului: model pe peste 3.600 de participanți",
+   "rezumat": "O analiză farmacocinetică pooled estimează o reacumulare de 2,4 centiloizi pe an, dar se bazează pe extrapolări și pe un marcator surogat.",
+   "text": "O analiză pooled farmacocinetică și farmacodinamică a donanemabului, publicată pe 9 decembrie 2026 în Alzheimer's & Dementia (primul autor: Gueorguieva I), a folosit date din cinci studii, între care TRAILBLAZER-ALZ 2 și 6. Modelul de farmacocinetică a inclus 3.606 participanți tratați; analiza răspunsului amiloid, 2.911 tratați și 1.001 pe placebo. Participanții aveau Alzheimer simptomatic incipient (deficit cognitiv ușor sau demență ușoară), amiloid crescut și MMSE 20–28.\n\nTratamentul era considerat încheiat când amiloidul scădea sub 11 centiloizi la o scanare PET sau sub 25 la două scanări consecutive. Reacumularea plăcii după oprire a fost estimată la 2,4 centiloizi pe an (față de 2,8 în modelul anterior). Dintre cei care au terminat tratamentul la săptămâna 52, 89% (IP 90%: 85–94%) au rămas sub pragul de 24,1 centiloizi până la săptămâna 154; extrapolat la circa 260 de săptămâni, 67% (63–71%). Timpul de înjumătățire al reacumulării a fost de 14,2 ani.\n\nSchema modificată de titrare (350, 700 și 1.050 mg înainte de 1.400 mg) a fost non-inferioară ca expunere schemei standard. Titrurile mari de anticorpi anti-medicament au scăzut concentrația la nivel stabil cu 31%, fără efect relevant asupra reducerii plăcii. În simulări, începerea timpurie a tratamentului a dat o încetinire mai susținută a declinului pe CDR-SB decât începerea întârziată.\n\nLimitele sunt serioase: proiecțiile la 260 de săptămâni sunt extrapolări, nu există grup placebo real după săptămâna 76, participanții care au sărit peste extensie aveau deficite mai mari, iar amiloidul PET este un marcator surogat. Siguranța nu a fost analizată, deci considerentele privind monitorizarea ARIA rămân neschimbate.",
+   "de_ce_conteaza": "Dacă reacumularea rămâne lentă, ar putea fi discutate scheme de tratament cu oprire, dar beneficiul clinic al unei astfel de strategii nu este demonstrat de această analiză.",
+   "loc": "Alzheimer's & Dementia",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/alzheimer-disease-plaque-reaccumulation-stays-slow-after-donanemab-treatment-completion",
+    "data": "2026-12-09"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Donanemab (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Donanemab"
+    },
+    {
+     "titlu": "Boala Alzheimer (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Alzheimer%27s_disease"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/f6f7d444ab45e6770f43a63f835bfa6d64658dd4-6144x4096.jpg?w=1200&fit=max&q=75&fm=jpg",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a7"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Pâini îngropate în Amazonia, luate drept ciuperci, arată o tradiție indigenă de peste 750 de ani",
+   "rezumat": "Un studiu din Science identifică „pâinile indienilor” fermentate în pământ și argumentează pentru origini independente ale pâinii în Amazonia.",
+   "text": "O echipă condusă de Laura Pereira Furquim (Universitatea din São Paulo), cu Carlos Augusto da Silva, arheolog indigen la Universitatea Federală din Amazonas, și Patrick Roberts, de la Institutul Max Planck de Geoantropologie, a publicat în Science un studiu despre pâini arheologice din Amazonia. Materialele, care fuseseră clasificate anterior drept ciuperci, sunt cunoscute local drept pães-de-índio, pâini făcute de diverse comunități indigene.\n\nPâinile erau îngropate pentru păstrare și fermentare și consumate după ani. Cele studiate au vârste de la cel puțin 750 de ani până în perioada colonială, posibil până în secolul XX. Printre situri apar Punaenã și „Brutăria Punaenã”, într-o pădure de nuci braziliene probabil gestionată în trecut de populații indigene.\n\nEchipa a combinat datarea cu radiocarbon cu analiza granulelor de amidon, a reziduurilor lipidice și a microstructurilor. Ingredientele identificate sunt manioc, cartof dulce, igname și cartoful mairá, plus porumb, ardei și palmieri.\n\nAutorii susțin că pâinile indică origini multiple și independente ale producției de pâine, separate de tradiția grâului, orzului și secarei din Levant și Europa, și că tuberculii ar fi putut ajuta fermentarea aluatului. Ei sugerează și că păstrarea acestor alimente în timpul colonizării poate lămuri securitatea alimentară și migrațiile forțate ale populațiilor indigene.",
+   "de_ce_conteaza": "Mută începuturile pâinii dintr-o singură arie de origine într-o poveste cu centre multiple, cu argumente bazate pe date directe și nu pe analogii.",
+   "loc": "Amazonia braziliană",
+   "sursa": {
+    "nume": "Phys.org (relatare a Societății Max Planck)",
+    "url": "https://phys.org/news/2026-12-mistaken-fungi-loaves-reveal-indigenous.html",
+    "data": "2026-12-11"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, Science (DOI)",
+     "url": "https://dx.doi.org/10.1126/science.aee9865"
+    },
+    {
+     "titlu": "Manioc (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Cassava"
+    }
+   ],
+   "imagine": null,
+   "id": "a8"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Supraconductibilitate în nichelați la presiune mare, aproape de temperatura azotului lichid",
+   "rezumat": "Cercetători de la Stanford și SLAC au păstrat supraconductibilitatea unei folii ultrasubțiri de nichelat sub presiuni de până la 90 GPa; aplicațiile sunt departe.",
+   "text": "Un grup de la Universitatea Stanford și SLAC National Accelerator Laboratory, cu cercetători afiliați și la Universitatea din Chicago, a raportat în Nature o supraconductibilitate la temperaturi apropiate de punctul de fierbere al azotului lichid (aproximativ −196 °C) într-un nichelat. Autorii principali sunt Yonghun Lee și Xin Wei; coordonatori sunt Harold Hwang, Wendy Mao și Yu Lin.\n\nMaterialul este o peliculă de nichelat cu strat infinit, Nd0,85Sr0,15NiO2, groasă de doar câțiva nanometri și detașată de substrat cu ajutorul unui strat solubil în apă. A fost comprimată într-o celulă cu nicovală de diamant până la 90 de gigapascali. Echipa a măsurat rezistența electrică sub presiune și a urmărit schimbările structurale prin difracție de raze X.\n\nRelatarea nu indică o temperatură de tranziție exactă, ci doar că supraconductibilitatea s-a menținut apropiindu-se de temperatura azotului lichid (aproximativ 77 K). Presiunea maximă a fost de 90 GPa, într-o celulă cu nicovală de diamant.\n\nLimitele sunt notate deschis: diamantele au crăpat la presiunea cea mai mare atinsă, așa că experimentul s-a oprit acolo, iar echipa încearcă să meargă mai sus. Folia este foarte fragilă. Hwang spune că aplicațiile sunt „încă foarte departe”; rezultatul este o etapă fundamentală, nu un material utilizabil.",
+   "de_ce_conteaza": "Menținerea supraconductibilității într-o familie nouă de materiale, la presiune, arată direcția în care ar putea fi căutate compuși funcționali la temperaturi mai ușor de atins.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Phys.org (relatare a Universității Stanford)",
+    "url": "https://phys.org/news/2026-12-pressure-nickelate-superconductivity-liquid-nitrogen.html",
+    "data": "2026-12-11"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, Nature (DOI)",
+     "url": "https://doi.org/10.1038/s41586-026-11385-8"
+    },
+    {
+     "titlu": "Supraconductibilitatea (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Superconductivity"
+    }
+   ],
+   "imagine": null,
+   "id": "a9"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Muzeul Plantin-Moretus din Anvers, redeschis după patru luni de renovare, la 450 de ani de la tipografie",
+   "rezumat": "Expoziția permanentă a fost regândită în jurul legăturilor dintre istoria artistică, domestică și comercială a casei-tipografie, înscrisă pe lista UNESCO.",
+   "text": "Muzeul Plantin-Moretus din Anvers, fosta tipografie înscrisă în 2005 pe Lista Patrimoniului Mondial UNESCO, s-a redeschis sâmbătă, 5 decembrie 2026, după patru luni de renovare, potrivit The Art Newspaper. Redeschiderea marchează 150 de ani de la transformarea casei în muzeu și 450 de ani de la înființarea tipografiei Officina Plantiniana, în 1576, de Christophe Plantin și Jeanne Rivière; casa a fost un centru tipografic european timp de trei secole.\n\nExpozițiile permanente au fost reproiectate pentru a lega istoria artistică, domestică și comercială a casei și pentru a arăta cum erau folosite spațiile. Au fost adăugate o aplicație, ecrane digitale în formă de carte și filme ale directorului de imagine Koen Broos. Prese, litere, poansoane, matrițe, plăci de cupru și blocuri de lemn explică procesul de producție. Salonul original, bibliotecile și atelierul de tipar primesc o atenție reînnoită, iar o bucătărie din secolul al XVIII-lea a fost recreată împreună cu arheologul alimentar Jeroen van Vaerenbergh, pe baza listelor de cumpărături și a inventarelor casei.\n\nColecția numără peste 40.000 de cărți și 69.000 de stampe, cele mai vechi două prese de tipar păstrate, Theatrum Orbis Terrarum, descris drept primul atlas modern, și lucrări de Rubens: proiecte pentru 23 de cărți ilustrate, peste 20 de portrete de familie comandate de Balthasar Moretus și Seneca murind (circa 1613–1616). Pe un perete întreg se află Labore et Constantia (1640), de Erasmus Quellinus II. Povestea se limitează la primele trei generații ale familiei, iar cărțile și stampele din secolele XVI–XVII sunt rotite periodic.\n\nArticolul nu indică costul renovării sau arhitecții implicați.",
+   "de_ce_conteaza": "Redeschiderea readuce la vedere unul dintre cele mai bine păstrate ansambluri ale istoriei tiparului european, cu un discurs muzeal care leagă obiectele de viața casei.",
+   "loc": "Anvers, Belgia",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/08/antwerp-museum-housing-worlds-oldest-printing-pressesand-dozens-of-works-by-rubensreopens-after-major-renovation",
+    "data": "2026-12-08"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Muzeul Plantin-Moretus (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Plantin-Moretus_Museum"
+    },
+    {
+     "titlu": "Peter Paul Rubens (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/6e26668163e9d4de81737eb3b76cccc8d44be0d3-6946x4628.jpg?rect=0,230,6946,4168&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a10"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Penn Museum își redeschide sălile de Egipt antic după un proiect de 62,3 milioane de dolari",
+   "rezumat": "Prima fază a celei mai ample transformări din istoria de 139 de ani a muzeului include capela mormântului lui Kaipure, reasamblată, și sicriul de cedru al guvernatorului Ahanakht.",
+   "text": "Penn Museum, din cadrul Universității din Pennsylvania, deschide pe 12 decembrie sălile de Egipt reconceput, în aripa Eckley B. Coxe, construită special în 1926, conform The Art Newspaper. Este prima fază a unui proiect de 62,3 milioane de dolari, descris drept cea mai mare transformare din istoria de 139 de ani a muzeului.\n\nNoile săli de la parter, Egypt Galleries: Life and Afterlife, au 7.000 de picioare pătrate (circa 650 m²) și peste 1.000 de obiecte din aproximativ 4.000 de ani, de la perioada predinastică la cea romană. Sălile de la etaj, Egypt and Nubia Galleries: Royalty and Religion, inclusiv Palatul lui Merenptah cu coloane de 30 de picioare, vor fi redeschise în 2029.\n\nPiesa centrală este capela mormântului lui Kaipure (circa 2350 î.Hr.), reasamblată astfel încât vizitatorii pot intra în ea pentru prima dată din anii 1990; „ușa falsă” de cinci tone a fost conservată. Sicriul de cedru, vechi de 4.000 de ani, al guvernatorului provincial Ahanakht este expus pentru prima oară, pe un suport făcut la comandă. Sunt prezentate și obiecte de zi cu zi (oglinzi, pensete, bijuterii), papirusuri și mumii de animale, între care un crocodil, o pisică și păsări; o aplicație interactivă explică gramatica hieroglifelor.\n\nMuzeul deține aproape 50.000 de artefacte egiptene, una dintre cele mai mari colecții din SUA. Jennifer Houser Wegner, curatoarea colecției egiptene, spune că aproape jumătate dintre obiecte sunt noi în expoziție sau nu au mai fost expuse de mult timp.",
+   "de_ce_conteaza": "Reamenajarea scoate la lumină o colecție mare, în mare parte rar văzută, și propune o lectură prin viața de zi cu zi și prin ritualurile funerare.",
+   "loc": "Philadelphia, Statele Unite",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/09/philadelphias-penn-museum-unveils-radical-overhaul-of-its-ancient-egypt-displays",
+    "data": "2026-12-09"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Penn Museum (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Penn_Museum"
+    },
+    {
+     "titlu": "Egiptul antic (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Ancient_Egypt"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/6d6e6272e5dd24f8aa76feeb9faa64a6354f0f3f-1800x1474.jpg?rect=0,197,1800,1080&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a11"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Guggenheim Abu Dhabi, ultima mare clădire a lui Frank Gehry, se deschide publicului",
+   "rezumat": "Muzeul de pe insula Saadiyat, proiectat în 2006 și întârziat ani de zile, are 84.000 m², 28 de galerii și zece conuri de până la 88 m.",
+   "text": "Muzeul Guggenheim Abu Dhabi, proiectat de Frank Gehry, s-a deschis publicului pe 11 decembrie 2026, pe insula Saadiyat, potrivit Dezeen. Gehry a murit în decembrie 2025, la 96 de ani, iar clădirea este ultima sa mare construcție muzeală; designul a fost dezvăluit în 2006, iar finalizarea era programată inițial pentru 2025.\n\nForma deconstructivistă este dominată de conuri răsfirate peste acoperiș, înalte de până la 88 de metri și concepute pentru ventilație și umbrire. Nouă sunt placate cu plasă de oțel inoxidabil, iar unul este finisat în onix și sticlă. Aria totală este de 84.000 de metri pătrați, ceea ce face din muzeu cea mai mare dintre cele patru sedii Guggenheim și a doua clădire Guggenheim a lui Gehry, după Bilbao (1997).\n\nInteriorul are 28 de galerii, plus artă expusă în cele zece conuri, toate legate de un atriu central. Expoziția inaugurală prezintă designul clădirii, cu schițe și machete timpurii. Complexul include un centru de artă și tehnologie, o facilitate educațională pentru copii, arhive, bibliotecă și laborator de conservare.\n\nMohamed Khalifa Al Mubarak, președintele departamentului de cultură al Abu Dhabi și al Guggenheim Abu Dhabi, a spus că muzeul a fost „conceput pentru toată lumea”. Alte proiecte ale lui Gehry în oraș, sala Dar al Funoon și o sală de concerte pentru tineret, sunt încă în dezvoltare. În apropiere se află Zayed National Museum (Foster + Partners) și Louvre Abu Dhabi (Jean Nouvel).",
+   "de_ce_conteaza": "Încheie un proiect început acum două decenii și completează un cartier muzeal care adună arhitectură de autor, după moartea celui care i-a dat forma.",
+   "loc": "Abu Dhabi, Emiratele Arabe Unite",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/10/frank-gehry-guggenheim-abu-dhabi-opens/",
+    "data": "2026-12-10"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Guggenheim Abu Dhabi (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Guggenheim_Abu_Dhabi"
+    },
+    {
+     "titlu": "Frank Gehry (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Frank_Gehry"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/12/frank-gehry-guggenheim-abu-dhabi-opens-hero_dezeen_2364_col_0.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a12"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "OMA proiectează la Daegu o galerie de artă media care se deschide spre un fost rezervor de apă",
+   "rezumat": "Două planuri curbe formează acoperișul și podeaua galeriei Yeonhoji; un cilindru de sticlă de 10 m face din peisaj parte a expoziției.",
+   "text": "OMA a prezentat pe 7 decembrie 2026 proiectul Yeonhoji Media Art Gallery, din Daegu, Coreea de Sud, aflat lângă un fost rezervor de apă, potrivit Dezeen. Clientul este administrația districtului Suseong, iar biroul lucrează cu arhitectul local Atelier Bosquet și cu partenerul curatorial german ZKM. Clădirea va găzdui Bienala Internațională Suseong.\n\nAcoperișul și podeaua sunt două plane curbe care se îngustează spre o bandă îngustă de ferestre pe trei fațade și se lărgesc spre apă. Vizitatorii intră sub o curbă în consolă și străbat expoziția înainte de a ajunge la peisaj. OMA spune că s-a inspirat din pavilioanele templelor de munte coreene, în special din Anyangru, de la templul Buseoksa.\n\nÎn interior, un cilindru de sticlă lat de 10 metri poate arăta vederea spre rezervor, artă imersivă sau ambele; după OMA, rezervorul devine astfel „o variabilă curatorială”. Lucrările de construcție sunt așteptate să înceapă în aprilie 2027. Relatarea nu indică suprafața totală, materialele (în afară de sticlă) și nici data finalizării. Pentru un vizitator, ordinea este deci intrarea pe sub curba în consolă, expoziția și, la final, peisajul.",
+   "de_ce_conteaza": "Proiectul leagă un format expozițional digital de un peisaj natural și de o tipologie tradițională coreeană, o miză rară într-o galerie de artă media.",
+   "loc": "Daegu, Coreea de Sud",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/07/yeonhoji-media-art-gallery-oma-south-korea/",
+    "data": "2026-12-07"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Prezentarea proiectului pe designboom",
+     "url": "https://www.designboom.com/architecture/oma-yeonhoji-media-art-gallery-former-reservoir-south-korea-chris-van-duijn/"
+    },
+    {
+     "titlu": "OMA (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Office_for_Metropolitan_Architecture"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2026/12/yeonhoji-media-art-gallery-oma-south-korea-hero_dezeen_2364_col_1.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a13"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Tod Williams și Billie Tsien primesc Medalia de Aur a AIA pentru „impact civic durabil”",
+   "rezumat": "Cea mai înaltă distincție a Institutului American al Arhitecților merge la un birou cunoscut pentru Obama Presidential Center, Geffen Hall și clădirea Fundației Barnes.",
+   "text": "Institutul American al Arhitecților (AIA) a anunțat pe 10 decembrie 2026 că Tod Williams și Billie Tsien primesc Medalia de Aur, potrivit Dezeen, care o numește Medalia de Aur AIA 2027. Distincția există din 1907 și se acordă anual pentru „o influență durabilă asupra teoriei și practicii arhitecturii”. AIA a citat „design atent, impact civic durabil și un angajament constant față de arhitectura în slujba binelui public”.\n\nCei doi conduc la New York biroul Tod Williams Billie Tsien Architects, înființat în 1997. Williams, originar din Detroit, a studiat la Princeton; Tsien, din Ithaca, a studiat arte plastice la Yale și arhitectură la Universitatea Californiei. Au predat la Cooper Union, Yale, Harvard și Universitatea din Pennsylvania.\n\nPrintre proiecte se numără Obama Presidential Center din Chicago, la care au fost numiți în 2016 și care s-a deschis în vara lui 2026, remodelarea sălii David Geffen de la Lincoln Center și noua clădire a Fundației Barnes din Philadelphia. Au primit și National Medal of Arts (2013). Tsien a prezidat Comisia de Arte Frumoase din 2021 și a plecat în 2025, la expirarea mandatului.\n\nAIA spune că lucrările lor pun accent pe lumină, textură și un puternic sens al locului. Un membru al juriului, Anne Marie Duval Decker, a descris arhitectura lor ca „riguroasă artistic, profundă material și profund umană”. Anteriori laureați sunt Shigeru Ban (2026) și Deborah Berke (2025).",
+   "de_ce_conteaza": "Premiul consacră o arhitectură de instituții publice și culturale, într-un an în care cel mai vizibil proiect al biroului, centrul prezidențial din Chicago, a fost deschis.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Dezeen",
+    "url": "https://www.dezeen.com/2026/12/10/aia-gold-medal-2026-tod-williams-billie-tsien/",
+    "data": "2026-12-10"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Medalia de Aur AIA (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/AIA_Gold_Medal"
+    },
+    {
+     "titlu": "Tod Williams Billie Tsien Architects (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Tod_Williams_Billie_Tsien_Architects"
+    }
+   ],
+   "imagine": {
+    "url": "https://static-2026.dezeen.com/uploads/2019/09/2019-praemium-imperiale-winners-tod-williams-billie-tsien-portrait-taylor-jewell-sq.jpg",
+    "credit": "Dezeen"
+   },
+   "id": "a14"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Un campus vertical din teracotă perforată la Dakar: „un sat vertical” pentru peste 3.000 de studenți",
+   "rezumat": "Campusul ISM Baobab, de Bechu & Associés, reduce cu circa 60% aportul solar direct și renunță la aerul condiționat centralizat, potrivit echipei de proiect.",
+   "text": "Designboom a prezentat pe 11 decembrie 2026 Baobab, campusul ISM din Dakar, Senegal, terminat în 2025 de Bechu & Associés (arhitect principal Anthony Bechu), cu arhitectul asociat Oscare Afrique și consultant de mediu Atelier Franck Boutté. Clientul este Galileo Studialis / ISM. Clădirea are nouă niveluri, spațiu pentru peste 3.000 de studenți și adăpostește școlile de management, drept, inginerie și științe politice, pe un teren urban foarte îngust. Relatarea nu dă suprafața.\n\nProiectul este gândit ca „un sat vertical”, cu spații sociale exterioare suspendate deasupra orașului. Planul se inspiră din străzile și piețele satelor tradiționale senegaleze, așezate în jurul unui volum central deschis. Scări albe în zigzag leagă etajele, cu deschideri tăiate în fațadă, iar spațiile de învățare informală ocupă mare parte din perimetru, de-a lungul coridoarelor deschise.\n\nPielea clădirii este din teracotă perforată, cu elemente mici dispuse ca la tabla de șah, suspendate într-un cadru metalic. Stâlpii și grinzile sunt vopsiți în roșu, iar terasa de pe acoperiș are pânze textile crem.\n\nEchipa de proiect spune că ecranele de teracotă și terasele adânci reduc aportul solar direct anual cu aproximativ 60%, că ventilația folosește vânturile dominante și că nu există aer condiționat centralizat; cifra aparține proiectanților, nu unei măsurători independente.",
+   "de_ce_conteaza": "Arată o soluție climatică locală pentru un campus dens, într-o regiune în care arhitectura contemporană este mai rar prezentată în presa de specialitate.",
+   "loc": "Dakar, Senegal",
+   "sursa": {
+    "nume": "designboom",
+    "url": "https://www.designboom.com/architecture/perforated-terracotta-bechu-associes-university-campus-senegal-dakar-baobab/",
+    "data": "2026-12-11"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Dakar (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Dakar"
+    },
+    {
+     "titlu": "Terracota (Wikipedia, engleză)",
+     "url": "https://en.wikipedia.org/wiki/Terracotta"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.designboom.com/twitterimages/uploads/2026/12/baobab-ism-agence-darchitecture-bechu-associes-senegal-designboom-FB.jpg",
+    "credit": "designboom"
+   },
+   "id": "a15"
+  }
+ ],
+ "versiune": "7ed0a155a054"
+}

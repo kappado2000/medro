@@ -1,6 +1,15 @@
 {
- "actualizat": "2026-12-05",
+ "actualizat": "2026-12-12",
  "editii": [
+  {
+   "id": "2026-W50",
+   "data": "2026-12-12",
+   "interval": "5–12 decembrie 2026",
+   "titlu": "Deep TMS pentru depresia cu simptome PTSD și atomoxetină lichidă; apoi terapii pentru trauma din copilărie, tau fără efect, nichelați supraconductori, Guggenheim Abu Dhabi și Plantin-Moretus",
+   "articole": 15,
+   "imagine": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/540a737c2f726addaec00d56af66d7a0e72ba559-8448x4608.jpg?w=1200&fit=max&q=75&fm=jpg",
+   "versiune": "7ed0a155a054"
+  },
   {
    "id": "2026-W49",
    "data": "2026-12-05",
