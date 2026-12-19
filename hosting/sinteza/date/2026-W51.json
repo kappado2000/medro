@@ -1,0 +1,540 @@
+{
+ "id": "2026-W51",
+ "data": "2026-12-19",
+ "de_la": "2026-12-12",
+ "pana_la": "2026-12-19",
+ "interval": "12–19 decembrie 2026",
+ "titlu": "Azetukalner în faza 3 pentru depresie și Erzofri la șase săptămâni; apoi contactul scurt după internare, inteligența la niveluri diferite, sac-TMT în cancerul de sân, Higgs în doi muoni, fotografia de la înmormântarea lui Van Gogh și „Sun Rock” din Taiwan",
+ "introducere": "Psihiatria deschide ediția cu rezultatele pozitive de fază 3 pentru azetukalner în depresia majoră, cu aprobarea FDA a unei scheme la șase săptămâni pentru Erzofri și cu o analiză care leagă depresia de o reacție inflamatorie mai mare. Urmează un studiu despre contactul scurt după internarea psihiatrică, un rezultat negativ pentru antrenamentul metacognitiv în tulburarea bipolară, trei lucrări de psihologie, două de medicină, trei de știință și trei din artă, între care o fotografie necunoscută de la înmormântarea lui Van Gogh. Arhitectura merge de la o clădire solară din Taiwan la o bibliotecă proiectată împreună cu copiii, în Cape Town.",
+ "articole": [
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Azetukalner a învins placebo în faza 3 în depresia majoră: −3,94 puncte HAMD-17 la șase săptămâni",
+   "rezumat": "Xenon anunță rezultate pozitive din studiul de fază 3 X-NOVA2 pentru azetukalner în monoterapie, dar datele sunt comunicate de companie, iar abandonurile din cauza efectelor adverse au fost frecvente.",
+   "text": "Xenon a anunțat rezultatele principale (topline) ale studiului de fază 3 X-NOVA2, randomizat, dublu-orb, controlat cu placebo și multicentric, în care azetukalner, un modulator al canalelor de potasiu, a fost administrat în monoterapie, 20 mg o dată pe zi, împreună cu alimente, la adulți cu depresie majoră moderată până la severă. Analiza pe intenție de tratament a inclus 357 de participanți, iar analiza de siguranță 354; numărul pe brațe nu apare în articolul citit.\n\nObiectivul principal, modificarea scorului HAMD-17 la săptămâna 6, a fost de −3,94 puncte față de placebo (P=0,00000052). Dintre obiectivele secundare cheie, scorul SHAPS, care măsoară anhedonia, a scăzut cu 3,28 puncte față de placebo la săptămâna 6 (P=0,000033), iar diferența HAMD-17 la săptămâna 1 a fost de −3,22 (P=0,00000003).\n\nProfilul de siguranță contează pentru prescriptor. Amețeala a apărut la 24,9% față de 4,0% sub placebo, cefaleea la 14,7% față de 9,6%, somnolența la 13,6% față de 4,5%, uscăciunea gurii la 7,9% față de 3,4%, visele anormale la 7,3% față de 1,1%, iar halucinațiile la 3,4% față de 0,6%. Un caz de tulburare psihotică indusă de substanțe (0,6%) a fost apreciat ca fără legătură cu medicamentul. Întreruperea tratamentului din cauza evenimentelor adverse a fost de 19,8% față de 1,7%; nu au existat evenimente adverse grave legate de tratament.\n\nSunt date de companie, fără evaluare externă și fără alte detalii despre analiza statistică în articolul citit; numărul de identificare din registrul de studii nu apare pe pagină.",
+   "de_ce_conteaza": "Un al doilea studiu de fază 3 pozitiv ar susține un antidepresiv cu mecanism nou, dar rata mare de abandon și amețeala vor cântări în evaluarea raportului beneficiu–risc.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/positive-phase-3-topline-data-on-azetukalner-for-the-treatment-of-major-depressive-disorder",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul Xenon despre X-NOVA2 (16 decembrie 2026)",
+     "url": "https://www.financialcontent.com/article/gnwcq-2026-12-16-xenon-announces-positive-topline-data-from-phase-3-x-nova2-trial-of-azetukalner-in-major-depressive-disorder"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/10c3a4c232cf768cd56c56769627d5605e23e40a-3872x2581.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a1"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "FDA aprobă schema de întreținere la 6 săptămâni pentru paliperidonă palmitat Erzofri în schizofrenie",
+   "rezumat": "Luye Pharma a primit aprobarea pentru o doză de 351 mg la fiecare șase săptămâni, pe lângă schema lunară, pentru adulți cu schizofrenie sau tulburare schizoafectivă.",
+   "text": "FDA a aprobat cererea suplimentară (sNDA) a companiei Luye Pharma pentru Erzofri (paliperidonă palmitat), adăugând o schemă de întreținere de 351 mg la fiecare șase săptămâni pentru adulții cu schizofrenie sau tulburare schizoafectivă, alături de administrarea lunară. Erzofri fusese aprobat inițial în iulie 2024.\n\nInițierea se face cu o singură injecție de 351 mg în ziua 1, fără a doua doză de inițiere; prima injecție de întreținere urmează la patru săptămâni, apoi la fiecare șase săptămâni.\n\nBaza regulatorie descrisă în articol este studiul NCT04922593: deschis, randomizat, cu doze multiple, în grupuri paralele, pe 281 de participanți de 18–65 de ani. Schema a fost bioechivalentă cu comparatorul la starea de echilibru, iar omiterea injecției din ziua 8, față de Invega Sustenna, a dus la o expunere totală comparabilă. Siguranța a fost în linie cu cea a lui Invega Sustenna; reacțiile adverse cele mai frecvente au fost reacții la locul injectării, somnolență/sedare, amețeală, acatizie și tulburări extrapiramidale.\n\nArticolul, bazat în mare parte pe comunicatul companiei, nu dă valori farmacocinetice și nu prezintă date de eficacitate clinică pentru schema la șase săptămâni; aprobarea se sprijină pe echivalența expunerii, nu pe un studiu de recădere. Leslie Citrome (New York Medical College) a comentat vestea.",
+   "de_ce_conteaza": "Mai puține injecții pe an pot ușura aderența la antipsihoticele cu acțiune prelungită, dar eficacitatea clinică a schemei nu este demonstrată în datele citate.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/fda-approves-of-snda-for-erzofri-expanding-maintenance-dosing-options-in-schizophrenia-and-schizoaffective-disorder",
+    "data": "2026-12-15"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul Luye Pharma (Business Wire, 15 decembrie 2026)",
+     "url": "https://www.businesswire.com/news/home/20261215634237/en/Luye-Pharma-Announces-U.S.-FDA-Approval-of-Supplemental-New-Drug-Application-for-ERZOFRI-paliperidone-palmitate-Expanding-Maintenance-Dosing-Options-for-Adults-with-Schizophrenia-and-Schizoaffective-Disorder"
+    },
+    {
+     "titlu": "Aprobarea inițială Erzofri, iulie 2024 (Psychiatric Times)",
+     "url": "https://www.psychiatrictimes.com/view/fda-approves-erzofri-for-the-treatment-of-schizophrenia-and-schizoaffective-disorder"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/b1ff2ca26cf1f18fb1d80a9f6f483f44261e7488-4279x2706.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a2"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Depresia majoră: reacție inflamatorie mai intensă la LPS și sensibilitate anhedonică, în două studii",
+   "rezumat": "Într-o analiză comună a două studii dublu-orb pe 188 de adulți, persoanele cu depresie au avut răspunsuri mai mari ale IL-6 și TNF după LPS intravenos decât martorii sănătoși; efectul asupra anhedoniei, prespecificat la 1,5 ore, nu a fost semnificativ.",
+   "text": "Studiul, publicat online în JAMA Psychiatry la 16 decembrie 2026, de o echipă de la Laureate Institute for Brain Research din Tulsa, reunește două studii randomizate, dublu-orb, controlate cu placebo, desfășurate într-un singur centru. Participanții au primit o singură doză intravenoasă de lipopolizaharid (LPS) de 0,8 ng/kg sau ser fiziologic. Au fost 194 de alocări (192 de adulți, doi fiind înrolați în ambele studii), iar 188 au fost analizați: 113 cu depresie majoră și 75 de martori sănătoși, cu vârste de 18–60 de ani; 80% dintre cei cu depresie (90 de persoane) nu primeau medicație.\n\nDupă LPS, grupul cu depresie a avut răspunsuri citokinice mai mari. Obiectivul principal, IL-6 la 1,5 ore, a diferit cu d=0,75 (IC 95% 0,12–1,38; P=0,02); TNF la 1,5 ore, d=1,13 (0,51–1,75; P<0,001); IL-10 la o oră, d=0,85 (0,23–1,47; P=0,008).\n\nLa anhedonie (SHAPS), contrastul prespecificat la 1,5 ore a fost d=0,49 (−0,11 până la 1,08; P=0,11), deci nesemnificativ; la o oră, d=0,63 (0,04–1,23; P=0,04). Diagnosticul a modificat panta dintre citokine și anhedonie, mai abruptă în depresie: pentru IL-6 d=0,75 (0,23–1,27), pentru IL-10 d=1,14 (0,43–1,85). Scorul MADRS nu a crescut acut în niciunul dintre grupuri.\n\nAutorii interpretează rezultatele ca reactivitate inflamatorie crescută și sensibilitate anhedonică mai mare în depresie și sugerează că ele ar putea orienta tratamente bazate pe mecanism. Rămân limitele unui singur centru, ale analizei comune și ale contrastului anhedonic prespecificat care nu a atins pragul.",
+   "de_ce_conteaza": "Rezultatul susține ideea unui subgrup inflamator al depresiei, dar nu arată că scăderea inflamației ameliorează anhedonia; asta cere studii de tratament.",
+   "loc": "Tulsa, Oklahoma, Statele Unite",
+   "sursa": {
+    "nume": "JAMA Psychiatry",
+    "url": "https://jamanetwork.com/journals/jamapsychiatry/fullarticle/2857984",
+    "data": "2026-12-16"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul NCT03142919 în registrul ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov/study/NCT03142919"
+    },
+    {
+     "titlu": "Studiul NCT04751331 în registrul ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov/study/NCT04751331"
+    }
+   ],
+   "imagine": null,
+   "id": "a3"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Contact scurt după internarea psihiatrică: săptămânal sau lunar, ideația suicidară a scăzut la fel în China",
+   "rezumat": "Într-un studiu randomizat pe 393 de persoane externate, mesajele săptămânale nu au dat un avantaj constant față de cele lunare; analizele exploratorii sugerează totuși un efect al unei strategii adaptive.",
+   "text": "Studiul, publicat online în Psychological Medicine la 17 decembrie 2026, a folosit un design SMART (randomizare secvențială multiplă) simplu-orb, în China, cu autori de la Shenzhen Kangning Hospital, Universitatea din Macao, Universitatea Sun Yat-sen, CUHK și University of Rochester Medical Center, printre alții. Dintre 429 de persoane evaluate, 393 au fost randomizate la contact scurt prin telefon mobil, lunar sau săptămânal, timp de șase luni; la trei luni, participanții au fost re-randomizați în funcție de schimbarea riscului. Rezultatul a fost ideația suicidară măsurată cu BSI-CV, analizată prin ecuații de estimare generalizate, pe intenție de tratament.\n\nIdeația suicidară a scăzut de la valoarea inițială la o lună în ambele brațe. Contactul săptămânal nu a arătat un avantaj constant față de cel lunar. La șase luni, diferența lunar–săptămânal pe BSI-CV-W a fost β=2,7 (IC 95% 0,03–5,5), iar pe W-tendency β=2,2 (0,1–4,3); niciuna nu s-a menținut în analiza de sensibilitate cu imputare multiplă. Comparația exploratorie dintre strategiile adaptive A și C a dat β=−3,6 (−6,9 până la −0,2).\n\nAu existat un suicid și niciun eveniment advers legat de intervenție. Limitele raportate sunt serioase: nu există un braț cu îngrijire uzuală, recrutarea a rămas sub țintă, riscul inițial a fost mic (efect de podea), pierderile din eșantion au diferit între brațe, nu s-a corectat pentru comparații multiple, iar urmărirea a durat doar șase luni.\n\nEste o intervenție psihosocială de contact, nu o psihoterapie clasică, dar răspunde unei întrebări practice: cât de des trebuie păstrată legătura după externare. Înregistrare: NCT04907669.",
+   "de_ce_conteaza": "Datele nu arată că mai mult contact înseamnă mai puțină ideație suicidară; intensitatea optimă rămâne o întrebare deschisă, iar lipsa unui braț de control limitează concluziile.",
+   "loc": "Shenzhen, China",
+   "sursa": {
+    "nume": "Psychological Medicine (Cambridge University Press)",
+    "url": "https://www.cambridge.org/core/product/identifier/S0033291726106837/type/journal_article",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul NCT04907669 în registrul ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov/study/NCT04907669"
+    }
+   ],
+   "imagine": null,
+   "id": "a4"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "Antrenamentul metacognitiv în tulburarea bipolară: niciun avantaj funcțional la doi ani",
+   "rezumat": "Urmărirea la doi ani a unui studiu randomizat din São Paulo nu arată un beneficiu suplimentar al MCT-BD asupra funcționării psihosociale; funcționarea s-a ameliorat în ambele grupuri.",
+   "text": "Un articol apărut online în Brazilian Journal of Psychiatry la 16 decembrie 2026 raportează urmărirea pe termen lung a unui studiu randomizat care a comparat antrenamentul metacognitiv pentru tulburarea bipolară (MCT-BD) cu tratamentul uzual (TAU). Echipa vine de la programul PROMAN pentru tulburarea bipolară al Universității din São Paulo (autor senior: Beny Lafer), cu colaboratori de la Brandenburg Medical School și Charité din Berlin.\n\nStudiul inițial a avut 56 de participanți; 55 au intrat în analiza longitudinală principală, iar 37 au încheiat urmărirea pe termen lung. Rezultatul principal a fost funcționarea psihosocială. Aceasta s-a ameliorat în timp în ambele grupuri (F(2; 91,64)=11,20; p<0,001), dar interacțiunea grup × timp nu a fost semnificativă (p=0,85); analizele de sensibilitate pe cazurile complete au dus la aceeași concluzie.\n\nAutorii concluzionează că MCT-BD nu a produs rezultate funcționale pe termen lung mai bune decât TAU. Rezumatul disponibil nu dă mărimi de efect, intervale de încredere sau numărul de înregistrare al studiului. Pierderea a 19 dintre cei 56 de participanți până la ultima evaluare limitează precizia comparației.\n\nPagina revistei este o versiune provizorie (pre-proof), cu titlul, DOI-ul și autorii; cifrele provin din înregistrarea articolului în baza Europe PMC, citită separat.",
+   "de_ce_conteaza": "Un rezultat negativ publicat este util: arată că ameliorarea observată la doi ani poate fi atribuită evoluției naturale sau îngrijirii uzuale, nu intervenției.",
+   "loc": "São Paulo, Brazilia",
+   "sursa": {
+    "nume": "Brazilian Journal of Psychiatry",
+    "url": "https://www.bjp.org.br/details/3764/en-US/two-year-functional-and-clinical-outcomes-after-metacognitive-training-for-bipolar-disorder--follow-up-of-a-randomized-clinical-trial",
+    "data": "2026-12-16"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Înregistrarea articolului în Europe PMC (interogare după identificator)",
+     "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:43194627%20OR%20EXT_ID:43196469&format=json&resultType=core&src=med"
+    }
+   ],
+   "imagine": null,
+   "id": "a5"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Pe 42.000 de copii, factorul general al inteligenței explică 25% din varianță la nivel mediu și 47% la IQ 70",
+   "rezumat": "O meta-analiză cu date individuale din Psychological Bulletin susține, în 18 din 29 de eșantioane, ideea că inteligența generală cântărește diferit la niveluri diferite de abilitate.",
+   "text": "Meta-analiza, publicată în Psychological Bulletin și condusă de Moritz Breit (Universitatea din Trier), a reanalizat date brute din standardizările unor teste de inteligență: 42.207 copii și adolescenți de aproximativ 2–19 ani, 20 de instrumente, 29 de eșantioane și 242 de subteste. Metodele au fost rescalarea prin teoria răspunsului la item și analiza factorială neliniară. Întrebarea, veche de aproape un secol, este dacă IQ-ul funcționează la fel pentru toți: ipoteza „diferențierii după nivelul de abilitate” spune că factorul general contează mai puțin la cei cu abilități mari.\n\nRezultatele merg în acest sens. Factorul general explică aproximativ 25% din varianța subtestelor la abilitate medie, aproximativ 47% la IQ 70 și aproximativ 10% la IQ 130. Fiabilitatea estimată a scorului factorului general este de 0,90 la IQ 70 și de 0,67 la IQ 130. Diferențierea a fost susținută total sau parțial în 18 dintre cele 29 de eșantioane (62%); tendințele de (de)diferențiere în funcție de vârstă nu au fost semnificative.\n\nLimitele sunt importante: eșantioanele sunt aproape exclusiv germane, adulții lipsesc, iar între familiile de teste rămâne variație neexplicată. Doi coautori sunt angajați ai editurii Hogrefe, care publică unele dintre testele analizate. Faptul că factorul general este mai slab la abilități mari nu înseamnă automat că scorurile pe domenii sunt mai utile.\n\nRelatarea provine de la PsyPost; lucrarea originală este indicată prin DOI, dar nu a fost deschisă.",
+   "de_ce_conteaza": "Pentru psihometrie, un singur IQ poate descrie diferit oameni la capete opuse ale scalei; pentru clinică, interpretarea profilurilor la IQ scăzut și la IQ ridicat nu este simetrică.",
+   "loc": "Trier, Germania",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
+    "data": "2026-12-14"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Lucrarea originală, Psychological Bulletin (DOI)",
+     "url": "https://doi.org/10.1037/bul0000531"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/02/brain-IQ.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a6"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Aproape 30% dintre cercetătorii la început de carieră depășesc pragul pentru simptome depresive",
+   "rezumat": "O meta-analiză din Nature Human Behaviour pe 138.446 de cercetători arată prevalențe ridicate, dar bazate aproape exclusiv pe chestionare de autoevaluare și pe eșantioane de conveniență.",
+   "text": "Meta-analiza multinivel, publicată în Nature Human Behaviour de Dreisoerner, Goetz, Frohnmayer, Tran, Voracek și Nater, a căutat în baze de date până în octombrie 2025. Ea cuprinde 148 de studii și patru seturi de date, adică 228 de eșantioane și 138.446 de cercetători, dintre care 134.572 doctoranzi și 3.522 postdoctoranzi. Aproximativ 63% erau femei, iar vârsta medie era de 30,5 ani.\n\nPrevalențele estimate au fost: distres crescut 29,9%, simptome depresive 29,8%, anxietate 29,7%, simptome de tulburare alimentară 28,3%, abuz de alcool 22,9%, gânduri suicidare 18,8% și autovătămare non-suicidară 18,6%. Intervalul de predicție este foarte larg, de la 0,2% la 71,1%. Prevalența a crescut de la 24,3% înainte de 2020 la 34,2% în 2020–2022 și 33,3% din 2023. Pentru comparație, relatarea citează 8–17% pentru depresie și 6–10% pentru anxietate la tinerii adulți din populația generală.\n\nAutorii și relatarea notează limite: 147 din 148 de studii au folosit screening prin autoevaluare, nu interviu diagnostic; eșantioanele sunt de conveniență și doar în jur de 10% au avut o rată de răspuns de cel puțin 45%; există semne de bias de publicare la datele de severitate; postdoctoranzii sunt sub 3% din eșantion; predomină țările occidentale; calitatea medie a studiilor este de 4,6 din 9.\n\nRelatarea PsyPost nu raportează intervale de încredere, iar data publicării în revistă nu apare pe pagină.",
+   "de_ce_conteaza": "Cifrele arată un risc real, dar un chestionar pozitiv nu este un diagnostic; ele cer mai degrabă studii cu evaluare clinică decât concluzii despre cauze.",
+   "loc": "Graz, Austria",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/nearly-30-of-early-career-researchers-screen-positive-for-depressive-symptoms-2-to-3-times-the-rate-in-the-general-public/",
+    "data": "2026-12-12"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Lucrarea originală, Nature Human Behaviour (DOI)",
+     "url": "https://doi.org/10.1038/s41562-026-02505-5"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/12/sad-stressed-scientist-researcher.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a7"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "18.160 de elevi germani: reziliența se leagă de note și de satisfacție în viață, nu de scoruri la teste",
+   "rezumat": "Analiza panelului NEPS, cu peste zece valuri anuale, găsește diferențe mici la note și la satisfacția în viață și niciuna la testele de matematică și citire; autorul avertizează că măsura este prea imprecisă pentru evaluarea individuală.",
+   "text": "Studiul, publicat în SN Social Sciences de Felix Bittmann (Leibniz Institute for Educational Trajectories, Bamberg), folosește panelul național NEPS: 18.160 de elevi din 839 de școli, dintre care 6.068 în cohorta mai tânără (începută în jurul vârstei de 11 ani) și 12.092 în cea mai în vârstă (începută în jurul vârstei de 15 ani), urmăriți în peste zece valuri anuale. Este un studiu observațional, longitudinal.\n\nReziliența a fost aproximată printr-un profil din 10 itemi de personalitate Big Five (neuroticism scăzut, extraversiune și conștiinciozitate ridicate), pe care l-au îndeplinit aproximativ 14–15% dintre elevi. Elevii „reziliența” nu au diferit semnificativ la scorurile sau creșterea scorurilor la matematică și citire. Notele au fost mai bune cu 0,16–0,23 puncte pe o scală de șase puncte, iar probabilitatea de a obține Abitur a fost mai mare cu cinci puncte procentuale în cohorta tânără. Satisfacția în viață a fost mai mare cu 0,45 (cohorta tânără) și 0,39 (cohorta în vârstă), iar diferența s-a redus în timp.\n\nLimitele sunt clare: notele sunt autoraportate, proxy-ul de 10 itemi nu este o scală validată de reziliență, designul nu permite concluzii cauzale, iar clasificarea binară are stabilitate slabă în timp. Autorul spune că măsura este prea imprecisă pentru screeningul indivizilor.",
+   "de_ce_conteaza": "Rezultatul nuanțează ideea că reziliența „ridică performanța”: se asociază cu note și bunăstare, nu cu competențe măsurate prin teste standardizate.",
+   "loc": "Bamberg, Germania",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/study-of-18000-students-links-psychological-resilience-to-better-grades-and-life-satisfaction-but-not-higher-test-scores/",
+    "data": "2026-12-18"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Lucrarea originală, SN Social Sciences (DOI)",
+     "url": "https://doi.org/10.1007/s43545-026-01898-4"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/12/teens-at-school.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a8"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Sac-TMT: supraviețuire fără progresie de 12,1 față de 6,0 luni în cancerul de sân triplu-negativ, faza 3",
+   "rezumat": "În OptiTROP-Breast03, 537 de paciente au primit conjugatul anticorp–medicament sau chimioterapie la alegerea medicului: 12,1 față de 6,0 luni mediană fără progresie, dar supraviețuirea globală este încă imatură.",
+   "text": "Rezultatele studiului OptiTROP-Breast03, de fază 3, randomizat și deschis, au fost prezentate la Simpozionul de la San Antonio pentru cancer mamar (8–11 decembrie 2026) de Lei Fan de la Fudan University Shanghai Cancer Center și, potrivit comunicatului AACR, publicate simultan în NEJM. Au fost înrolate 537 de paciente cu cancer de sân triplu-negativ recidivat sau metastatic, inoperabil, netratat anterior în această fază, randomizate 1:1 la sacituzumab tirumotecan (sac-TMT) 5 mg/kg la două săptămâni (n=267) sau la chimioterapie la alegerea investigatorului (n=270).\n\nAproape toate pacientele (99,8%) aveau CPS PD-L1 sub 10, iar doar 1,3% primiseră anterior un inhibitor PD-(L)1. La o urmărire mediană de 13,2 luni, supraviețuirea mediană fără progresie a fost de 12,1 luni față de 6,0 luni, adică un risc cu 59% mai mic de progresie sau deces (un material secundar citat dă HR 0,41; IC 95% 0,32–0,52). Rata de răspuns obiectiv a fost 68,9% față de 51,9%, durata mediană a răspunsului 10,5 față de 6,5 luni, iar timpul mediu până la deteriorarea calității vieții 7,5 față de 3,9 luni.\n\nEvenimentele adverse de gradul 3 sau mai mare au fost 53,6% față de 56,3%, iar întreruperile din cauza lor 1,5% față de 2,3%. Supraviețuirea globală este imatură. Limitele raportate: doar paciente din China și foarte puține expuse anterior la inhibitori PD-(L)1. Studiul este finanțat de Sichuan Kelun-Biotech, dezvoltatorul medicamentului. Cifra privind boala pulmonară interstițială este incoerentă în sursă și nu a fost folosită.\n\nStudiul este numit în comunicat; numărul de înregistrare NCT06279364.",
+   "de_ce_conteaza": "Un câștigător în prima linie la un subtip cu opțiuni puține ar conta mult, dar fără date de supraviețuirea globală și fără paciente din alte regiuni concluziile rămân provizorii.",
+   "loc": "Shanghai, China",
+   "sursa": {
+    "nume": "AACR (comunicat de presă)",
+    "url": "https://www.aacr.org/about-the-aacr/newsroom/news-releases/first-line-sacituzumab-tirumotecan-outperformed-chemotherapy-for-triple-negative-breast-cancer-in-optitrop-breast03-clinical-trial/",
+    "data": "2026-12-09"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Articolul din NEJM indicat în relatări (DOI)",
+     "url": "https://www.nejm.org/doi/10.1056/NEJMoa2611997"
+    },
+    {
+     "titlu": "Rezumatul zilnic LifeScienceDaily, 11 decembrie 2026",
+     "url": "https://lifesciencedaily.news/clinical-trial-results-11-december-2026/"
+    },
+    {
+     "titlu": "Studiul NCT06279364 în registrul ClinicalTrials.gov",
+     "url": "https://clinicaltrials.gov/study/NCT06279364"
+    }
+   ],
+   "imagine": null,
+   "id": "a9"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Antibioticele din copilărie se asociază cu colonul iritabil la 24 de ani, într-o cohortă suedeză de 2.853",
+   "rezumat": "Rezultatele, prezentate la UEG Week, arată o relație doză–răspuns, dar sunt observaționale și provin dintr-un rezumat de conferință, fără articol publicat.",
+   "text": "Un studiu din cohorta suedeză de naștere BAMSE, prezentat la 19 octombrie 2026 la UEG Week din Barcelona de Dr. Jessica Sjölund și relatat de ScienceDaily la 17 decembrie, a urmărit 2.853 de persoane. Până la vârsta de 24 de ani, 10,0% aveau sindrom de colon iritabil, iar 79,4% dintre ei erau femei. Expunerea la antibiotice a fost mai frecventă la cei cu sindrom: 87,8% față de 80,2%.\n\nOrice expunere la antibiotice s-a asociat cu OR 1,5 (IC 95% 1,0–2,2), ajustat pentru sex și statutul socioeconomic al familiei. Relația a avut caracter doză–răspuns (P pentru tendință <0,001): 1–2 prescripții, OR 1,3 (0,9–2,0); 3–5, 1,6 (1,0–2,4); șase sau mai multe, 1,7 (1,1–2,6). Tetraciclinele au avut OR 1,4 (1,1–1,8); trei sau mai multe prescripții de cefalosporine, 6,0 (1,9–18,8), cu un interval foarte larg.\n\nLimitele sunt cele enumerate în sursă: studiul este observațional și nu dovedește cauzalitatea; mecanismul prin microbiom nu a fost testat; nu este clar dacă expunerea a precedat debutul; registrele arată medicamentele eliberate, nu pe cele luate; unele intervale de încredere includ 1,0. Este un rezumat de conferință, fără DOI, iar instituția nu apare pe pagina citită.",
+   "de_ce_conteaza": "Asocierea poate orienta ipoteze despre microbiom și intestin iritabil, dar nu justifică modificarea prescrierii pe baza acestui rezumat.",
+   "loc": "Suedia",
+   "sursa": {
+    "nume": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261213035423.htm",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Colonul iritabil, pagina NHS",
+     "url": "https://www.nhs.uk/conditions/irritable-bowel-syndrome-ibs/"
+    },
+    {
+     "titlu": "ScienceDaily: un supliment de fibre în sindromul de colon iritabil (noiembrie 2026)",
+     "url": "https://www.sciencedaily.com/releases/2026/11/261112230450.htm"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.sciencedaily.com/images/1920/man-stomach-pain-irritable-bowel-syndrome-ibs-inflammatory-bowel-disease-ibd.webp",
+    "credit": "ScienceDaily"
+   },
+   "id": "a10"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "ATLAS: dovezi puternice, la 4,3 sigma, pentru dezintegrarea bosonului Higgs în doi muoni",
+   "rezumat": "Datele din Run 2 și Run 3 de la LHC dau un semnal de 4,3σ, sub pragul de 5σ care ar însemna observare.",
+   "text": "Colaborarea ATLAS de la LHC a raportat dovezi puternice pentru dezintegrarea bosonului Higgs în doi muoni. Modelul Standard prevede că aproximativ unul din 5.000 de bosoni Higgs se dezintegrează astfel, un canal greu de văzut într-un fond mare de evenimente similare.\n\nAnaliza combină date din Run 2 (140 fb⁻¹) și Run 3 (307 fb⁻¹). Numai cu Run 3, semnificația observată este de 3,8σ față de 2,5σ așteptat; în combinația Run 2 și Run 3, 4,3σ față de 3,0σ așteptat. Intensitatea semnalului este 1,45 ± 0,36, compatibilă cu valoarea 1 din Modelul Standard.\n\nRezultatul este „dovadă puternică”, nu observare: pentru aceasta este nevoie de cel puțin 5σ. Pagina citită notează o incertitudine de aproximativ ±25% și sensibilitate la modelarea fondului, și spune că un LHC de luminozitate mare (High-Luminosity LHC) este necesar pentru confirmare.\n\nPagina ScienceDaily rezumă o prezentare a colaborării și nu indică revista sau DOI-ul lucrării.",
+   "de_ce_conteaza": "Cuplajul Higgs la muoni testează dacă bosonul interacționează cu particulele de generația a doua așa cum prevede teoria; o abatere ar fi un indiciu de fizică nouă, dar datele actuale sunt compatibile cu Modelul Standard.",
+   "loc": "CERN, Geneva",
+   "sursa": {
+    "nume": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261210215141.htm",
+    "data": "2026-12-12"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "ScienceDaily: știri de știință (index)",
+     "url": "https://www.sciencedaily.com/news/top/science/"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.sciencedaily.com/images/1920/neutrino-quantum-particle.webp",
+    "credit": "ScienceDaily"
+   },
+   "id": "a11"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Galaxie cu gaz aproape primordial, la 1,1 miliarde de ani după Big Bang: carbon de 11.000 de ori mai puțin",
+   "rezumat": "Galaxia UMP-DLA-1, văzută prin lumina unui cvasar cu spectrograful GHOST de la Gemini South, este descrisă în Nature, dar proprietățile ei sunt deduse din absorbție, nu din imagini.",
+   "text": "Un articol din Nature (volumul 660, numărul 8145, pagina 677; DOI 10.1038/s41586-026-11349-y), condus de Universitatea din Heidelberg și Institutul Max Planck pentru Astronomie (Sarah Bosman, Frederick Davies), descrie o galaxie observată la aproximativ 1,1 miliarde de ani după Big Bang. Instrumentul este spectrograful GHOST de la telescopul Gemini South din Chile; în echipă mai sunt cercetători de la Durham, INAF, Swinburne, IIT Indore și Ohio State.\n\nGazul galaxiei conține carbon în abundență de aproximativ 11.000 de ori mai mică decât în Sistemul Solar, ceea ce o face cea mai puțin îmbogățită cu elemente grele descoperită. Estimarea este că ar avea mai puțin de 10.000 de stele.\n\nLimitele sunt enumerate în sursă: galaxia a fost găsită întâmplător, pe o singură linie de vizare prin lumina unui cvasar; este prea slabă pentru a fi fotografiată, deci proprietățile sunt deduse din absorbție; numărul de stele este o estimare; ideea că stelele ei sunt exclusiv masive este prezentată ca presupunere, iar explicațiile pentru raportul oxigen–carbon sunt sugestii, nu concluzii stabilite.\n\nTextul relatează comunicatul preluat de ScienceDaily; pagina NOIRLab indicată acolo nu a fost deschisă.",
+   "de_ce_conteaza": "Gazul aproape neîmbogățit seamănă cu mediul în care s-au format primele generații de stele și permite testarea modelelor despre primele galaxii.",
+   "loc": "Chile și Germania",
+   "sursa": {
+    "nume": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005624.htm",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul NOIRLab (indicat de ScienceDaily)",
+     "url": "https://noirlab.edu/public/news/noirlab2632/"
+    },
+    {
+     "titlu": "Articolul din Nature (DOI)",
+     "url": "https://doi.org/10.1038/s41586-026-11349-y"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.sciencedaily.com/images/1920/galaxy-ump-dla-1.webp",
+    "credit": "ScienceDaily"
+   },
+   "id": "a12"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Genomurile a doi viermi priapulizi, cu 13 și 14 cromozomi, arată organizarea genomului animalelor timpurii",
+   "rezumat": "Un studiu din Nature, relatat de Queen Mary University of London, sugerează o duplicare a genomului întreg la strămoșii acestor viermi, dedusă din grupuri de gene.",
+   "text": "Cercetători de la Queen Mary University of London au secvențiat genomurile a două specii de viermi priapulizi: Halicryptus spinulosus (13 cromozomi) și Priapulus caudatus (14 cromozomi). Studiul, intitulat „Priapulids polarize the recurring genomic evolution of Ecdysozoa”, a apărut în Nature (DOI 10.1038/s41586-026-11425-3). Opt cromozomi corespund direct între cele două specii, care s-au separat în urmă cu aproximativ 450 de milioane de ani.\n\nPriapulizii sunt un grup foarte vechi: fosilele lor datează de aproximativ 540 de milioane de ani, din Cambrianul timpuriu. Astăzi trăiesc 22 de specii, cu adulți între 0,2 mm și 39 cm.\n\nLimitele sunt trecute în sursă: au fost secvențiate doar două specii; duplicarea genomului întreg este dedusă din gene grupate pe mai mulți cromozomi, nu observată direct; motivul pentru care priapulizii au păstrat atât de mult din organizarea ancestrală a genomului nu este cunoscut, iar explicația oferită este speculativă.",
+   "de_ce_conteaza": "Genomurile unor grupuri cu evoluție lentă servesc ca reper pentru a deduce ce schimbări s-au petrecut la animalele vii, între care insectele și nematodele.",
+   "loc": "Londra, Regatul Unit",
+   "sursa": {
+    "nume": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261217005629.htm",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Articolul din Nature (DOI)",
+     "url": "https://doi.org/10.1038/s41586-026-11425-3"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.sciencedaily.com/images/1920/priapulid-worm-priapulus-caudatus.webp",
+    "credit": "ScienceDaily"
+   },
+   "id": "a13"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Fotografie făcută după înmormântarea lui Van Gogh, regăsită într-o arhivă din Basel",
+   "rezumat": "Imaginea din 30 iulie 1890 îi arată pe nouă artiști într-un câmp; șase au fost identificați de Teio Meedendorp, de la Muzeul Van Gogh.",
+   "text": "Fotografia a fost făcută pe 30 iulie 1890, ziua înmormântării lui Vincent van Gogh la Auvers-sur-Oise, și arată nouă artiști (cinci femei și patru bărbați) relaxându-se într-un câmp. A fost găsită în arhiva Bibliotecii Universității din Basel de arhivista Tamara Rodel. Pe spatele ei se află, în germană, nota: „În după-amiaza zilei în care a fost înmormântat pictorul olandez v. Gogh, 30 iulie 1890”.\n\nTeio Meedendorp, de la Muzeul Van Gogh, a identificat șase dintre cei nouă: Shirley Amy Turner, Ada Bartlett Taft, Robert John Wickenden, Charles Francis Browne, Anna Henriette Ida Reinhart (născută în Elveția) și sculptorul Cyrus Edwin Dallin. „Ms Oliver”, „Ms Draper” și un olandez rămân neidentificați. Descoperirea va fi publicată în Simiolus, în eseul „Unexpected Witnesses at Van Gogh’s Funeral in Auvers-sur-Oise”. Locul probabil este grădina pictorului american Charles Sprague Pearce, azi la 34 Rue de Montcel.\n\nProveniența: fotografia a fost donată Bibliotecii din Basel în 2011 de moștenitorii istoricului de artă Werner Weisbach (mort în aprilie 1953), care o primise cu o lună înainte de moarte de la redactorul unei reviste elvețiene de artă, ce o găsise în moștenirea verișoarei sale de gradul doi, Ida Reinhart. O a doua fotografie, descoperită în 2014 de David Tovey, se află la Muzeul Van Gogh și îi arată pe Hirschig, Hodges, Browne, Barlow și pe „Mr Pinson (?)”.\n\nArticolul dă anii lui Barlow ca „1861–1971”, ceea ce pare o greșeală de tipar; nu i-am folosit.",
+   "de_ce_conteaza": "Fotografia pune fețe și nume pe cercul de artiști străini prezenți la Auvers în ziua înmormântării, o scenă documentată până acum mai ales prin scrisori și mărturii.",
+   "loc": "Auvers-sur-Oise, Franța, și Basel, Elveția",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/18/exclusive-extraordinary-photograph-taken-just-after-van-goghs-funeral-1890",
+    "data": "2026-12-18"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Revista Simiolus",
+     "url": "https://simiolus.nl/"
+    },
+    {
+     "titlu": "The Art Newspaper: seria „Adventures with Van Gogh”",
+     "url": "https://www.theartnewspaper.com/series/adventures-with-van-gogh"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/779d756b0b81dc59fee50e42c936c23b824f1e3f-1098x960.tif?rect=0,47,1098,659&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a14"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Istanbul expune o sută de antichități repatriate, cu bronzurile romane din Boubon în centru",
+   "rezumat": "Expoziția „No Way Out: Boubon”, deschisă pe 2 noiembrie, reunește piese returnate din Statele Unite după o anchetă a procuraturii din Manhattan.",
+   "text": "The Art Newspaper relatează, la 16 decembrie, despre expoziția „No Way Out: Boubon” de la Muzeele Arheologice din Istanbul, deschisă pe 2 noiembrie. Ea prezintă o sută de antichități returnate din Statele Unite; piesa centrală sunt statuile romane monumentale de bronz din orașul lician Boubon, din sud-vestul Turciei, jefuite în anii 1960 și risipite prin lume. Printre alte obiecte se află un bust de marmură din Aphrodisias, plăci arhitecturale vechi de 2.500 de ani și statuete ale Afroditei și ale lui Hermes.\n\nAncheta procuraturii din Manhattan a început în 2021, sub procurorul Matthew Bogdanos, și a dus la confiscarea a 16 bronzuri din Boubon de la colecționari, comercianți și instituții, între care Metropolitan Museum și Museum of Fine Arts din Boston. Cleveland a renunțat la contestația juridică și a predat o statuie a lui Marcus Aurelius. În septembrie, procuratura a anunțat returnarea a o sută de obiecte, dintre care 52 de la Met, evaluate la peste 2,2 milioane de dolari; Glyptoteca din Copenhaga și un colecționar privat din Marea Britanie au returnat câte o piesă.\n\nAnchetatorii au potrivit statui cu bazele lor din sebasteionul din secolul I de la Boubon, sanctuarul cultului imperial. O statuie a lui Lucius Verus a fost confiscată în 2022 din apartamentul unui fost administrator al Met. Arheologul turc Jale İnan, decedat, începuse să urmărească bronzurile până la Boubon în anii 1970, iar săpăturile de acolo au fost reluate în 2023.\n\nDin 2018, Turcia a recuperat 9.259 de artefacte, dintre care 126 anul acesta. Met a cedat 40 de obiecte ceremoniale legate de săpături ilegale din anii 1950, lângă Marea Neagră, iar Getty a returnat 44 de plăci de teracotă din Düver. Printre persoanele citate se numără ministrul culturii Mehmet Nuri Ersoy și Zeynep Boz, șefa departamentului împotriva traficului.",
+   "de_ce_conteaza": "Cazul arată cum anchetele penale, nu doar negocierile între muzee, scot la iveală piese care au ajuns pe piața de artă prin jaf.",
+   "loc": "Istanbul, Turcia",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/16/istanbul-archaeological-museum-shows-off-100-repatriated-antiquities-in-new-exhibition",
+    "data": "2026-12-16"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "The Art Newspaper: restituiri",
+     "url": "https://www.theartnewspaper.com/keywords/restitution"
+    },
+    {
+     "titlu": "The Art Newspaper: bronzurile din Benin returnate (2022)",
+     "url": "https://www.theartnewspaper.com/2022/10/11/benin-bronzes-us-museum-collections-repatriated-nigeria"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/1a8615046fd7f58da78cac35110bd00618a66699-1509x1004.jpg?rect=0,50,1509,905&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a15"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Statuia lui George al V-lea din Melbourne, decapitată în 2024, are un cap nou, făcut din scanări 3D",
+   "rezumat": "Bronzul de 3,7 m din Kings Domain, dezvelit în 1952, a fost refăcut de sculptorul Louis Laumen; semnalizarea nouă explică istoria monumentului.",
+   "text": "Statuia așezată din bronz a regelui George al V-lea din Kings Domain, Melbourne, înaltă de 3,7 m, opera lui Leslie Bowles (1885–1954), turnată la Battersea, Londra, și dezvelită în 1952, a fost decapitată pe 10 iunie 2024, cu scări și o polizor unghiular. În martie 2025, capul tăiat a apărut pe scena unui concert Kneecap.\n\nDesenele și matrițele lui Bowles s-au pierdut când turnătoria Galizia s-a închis, în 1984. Sculptorul Louis Laumen a modelat un cap-replică pe baza fotografiilor de arhivă și a unor scanări 3D; turnătoria Fundere l-a turnat, iar Sculpture Co l-a fixat „la începutul acestei luni”, adică în decembrie 2026.\n\nUn panou nou explică istoria memorialului. Primarul Nick Reece a spus că el arată că schimbarea atitudinilor poate fi recunoscută „fără a răsplăti vandalismul”. Un bărbat a fost acuzat în ianuarie 2026, iar cazul este în fața instanțelor.",
+   "de_ce_conteaza": "Refacerea fără modele originale, doar din documente și scanări, ridică întrebarea cât de „autentic” este un cap nou pe un monument contestat.",
+   "loc": "Melbourne, Australia",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/18/beheaded-statue-king-george-v-restoration-melbourne",
+    "data": ""
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "ABC News: vandalizarea monumentului (iunie 2024)",
+     "url": "https://www.abc.net.au/news/2024-06-10/king-george-monument-vandalism/103960776"
+    },
+    {
+     "titlu": "The Guardian: capul tăiat, reapărut la un concert (martie 2025)",
+     "url": "https://www.theguardian.com/australia-news/2025/mar/16/severed-head-of-king-george-v-statue-may-have-resurfaced-at-irish-rappers-melbourne-gig-ntwnfb"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/5960358811a7c8fb046f2320af61c2b5f4bd378e-2000x3552.jpg?rect=0,1090,2000,1200&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a16"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "MVRDV și Y.C. Hsu termină „Sun Rock”, clădire cu 2.270 de panouri fotovoltaice, la Changhua, în Taiwan",
+   "rezumat": "Sediul tehnic al Taipower, de 12.900 m², produce în jur de un milion de kWh pe an, din care aproximativ jumătate de milion merg în rețea.",
+   "text": "MVRDV și Y.C. Hsu Architect and Associates au încheiat, la 17 decembrie 2026, o clădire fotovoltaică pentru Taipower în Changhua Coastal Industrial Park, pe coasta de vest a Taiwanului. Proiectul are 12.900 m² și adăpostește birouri, un atelier de întreținere și spații de depozitare pentru transformatoare, senzori și componente de turbine eoliene.\n\nForma este rotunjită: fațada sudică este înclinată pentru a prinde soarele de la amiază, iar capătul nordic este boltit. Exteriorul este acoperit cu 2.270 de panouri fotovoltaice. Producția este de aproximativ un milion de kWh pe an, dintre care circa 500.000 kWh pe an revin rețelei ca surplus.\n\nWiny Maas, de la MVRDV, numește proiectul „hiperbolă arhitecturală”. Articolul nu dă costul clădirii.",
+   "de_ce_conteaza": "Clădirea face din învelișul însuși o centrală și arată cum o instituție de energie își poate exprima misiunea prin formă, nu doar prin echipamente.",
+   "loc": "Changhua, Taiwan",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190545/mvrdv-and-yc-hsu-architect-and-associates-complete-photovoltaic-building-for-clean-energy-harvesting-in-taiwan",
+    "data": "2026-12-18"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "designboom: „Sun Rock”",
+     "url": "https://www.designboom.com/architecture/mvrdv-completes-solar-covered-sun-rock-changhua-taiwan/"
+    }
+   ],
+   "imagine": {
+    "url": "https://images.adsttc.com/media/images/6b25/03d6/b201/a301/8a6b/f8b6/large_jpg/mvrdv_12.jpg?1797587981",
+    "credit": "ArchDaily"
+   },
+   "id": "a17"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "„Biblioteca Visurilor” din Cape Town, de 70 m², a fost proiectată de The MAAK împreună cu copiii școlii",
+   "rezumat": "Un proces de patru luni de co-creare cu elevii de la Dryden Street Primary School, din Salt River, a dus la un turn de cărămidă aparentă, cu acoperiș roșu și luminatoare galbene.",
+   "text": "The MAAK a construit „The Dream Library” la Dryden Street Primary School, la 84 Fenton Road, în cartierul Salt River din Cape Town. Biblioteca are 70 m² și servește aproximativ 530 de elevi. Designul a rezultat dintr-un proces de co-creare de patru luni cu copiii, alături de designerul Xanelé Mennen, specializat în proiectare centrată pe copil.\n\nClădirea are un turn din cărămidă aparentă, un copertină de beton, podea de lemn, fațadă curbă din sticlă, perete din blocuri de sticlă, acoperiș înclinat roșu, luminatoare galbene, ușă roz și oglinzi în formă de nor.\n\nPartenerii sunt Rotary Club of Newlands și Otto Foundation, partener operațional. Inginerul este DVH, antreprenorul Bruce Dundas, iar printre donatori se numără Albert Wessels Trust, Ball Family Foundation, Corobrik și Protea Education Trust. Fotografiile aparțin lui Kent Andreasen. Costul nu este indicat.",
+   "de_ce_conteaza": "Proiectul arată cum participarea copiilor poate deveni metodă de proiectare pentru o clădire mică, dar importantă pentru o școală din cartier.",
+   "loc": "Cape Town, Africa de Sud",
+   "sursa": {
+    "nume": "designboom",
+    "url": "https://www.designboom.com/architecture/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school/",
+    "data": "2026-12-16"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Biroul The MAAK",
+     "url": "https://www.themaak.co.za/"
+    },
+    {
+     "titlu": "Fotograful Kent Andreasen",
+     "url": "https://www.kentandreasen.com/"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.designboom.com/twitterimages/uploads/2026/12/themaak-library-cape-town-young-learners-ideas-shape-dryden-street-primary-school-designboom-1200.jpg",
+    "credit": "designboom"
+   },
+   "id": "a18"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Marina Tabassum, curator al pavilionului Uzbekistanului la Bienala de Arhitectură din 2027",
+   "rezumat": "Expoziția „Zaamin-nama: Leave No Footprint Behind” pornește de la o rezervație de 23.429 de hectare, cu una dintre cele mai mari păduri de ienupăr din Uzbekistan.",
+   "text": "Fundația pentru dezvoltarea artei și culturii din Uzbekistan (ACDF) a numit-o pe Marina Tabassum, din Dhaka, curator al pavilionului țării la Bienala de Arhitectură de la Veneția din 2027. Comisar este Gayane Umerova. Expoziția se va numi „Zaamin-nama: Leave No Footprint Behind”.\n\nSubiectul este Rezervația de Stat și Parcul Național Zaamin, din regiunea Jizzakh, cu 23.429 de hectare, una dintre cele mai mari păduri de ienupăr din Uzbekistan și peste 1.200 de specii de plante. Propunerea se sprijină pe trei piloni: turismul, grija și custodia, și esența locului și a peisajului.\n\nTabassum a proiectat Pavilionul Serpentine din 2025 și a fondat FACE. Articolul nu descrie încă construcții sau instalații concrete pentru pavilion.",
+   "de_ce_conteaza": "Alegerea unei arhitecte din Bangladesh pentru un pavilion despre un peisaj din Asia Centrală leagă arhitectura de grija față de natură și de mediu, nu doar de clădiri noi.",
+   "loc": "Zaamin, Uzbekistan",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190262/marina-tabassum-to-curate-uzbekistans-pavilion-on-the-mountain-landscape-of-zaamin-at-the-2027-venice-biennale",
+    "data": "2026-12-15"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "ArchDaily: biroul Marina Tabassum Architects",
+     "url": "https://www.archdaily.com/office/marina-tabassum-architects"
+    }
+   ],
+   "imagine": {
+    "url": "https://images.adsttc.com/media/images/6b20/8b1e/79c5/e801/8ad1/ae1c/large_jpg/marina-tabassum-uzbekistan-pavilion-at-the-2027-venice-architecture-biennale_7.jpg?1797294956",
+    "credit": "ArchDaily"
+   },
+   "id": "a19"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Stefano Boeri transformă un birou din anii 1980 din Bruxelles în „Villa Verde”, cu 54 de apartamente",
+   "rezumat": "Proiectul din Sint-Lambrechts-Woluwe, aflat în construcție, prevede 80 de arbori și circa 3.327 de plante perene și cățărătoare.",
+   "text": "Stefano Boeri Architetti reconvertește o clădire de birouri din anii 1980 din Sint-Lambrechts-Woluwe, comună din Bruxelles, într-un ansamblu de 54 de apartamente cu suprafețe de 48–110 m². Proiectul, numit „Villa Verde”, este în construcție și este prima dintre cele trei volume, la nivelul acoperișului.\n\nPlanul prevede 80 de arbori și circa 3.327 de plante perene și cățărătoare; introducerea articolului vorbește despre „peste 3.000” de arbuști și plante perene. Plantele sunt alese de Studio Laura Gatti, iar clientul este Triple Living NV.\n\nPagina citită nu dă costul, calendarul de finalizare și nici detalii structurale ale reconversiei.",
+   "de_ce_conteaza": "Reconversia unei clădiri de birouri existente în locuințe cu vegetație dezvoltă ideea „pădurii verticale” fără demolare, dar efectele reale vor depinde de întreținerea plantelor.",
+   "loc": "Bruxelles, Belgia",
+   "sursa": {
+    "nume": "designboom",
+    "url": "https://www.designboom.com/architecture/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest/",
+    "data": "2026-12-17"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "ArchDaily: Foster + Partners, „Velocity”, Dubai (17 decembrie 2026)",
+     "url": "https://www.archdaily.com/1190396/foster-plus-partners-designs-office-and-retail-development-in-dubais-motor-city"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.designboom.com/twitterimages/uploads/2026/12/stefano-boeri-architetti-1980s-brussels-office-building-3000-plants-vertical-forest-designboom-1200.jpg",
+    "credit": "designboom"
+   },
+   "id": "a20"
+  }
+ ],
+ "versiune": "142825d19e2c"
+}
