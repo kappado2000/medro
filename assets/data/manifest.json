@@ -1,7 +1,7 @@
 {
- "versiune": "2026-12-14 18:08",
+ "versiune": "2026-12-21 09:53",
  "surse": {
-  "Nomenclator ANMDM": "14.12.26",
+  "Nomenclator ANMDM": "18.12.26",
   "Lista CNAS": "01.06.2025",
   "Protocoale CNAS": "iulie 2026",
   "Interacțiuni": "DDInter 2.0",
@@ -25,8 +25,8 @@
    "marime": 87406
   },
   "medicamente.json.gz": {
-   "sha256": "f21bb97cc73ff7d32dae6fb582e50ac4c62931197bf842f01450d6700e5e3a50",
-   "marime": 765774
+   "sha256": "024d5a945f2f484fc50b3b019e57679cac245d3e70d163356b2578798f24761b",
+   "marime": 765810
   },
   "protocoale.json.gz": {
    "sha256": "bf6ced9b2a8fd3cf676dfccf0da7cf39c2485c50385b57d09edc508ce0644ba2",
