@@ -1,0 +1,479 @@
+{
+ "id": "2026-W52",
+ "data": "2026-12-26",
+ "de_la": "2026-12-19",
+ "pana_la": "2026-12-26",
+ "interval": "19–26 decembrie 2026",
+ "titlu": "FDA acceptă dosarul psilocibinei COMP360 pentru depresia rezistentă și pemvidutida primește statut de terapie inovatoare în alcoolism; apoi terapia de cuplu în ADHD, scăderea ascunsă a IQ-ului, CRISPR în siclemie, „Bazarul” din JWST, Mamac din Nisa și Liceu Mar din Barcelona",
+ "introducere": "Săptămâna dintre Crăciun și sfârșitul anului a fost mai săracă în noutăți, dar a adus mutări importante în psihiatrie: FDA a acceptat prima cerere de autorizare pentru un medicament psihedelic, iar un agonist dual glucagon/GLP-1 a primit statutul de terapie inovatoare în tulburarea de consum de alcool. Urmează un studiu cu rezultat negativ despre terapia de cuplu în ADHD, o analiză norvegiană despre scăderea inteligenței, rezultate pe termen lung pentru terapia genică în siclemie, un grup de galaxii timpurii văzut de JWST, redeschiderea parțială a muzeului din Nisa și noul proiect al operei din Barcelona.",
+ "articole": [
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "FDA acceptă cererea de autorizare pentru psilocibina COMP360 în depresia rezistentă, cu termen la 4 iulie 2027",
+   "rezumat": "Agenția americană a acceptat dosarul Compass Pathways pentru COMP360, cu prioritate de evaluare și fără comisie consultativă programată; FDA spune că poate acționa mai devreme de termen.",
+   "text": "Pe 23 decembrie, Psychiatric Times a relatat că FDA a acceptat cererea de autorizare (NDA) pentru COMP360, psilocibina sintetică a companiei Compass Pathways, în depresia rezistentă la tratament. Data-țintă a deciziei este 4 iulie 2027, iar agenția a transmis că intenționează să acționeze mai devreme. Nu este programată o comisie consultativă, iar dosarul are statut de terapie inovatoare (breakthrough) și evaluare prioritară. Compania a primit în aprilie 2026 și un voucher național de prioritate, menit să scurteze evaluarea la una-două luni; în noiembrie apăruse informația că programul ar fi fost suspendat, dar un purtător de cuvânt al HHS a spus că proiectul-pilot continuă.\n\nDosarul include date de la peste 1.000 de participanți din două studii de fază 3 și un studiu de fază 2b. În COMP005 (258 de participanți, randomizare 2:1 între 25 mg și placebo), diferența MADRS la săptămâna 6 a fost de 3,6 puncte în favoarea dozei de 25 mg (IÎ 95%: −5,7 până la −1,5; p < 0,001). În COMP006 (581 de participanți, randomizați 2:1:1 între 25 mg, 10 mg și 1 mg, cu două doze la trei săptămâni distanță), diferența a fost de 3,8 puncte pentru 25 mg față de 1 mg (IÎ 95%: −5,8 până la −1,8; p < 0,001). Răspuns clinic semnificativ după două doze de 25 mg a avut 39% dintre participanți.\n\nCele mai frecvente reacții adverse în COMP006 au fost greața, cefaleea, anxietatea și halucinațiile vizuale, în mare parte tranzitorii și în ziua administrării. Evenimentele adverse grave la 26 de săptămâni au fost 5,7% (25 mg) și 6,3% (1 mg); comitetul de monitorizare a siguranței nu a raportat dezechilibre semnificative privind suicidalitatea, iar un singur eveniment grav de comportament suicidar a apărut în brațul de 1 mg. Au fost excluși pacienții cu tulburare bipolară, psihoză, tulburare de personalitate borderline sau PTSD activ.",
+   "de_ce_conteaza": "Ar fi primul medicament psihedelic autorizat în depresie, dar efectul față de comparator este de câteva puncte MADRS, iar administrarea ar cere sesiuni supravegheate de mai multe ore și, probabil, un program de evaluare și reducere a riscurilor (REMS). Psilocibina este substanță din Schedule I, deci reclasificarea federală și statală trebuie să precedeze comercializarea, cu calendar incert.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/fda-accepts-comp360-psilocybin-nda-for-treatment-resistant-depression",
+    "data": "2026-12-23"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul Compass Pathways despre acceptarea NDA (engleză)",
+     "url": "https://ir.compasspathways.com/News--Events-/news/news-details/2026/Compass-Pathways-Announces-FDA-Acceptance-of-COMP360-New-Drug-Application-for-Treatment-Resistant-Depression/default.aspx"
+    },
+    {
+     "titlu": "Datele la șase luni din al doilea studiu de fază 3 (Psychiatric Times, engleză)",
+     "url": "https://www.psychiatrictimes.com/view/new-6-month-data-from-second-phase-3-trial-confirms-rapid-effect-of-comp360-for-trd"
+    },
+    {
+     "titlu": "Date de la congresul ASCP 2026 despre programul de fază 3 (Psychiatric Times, engleză)",
+     "url": "https://www.psychiatrictimes.com/view/phase-3-program-investigating-comp360-psilocybin-for-treatment-resistant-depression-breaking-poster-data-from-the-2026-ascp-annual-meeting"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/b09ba19c605d0ae43db900fe0de5f8463350c6c8-5460x3072.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a1"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Pemvidutida, prima terapie inovatoare FDA în tulburarea de consum de alcool, după un studiu de fază 2",
+   "rezumat": "FDA a acordat statutul „Breakthrough Therapy” agonistului dual glucagon/GLP-1 pemvidutida în alcoolism, pe baza studiului RECLAIM, în care zilele de consum excesiv au scăzut mai mult decât sub placebo.",
+   "text": "Altimmune a anunțat pe 21 decembrie că FDA a acordat statutul de terapie inovatoare (Breakthrough Therapy Designation) pemvidutidei în tulburarea de consum de alcool (AUD). Potrivit Psychiatric Times, este prima astfel de desemnare pentru un candidat terapeutic în AUD și a doua pentru pemvidutidă, după cea din steatohepatita asociată disfuncției metabolice (MASH). Molecula este un agonist dual al receptorilor pentru glucagon și GLP-1, în raport 1:1.\n\nDesemnarea se sprijină pe studiul de fază 2 RECLAIM, la aproximativ 100 de participanți cu AUD și IMC peste 25 kg/m². Aceștia au fost randomizați 1:1 la pemvidutidă 2,4 mg săptămânal sau placebo, timp de 24 de săptămâni, plus o intervenție comportamentală standardizată. Criteriul principal a fost modificarea numărului mediu de zile de consum excesiv pe săptămână: scădere de 4,20 zile cu pemvidutidă, față de 2,75 cu placebo, o diferență de −1,45 zile (p = 0,0014).\n\nDintre criteriile secundare, reducerea cu două niveluri a riscului de consum conform OMS a fost de 64,4% față de 34,8% (p = 0,0049), iar zero zile de consum excesiv au avut 42,2% față de 17,4% dintre participanți (p = 0,0066). Biomarkerul obiectiv PEth a scăzut cu 175,3 ng/mL mai mult decât sub placebo la săptămâna 24 (p < 0,0001). Siguranța este descrisă drept în general favorabilă.\n\nCompania spune că o întâlnire de sfârșit de fază 2 cu FDA pentru indicația AUD a avut loc la începutul lui decembrie, iar procesul-verbal oficial este așteptat în ianuarie. Studiul de fază 3 PERFORMA, în MASH, este în desfășurare.",
+   "de_ce_conteaza": "Statutul de terapie inovatoare grăbește dialogul cu FDA, dar nu garantează eficacitatea: datele provin dintr-un singur studiu de fază 2, mic, anunțat de companie, iar nu dintr-un studiu de fază 3. Interesul pentru agoniștii GLP-1 în adicții crește, însă dovezile rămân preliminare.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/pemvidutide-for-alcohol-use-disorder-receives-fda-breakthrough-therapy-designation",
+    "data": "2026-12-21"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul Altimmune despre desemnarea Breakthrough Therapy (GlobeNewswire, engleză)",
+     "url": "https://www.globenewswire.com/news-release/2026/12/21/3425079/0/en/altimmune-receives-fda-breakthrough-therapy-designation-for-pemvidutide-in-alcohol-use-disorder.html"
+    },
+    {
+     "titlu": "Rezultatele topline RECLAIM, fază 2 (Altimmune, engleză)",
+     "url": "https://ir.altimmune.com/news-releases/news-release-details/altimmune-announces-positive-topline-results-reclaim-phase-2"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/d3c065b5fe2a51d5b42bce5a0f1808c5b73bb942-5472x3648.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a2"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "SUA: rata deceselor prin supradoză a scăzut cu 13% în 2025, la 20,1 la 100.000, dar nu și la vârstnici",
+   "rezumat": "Datele finale NCHS arată 69.391 de decese prin supradoză în 2025, față de 79.384 în 2024; scăderea a fost cea mai mică la persoanele de peste 65 de ani.",
+   "text": "Centrul Național pentru Statistici de Sănătate (NCHS) al CDC a publicat pe 17 decembrie datele finale pentru 2025, relatate de Psychiatric Times pe 21 decembrie. Rata ajustată pe vârstă a deceselor prin supradoză a scăzut de la 23,1 la 20,1 la 100.000 de locuitori, adică aproximativ 13%, iar numărul deceselor de la 79.384 la 69.391. Vârful a fost în 2022, cu 32,6 la 100.000; rata din 2025 rămâne totuși peste cea din 2015 (16,3).\n\nOpioidele sintetice altele decât metadona, categorie care include fentanilul, au rămas cea mai importantă cauză: 11,3 la 100.000 (față de 14,3), adică 37.713 decese (față de 47.735). Heroina a scăzut de la 0,8 la 0,6, psihostimulantele cu potențial de abuz, între care metamfetamina, de la 8,5 la 7,5, iar cocaina de la 6,3 la 5,6. Rata pentru metadonă (0,9 față de 1,0) nu s-a schimbat semnificativ statistic.\n\nScăderea a fost inegală. Cea mai mare reducere relativă a fost la 15–24 de ani (−24,7%, de la 8,5 la 6,4), iar cea mai mică la 65 de ani și peste (−3,7%, de la 13,4 la 12,9), grup în care numărul deceselor a crescut de la 8.195 la 8.330. Cea mai mare rată în 2025 a fost la 35–44 de ani, 37,9 la 100.000. Persoanele din populațiile native americane și native din Alaska au avut cea mai mare rată, 54,4 (creșterea față de 51,6 din 2024 nu este semnificativă statistic), iar autorii notează că subraportarea rasei pe certificatele de deces subestimează probabil rata cu aproximativ 34%.\n\nDin decesele din 2025, 90,1% au fost neintenționate, 6,5% suicid și 2,5% cu intenție nedeterminată. Categoriile de droguri se suprapun, deoarece un deces poate implica mai multe substanțe.",
+   "de_ce_conteaza": "Datele arată că scăderea de după vârful din 2022 continuă, dar nivelul rămâne ridicat, iar vârstnicii și unele minorități nu urmează trendul general. Statisticile privesc Statele Unite și nu pot fi transpuse direct în România.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/us-drug-overdose-death-rate-fell-13-in-2025-according-to-cdc-data",
+    "data": "2026-12-21"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Comunicatul NCHS din 17 decembrie 2026 (engleză)",
+     "url": "https://www.cdc.gov/nchs/pressroom/releases/20261217.html"
+    },
+    {
+     "titlu": "NCHS Data Brief 580 (engleză)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db580.htm"
+    },
+    {
+     "titlu": "NCHS Data Brief 581 (engleză)",
+     "url": "https://www.cdc.gov/nchs/products/databriefs/db581.htm"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/baf6df63b600dd61526eb8e3c231e342f7d119a1-3124x2052.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a3"
+  },
+  {
+   "sectiune": "psihiatrie",
+   "titlu": "Schizofrenia de precizie: simpozion inaugural despre tăierea sinapselor, ținte TMS și teste cognitive",
+   "rezumat": "La primul simpozion dedicat terapiei de precizie în schizofrenie, cercetători din mediul academic și din industrie au prezentat în principal date preliminare: modele pe primate, studii de leziuni, sarcini cognitive și o moleculă în fază 1.",
+   "text": "Psychiatric Times a publicat pe 24 decembrie un rezumat al simpozionului inaugural „Precision Therapeutics for Schizophrenia”, cu accent pe potrivirea tratamentului cu biologia pacientului. Bruno Averbeck (NIMH) a descris, la primate non-umane, o disponibilitate a dopaminei striatale care crește devreme, atinge un maxim în jurul vârstei de 7 ani (echivalentul a 25–30 de ani la om) și apoi scade; tăierea sinaptică ar fi singura modificare legată de adolescență, în timp ce mielinizarea continuă până la 30–40 de ani. El a propus că o tăiere excesivă ar putea produce stări rigide ale cortexului prefrontal asociate cu deliruri persistente.\n\nAndrew Pines (Mass General Brigham/Harvard) a arătat că leziunile care au provocat psihoză au în comun conectivitate cu hipocampul posterior, iar leziunile talamusului medial dorsal au fost legate de deliruri paranoide; scopul este o țintă TMS derivată din date cauzale. Eficacitatea TMS în schizofrenie nu este însă stabilită. Michael Halassa a descris o sarcină de actualizare a convingerilor, corelată cu scorul PANSS pentru deliruri și cu răspunsul la xanomelin-trospiu, și o sarcină de comutare a indiciilor care a separat două subtipuri, diferite în simptomele negative, nu în cele pozitive; el estimează că circa 30% dintre pacienți nu au un medicament suficient de eficient.\n\nAnita Kablinger a spus că testarea farmacogenetică a identificat metabolizări neobișnuite, dar nu cel mai bun tratament. Srihari Gopal (Bristol Myers Squibb) a prezentat un scor compozit exploratoriu cu șase itemi, nepublicat, cu efect numeric mai mare decât scorul total PANSS. OV4071, un activator oral al KCC2 (Ovid Therapeutics), a inversat deficitele sociale induse de fenciclidină la animale, comparabil cu clozapina, și se află în fază 1, fără date de eficacitate la om.",
+   "de_ce_conteaza": "Articolul arată direcția cercetării, nu rezultate gata de practică: aproape tot ce s-a prezentat este exploratoriu, preclinic sau nepublicat, iar autorii citați notează bariere precum calitatea datelor din dosarele electronice. Articolul poartă o dată de modificare (17 decembrie) anterioară datei de publicare.",
+   "loc": "Statele Unite",
+   "sursa": {
+    "nume": "Psychiatric Times",
+    "url": "https://www.psychiatrictimes.com/view/precision-therapeutics-for-schizophrenia-highlights-from-the-inaugural-symposium",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Acoperirea completă a simpozionului (Psychiatric Times, engleză)",
+     "url": "https://www.psychiatrictimes.com/conferences/precision-therapeutics-for-schizophrenia-symposium"
+    },
+    {
+     "titlu": "Creierul adolescentului și schizofrenia: tăiere sinaptică, dopamină, mielină (engleză)",
+     "url": "https://www.psychiatrictimes.com/view/the-adolescent-brain-and-schizophrenia-what-research-reveals-about-pruning-dopamine-and-myelin"
+    },
+    {
+     "titlu": "Mecanisme muscarinice în tratamentul schizofreniei (engleză)",
+     "url": "https://www.psychiatrictimes.com/view/muscarinic-mechanisms-continue-a-new-chapter-in-schizophrenia-treatment"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/0vv8moc6/psychtimes/50a4232a900e81465914cb6bc34d5149b5434826-8736x4896.jpg?w=1200&fit=max&q=75&fm=jpg&bg=ffffff",
+    "credit": "Psychiatric Times"
+   },
+   "id": "a4"
+  },
+  {
+   "sectiune": "psihoterapie",
+   "titlu": "ADHD: un weekend de program pentru cupluri nu a îmbunătățit relația față de lista de așteptare (80 de cupluri)",
+   "rezumat": "Într-un studiu randomizat suedez, programul „You and Me and ADHD”, adaptat într-un singur weekend, nu a produs diferențe în calitatea relației față de lista de așteptare.",
+   "text": "Un studiu randomizat controlat publicat în Cognitive Behaviour Therapy, relatat de PsyPost pe 24 decembrie, a testat o versiune suedeză a programului „You and Me and ADHD”. Autorii, conduși de Therese Anderbro de la Universitatea Stockholm, au inclus 80 de cupluri (160 de participanți, vârsta medie 41 de ani), în care cel puțin un partener avea diagnostic de ADHD; cuplurile erau împreună de circa 11 ani, în medie.\n\nJumătate dintre cupluri au primit programul, iar cealaltă jumătate au fost pe lista de așteptare. Intervenția a însumat opt ore într-un singur weekend și a acoperit efectele ADHD asupra relației, comunicarea, rezolvarea de probleme, gestionarea conflictelor și reglarea emoțională, cu materiale educative și încurajarea de a continua exercițiile. Evaluările s-au făcut înainte, imediat după și la trei luni.\n\nRezultatul principal a fost negativ: nu a existat o diferență semnificativă între grupuri în calitatea relației. La fel, nu au apărut diferențe în stres, depresie, anxietate sau calitatea vieții, generală sau specifică ADHD. Simptomele ADHD au diferit semnificativ, dar în favoarea listei de așteptare, care a avut reduceri mai mari. Satisfacția față de conținut a fost mare. Articolul PsyPost nu raportează mărimi de efect, valori p sau medii exacte.\n\nAutorii menționează ca limite măsurarea prin autoevaluare, urmărirea de numai trei luni și faptul că 20% dintre participanți au încălcat protocolul schimbând medicația sau începând alt tratament psihologic. Versiunea suedeză a fost mai condensată decât cea norvegiană originală, care folosea întâlniri săptămânale și exerciții între sesiuni; autorii sugerează că aceasta ar fi putut reduce oportunitățile de exersare cu sprijin profesionist.",
+   "de_ce_conteaza": "Rezultatul sugerează că o intervenție scurtă, educativă, nu este suficientă pentru a schimba calitatea relației în cuplurile cu ADHD; formatul cu întâlniri repetate rămâne netestat în această comparație. Concluziile se bazează pe relatarea PsyPost, nu pe lectura articolului complet.",
+   "loc": "Suedia",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/can-a-weekend-workshop-ease-adhd-relationship-strain-a-new-clinical-trial-suggests-it-takes-more/",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, în Cognitive Behaviour Therapy (engleză)",
+     "url": "https://doi.org/10.1080/16506073.2026.2758876"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2023/09/couple-talking-on-couch-relationship-communication.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a5"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Aproximativ 22% dintre adulții francezi au halucinații cel puțin lunar, într-un sondaj preînregistrat",
+   "rezumat": "Un sondaj online din Franța arată că experiențele halucinatorii sunt frecvente în populația generală și seamănă, în multe trăsături, cu imageria mentală involuntară.",
+   "text": "Un studiu publicat în Consciousness and Cognition și relatat de PsyPost pe 23 decembrie a comparat halucinațiile cu imageria mentală involuntară într-un sondaj online din Franța. Predicțiile au fost înregistrate public înaintea colectării datelor. Au răspuns 2.368 de adulți vorbitori nativi de franceză; după excluderea celor care au picat testele de atenție sau nu puteau distinge cele două experiențe, au rămas 1.951 (vârsta medie 49 de ani, 53% femei). Circa 5% au declarat o tulburare psihică sau tratament pentru o boală psihică ori neurologică.\n\nAproximativ 22% au raportat cel puțin un tip de halucinație măcar o dată pe lună: 18% auditive și 8% vizuale. Imageria mentală involuntară a fost mai frecventă, cu aproximativ 45% cel puțin lunar (36% auditivă, 26% vizuală). Cei care raportau mai multă imagerie raportau și mai multe halucinații, iar caracteristicile (de pildă claritatea și disconfortul) tindeau să se corespundă. Vârstnicii au raportat mai puține experiențe de ambele feluri; bărbații și femeile nu au diferit la halucinații, iar bărbații au raportat ceva mai rar imagerie, cu efecte mici.\n\nImageria a fost evaluată ca mai vie, mai pozitivă emoțional, mai ușor de modificat și mai ales generată de sine, în timp ce halucinațiile au fost percepute mai des ca venind din exterior. Halucinațiile au fost considerate mai supărătoare în ansamblu, dar diferența a venit din experiențele vizuale; pentru sunete și voci, disconfortul a fost similar, iar impactul asupra vieții de zi cu zi, redus. Ambele erau la fel de greu de ignorat.\n\nLimitele sunt cele ale unui sondaj retrospectiv: amintiri imperfecte, posibila confuzie între cele două experiențe și voluntari online, care nu reprezintă pacienții cu tulburări psihotice.",
+   "de_ce_conteaza": "Rezultatul sprijină ideea că halucinațiile se află pe un continuum cu experiențe obișnuite, dar nu spune nimic despre frecvența lor clinică și nu poate fi folosit pentru diagnostic. Eșantionul provine dintr-un panel online, nu dintr-unul reprezentativ.",
+   "loc": "Franța",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/hallucinations-arent-only-for-people-with-mental-illness-about-1-in-5-adults-report-them-monthly-scientists-find/",
+    "data": "2026-12-23"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, în Consciousness and Cognition (engleză)",
+     "url": "https://doi.org/10.1016/j.concog.2025.103974"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2025/07/eyes.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a6"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "Norvegia: IQ-ul a început să scadă mai devreme, dar mai mulți ani de școală au mascat declinul",
+   "rezumat": "Un studiu PNAS pe datele de recrutare arată că fiii bărbaților cu venituri mari au atins maximul la cohortele născute la sfârșitul anilor 1960, iar cei ai celor cu venituri mici, în jur de 3,4 ani mai târziu.",
+   "text": "Un studiu din PNAS, relatat de PsyPost pe 25 decembrie, propune că „efectul Flynn” (creșterea scorurilor IQ de la o generație la alta) a început să se inverseze mai devreme decât se credea, dar că extinderea școlarizării a ascuns scăderea. Autorii, Bernt Bratsberg și Ole Rogeberg (Centrul Ragnar Frisch) și Anders Fjell și Kristine Walhovd (Universitatea din Oslo), au legat cinci registre norvegiene și au urmărit 25 de cohorte de bărbați născuți între 1967 și 1991. Scorurile provin din testul obligatoriu de la recrutare, în jurul vârstei de 18 ani, convertite pe scala IQ; statutul socioeconomic a fost aproximat prin percentila câștigurilor tatălui. Eșantionul a fost de 579.379 de bărbați, cu 89,6% dintre cei eligibili testați.\n\nPentru cohortele 1967–1977, absolvirea liceului a crescut pe toată scala veniturilor, mai repede în familiile cu venituri mici. Fiii celor mai bine plătiți o treime dintre tați au atins maximul la cohortele de la sfârșitul anilor 1960 și au scăzut înaintea mediei naționale; cei din treimea inferioară au atins maximul la mijlocul anilor 1970, în medie cu 3,4 ani mai târziu. Fiecare an de școală în plus s-a asociat cu aproximativ 4,21 puncte IQ (3,9 după controale, apropiat de circa 3,7 din studiile anterioare cu experimente naturale).\n\nEducația a explicat 22,1% din varianță, mai mult decât toate controalele de sănătate și familie luate împreună fără educație (17,3%); cu ambele, 27,7%. Autorii concluzionează că câștigurile educaționale au mascat un declin de fond care a afectat toate straturile sociale.\n\nStudiul este observațional și include doar bărbați născuți în Norvegia din părinți născuți acolo; nu poate stabili ce provoacă declinul, nu separă abilitățile fluide de cele cristalizate și nu spune nimic despre femei sau despre alte țări.",
+   "de_ce_conteaza": "Rezultatul schimbă interpretarea unei tendințe larg discutate: aparenta stagnare a scorurilor ar putea ascunde un declin început mai devreme. Cauza declinului rămâne necunoscută, iar concluziile se aplică bărbaților norvegieni.",
+   "loc": "Norvegia",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/rising-high-school-attendance-temporarily-masked-an-earlier-decline-in-iq-scores/",
+    "data": "2026-12-25"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, în PNAS (engleză)",
+     "url": "https://doi.org/10.1073/pnas.2536089123"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2024/12/iq-brain-intelligence.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a7"
+  },
+  {
+   "sectiune": "psihologie",
+   "titlu": "China: mindfulness-ul prezice mai puțină utilizare problematică a videoclipurilor scurte, cu efect direct mic",
+   "rezumat": "Un studiu longitudinal pe 364 de elevi, cu două valuri la șase luni distanță, leagă mindfulness-ul mai mare de o utilizare problematică mai mică, parțial prin reducerea părtinirii cognitive negative.",
+   "text": "Un studiu publicat în revista Mindfulness și relatat de PsyPost pe 24 decembrie a urmărit adolescenți din trei școli gimnaziale publice din provincia Hubei, China. Au fost două valuri de chestionare, în septembrie 2024 și martie 2025. La început au răspuns 401 elevi de 12–17 ani, iar la urmărire 364 (vârsta medie 14,23 ani; 177 de băieți și 187 de fete). Cei care au abandonat nu au diferit semnificativ de ceilalți la cele trei măsurători principale, toate prin autoevaluare: mindfulness ca trăsătură, părtinire cognitivă negativă și utilizare problematică a videoclipurilor scurte.\n\nAnaliza a folosit modele cross-lagged, cu control pentru gen. Un nivel mai mare de mindfulness în septembrie a prezis o utilizare problematică mai mică în martie, iar traseul invers nu a fost semnificativ. Părtinirea negativă și utilizarea problematică s-au prezis reciproc, la fel mindfulness-ul și părtinirea negativă. În modelul combinat, efectul direct al mindfulness-ului asupra utilizării problematice a fost mic și a explicat sub 2% din varianță; mediere parțială a fost susținută, prin scăderea părtinirii negative.\n\nAutorii notează limite importante: design observațional, doar două valuri, interval posibil prea scurt (studii anterioare sugerează că legătura dinspre utilizarea problematică spre mindfulness apare după 9–12 luni), autoevaluări fără jurnale obiective de utilizare, control doar pentru gen, nu pentru depresie sau timp petrecut pe ecran, și un eșantion dintr-o singură provincie.",
+   "de_ce_conteaza": "Rezultatul indică o direcție plauzibilă pentru intervenții, dar nu demonstrează că antrenarea mindfulness-ului reduce utilizarea problematică; pentru asta ar fi nevoie de studii randomizate.",
+   "loc": "China",
+   "sursa": {
+    "nume": "PsyPost",
+    "url": "https://www.psypost.org/mindfulness-may-protect-adolescents-from-compulsive-short-video-use/",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, în Mindfulness (engleză)",
+     "url": "https://doi.org/10.1007/s12671-026-02830-w"
+    }
+   ],
+   "imagine": {
+    "url": "https://www.psypost.org/wp-content/uploads/2026/12/teen-meditating.jpg",
+    "credit": "PsyPost"
+   },
+   "id": "a8"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Exa-cel în siclemie: 46 de pacienți fără crize severe cel puțin 12 luni, la 4,6 ani de urmărire medie",
+   "rezumat": "Rezultatele finale ale studiului de fază 3 CLIMB SCD-121 arată o scădere de 93,1% a ratei anuale de crize, dar 8 pacienți au avut recăderi după cel puțin un an fără crize.",
+   "text": "Nature Medicine a publicat rezultatele finale ale studiului de fază 3 CLIMB SCD-121 pentru exagamglogene autotemcel (exa-cel), o terapie genică bazată pe CRISPR-Cas9, conform unui material Medical Xpress din 25 decembrie. Celulele stem ale pacientului sunt recoltate, editate la gena BCL11A pentru a reactiva producția de hemoglobină fetală și reinfuzate. Terapia este aprobată în Germania din 2024.\n\nStudiul a început în 2018 și s-a încheiat în 2024, în 14 centre din șapte țări. Au fost tratați 46 de pacienți de 12–35 de ani, cu siclemie severă și crize dureroase frecvente, cu urmărire medie de 4,6 ani (până la aproximativ șapte); 45 dintre ei s-au înscris într-un studiu de extensie care îi urmărește până la 13 ani. Articolul nu descrie un grup de control.\n\nToți cei 46 au avut cel puțin 12 luni consecutive fără criză severă și fără internări pentru crize în acea perioadă. Rata anuală a crizelor a scăzut cu 93,1%, peste 82% au rămas fără crize pe durata urmăririi, iar timpul mediu fără criză severă a fost de 3,9 ani. Hemoglobina fetală a depășit în medie 40% din hemoglobina totală; distrugerea hematiilor a scăzut, iar funcțiile renală, cardiacă și pulmonară s-au îmbunătățit.\n\nLa 8 pacienți (circa 17%) a apărut o recădere după cel puțin 12 luni fără crize, iar 4 au necesitat internare; episoadele ulterioare au fost mai ușoare, fără transfuzii sau afectare gravă de organ. Complicațiile rare sau tardive continuă să fie monitorizate în extensie.",
+   "de_ce_conteaza": "Datele pe termen lung susțin ideea că editarea genică poate oferi ani de ameliorare în siclemie, dar nu există grup de control, iar tratamentul presupune proceduri complexe și costisitoare; siguranța pe termen foarte lung rămâne în urmărire.",
+   "loc": "Studiu multinațional (7 țări)",
+   "sursa": {
+    "nume": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-crispr-gene-years-relief-severe.html",
+    "data": "2026-12-25"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Articolul original, în Nature Medicine (engleză)",
+     "url": "https://www.nature.com/articles/s41591-026-04802-y"
+    }
+   ],
+   "imagine": null,
+   "id": "a9"
+  },
+  {
+   "sectiune": "medicina",
+   "titlu": "Un vaccin anti-Helicobacter pylori a protejat șoarecii de cancerul gastric, în două studii STM",
+   "rezumat": "Cercetători de la Universitatea Umeå raportează că vaccinarea terapeutică cu proteina de atașare a bacteriei a protejat șoarecii de cancer într-un model experimental; eficacitatea la om este necunoscută.",
+   "text": "Două articole din Science Translational Medicine, relatate de Medical Xpress pe 23 decembrie, descriu o strategie de protecție împotriva îmbolnăvirilor gastrice cauzate de Helicobacter pylori. Prima lucrare arată că anticorpii care blochează atașarea bacteriei protejează împotriva bolii gastrice; a doua, că vaccinarea terapeutică cu proteina de atașare a bacteriei protejează împotriva cancerului gastric în modele preclinice. Echipa este condusă de la Universitatea Umeå (Suedia), cu contribuții de la Universitatea din Göteborg și Institutul Karolinska, și numără peste 70 de coautori din 15 țări.\n\nVaccinul a fost testat numai pe șoareci, într-un model experimental de cancer gastric. Șoarecii vaccinați au avut mai puțină inflamație gastrică și au fost complet protejați de cancer în acest model. Articolul menționează și o constatare observațională la oameni: persoanele cu niveluri mici de anticorpi blocanți au risc mai mare de ulcer și cancer gastric, fără detalii despre dimensiunea sau designul acelui studiu. Nivelurile acestor anticorpi pot varia de până la o sută de ori între persoane.\n\nCancerul gastric provoacă circa un milion de cazuri noi pe an în lume. Cercetătorii consideră că ar putea fi urmate două căi, un vaccin care crește nivelul de anticorpi sau administrarea directă a anticorpilor ca tratament, dar ambele necesită testare la om.",
+   "de_ce_conteaza": "Este un rezultat la animale: vaccinul nu a fost încă administrat la oameni, iar protecția observată la șoareci nu garantează un efect similar la om. Interesul constă în posibilitatea de a ținti atașarea bacteriei, nu doar de a o elimina cu antibiotice.",
+   "loc": "Suedia",
+   "sursa": {
+    "nume": "Medical Xpress",
+    "url": "https://medicalxpress.com/news/2026-12-experimental-vaccine-stomach-cancer.html",
+    "data": "2026-12-23"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul 1: anticorpi care blochează atașarea bacteriei (Science Translational Medicine, engleză)",
+     "url": "https://doi.org/10.1126/scitranslmed.adx0302"
+    }
+   ],
+   "imagine": null,
+   "id": "a10"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "JWST: cinci galaxii la z = 3,74 par să formeze nucleul unui viitor roi de galaxii, în „Bazar”",
+   "rezumat": "O preprintare arXiv descrie un grup de cinci galaxii, văzut la circa 1,7 miliarde de ani după Big Bang, care ar putea deveni cea mai strălucitoare galaxie a unui roi.",
+   "text": "O echipă condusă de Richard Pan (Universitatea Tufts) a descris, într-o preprintare arXiv postată pe 8 decembrie și prezentată de Phys.org pe 24 decembrie, un grup de galaxii din imaginile în infraroșu apropiat ale telescopului spațial James Webb în câmpul roiului Abell S1063, al cărui câmp gravitațional acționează ca lentilă. Grupul, numit „Bazaar”, este la redshift z = 3,74, adică la aproximativ 1,7 miliarde de ani după Big Bang.\n\nCele cinci galaxii (GLIMPSE-12645, 12654, 12656, 12657 și 12658) se află într-o regiune de circa 30 de kiloparseci (aproximativ 98.000 de ani-lumină); celelalte patru sunt la mai puțin de 17 kiloparseci de cea mai strălucitoare, GLIMPSE-12658. Spectrele JWST au confirmat trei membri, iar galaxia centrală are doar un redshift provizoriu. Membrii diferă: una formează stele și are o posibilă coadă de material smuls, alta este mică, prăfoasă, fără formare de stele și cu semne de gaură neagră activă, alta bogată în gaz formează stele și poate fuziona cu galaxia centrală, iar a patra este de masă mică și a încetat să formeze stele.\n\nAutorii interpretează grupul drept un posibil „proto-BCG”, adică germenul unei galaxii dominante dintr-un roi. Masa stelară totală și rata de formare a stelelor sugerează că sistemul ar putea fi tipic, nu excepțional. Două dintre cele cinci galaxii mai au nevoie de confirmare spectroscopică, iar interpretarea este provizorie; autorii propun observații cu spectroscopie integrală de câmp, cu ALMA și în raze X sau prin efectul Sunyaev–Zel'dovich pentru a testa dacă fazele galaxiilor sunt legate.",
+   "de_ce_conteaza": "Astfel de sisteme sunt greu de găsit, deoarece cele cunoscute anterior au fost identificate prin nucleele lor strălucitoare. Lucrarea este o preprintare, deci nu a trecut încă prin evaluare de către specialiști.",
+   "loc": "Statele Unite (Universitatea Tufts)",
+   "sursa": {
+    "nume": "Phys.org",
+    "url": "https://phys.org/news/2026-12-jwst-bazaar-group-early-galaxies.html",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Preprintarea „GLIMPSE-D: the Bazaar Proto-BCG at z=3.74” (arXiv, engleză)",
+     "url": "https://doi.org/10.48550/arXiv.2612.13863"
+    }
+   ],
+   "imagine": null,
+   "id": "a11"
+  },
+  {
+   "sectiune": "stiinta",
+   "titlu": "Pupilele verticale nu sunt legate de prădarea din ambuscadă, arată un studiu pe 721 de specii de mamifere",
+   "rezumat": "Un studiu din Proceedings of the Royal Society B nu găsește legătură între pupilele verticale și ambuscadă sau lumina puternică; ele apar la mamifere nocturne mici, cu orbite orientate vertical.",
+   "text": "O explicație răspândită spune că pupilele verticale ajută prădătorii care dau iama din ambuscadă. Un studiu din Proceedings of the Royal Society B, relatat de Phys.org pe 24 decembrie, nu o susține. Jesse Parsons, cercetător independent din Sydney, și John Morris (Spitalul Westmead, New South Wales) au examinat fotografii și descrieri publicate pentru 721 de specii de mamifere terestre, clasificându-le după forma pupilei (cerc, fantă verticală, formă orizontală sau oval vertical) și corelând-o cu dieta, modul de hrănire, activitatea, mărimea corpului și orientarea orbitelor.\n\nPupilele verticale nu au fost mai frecvente la prădătorii din ambuscadă, iar multe erau la erbivore. Studiul nu a găsit sprijin pentru asocierea cu expunerea la lumină puternică. Printre mamiferele nocturne, cele cu pupile verticale tindeau să fie mai mici și să aibă orbitele orientate mai vertical.\n\nEchipa a mai folosit un model computerizat al ochiului pisicii domestice, cu trasare de raze. La lumina crepusculului, pupila verticală și-a păstrat aproape toată captarea de lumină laterală pe măsură ce se îngusta, în timp ce o pupilă circulară a captat cu 11% mai puțină. Autorii propun că pupilele verticale ar putea îmbunătăți vederea periferică la lumină slabă.\n\nLimitele sunt notate în articol: explicațiile despre ambuscadă și lumină au fost testate cu date observaționale din fotografii și descrieri, iar ipoteza vederii periferice vine dintr-un model de calculator, netestat pe animale vii.",
+   "de_ce_conteaza": "Rezultatul pune sub semnul întrebării o explicație clasică din biologia evoluționistă, dar propune o alternativă care încă nu a fost verificată experimental pe animale vii.",
+   "loc": "Australia",
+   "sursa": {
+    "nume": "Phys.org",
+    "url": "https://phys.org/news/2026-12-mammals-vertical-pupils-species-explanations.html",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Studiul original, în Proceedings of the Royal Society B (engleză)",
+     "url": "https://dx.doi.org/10.1098/rspb.2026.0990"
+    }
+   ],
+   "imagine": null,
+   "id": "a12"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Nisa: Mamac se redeschide parțial după aproape trei ani, cu circa o sută de lucrări",
+   "rezumat": "Mamac a revenit pe 22 decembrie cu o expunere de circa 100 de lucrări pe șase teme, în plină dispută cu arhitectul inițial al renovării.",
+   "text": "Muzeul de Artă Modernă și Contemporană din Nisa (Mamac), inaugurat în 1990, s-a redeschis parțial pe 22 decembrie, după o închidere începută în ianuarie 2024, relatează The Art Newspaper. Colecția are peste 1.400 de lucrări ale a circa 370 de artiști. Noua expunere însumează aproximativ o sută de lucrări, grupate în șase teme pe două niveluri, și include două împrumuturi, între care „Dauphine” de César, așezată alături de un video de Yuyan Wang.\n\nRedeschiderea parțială a venit mai devreme decât se anunțase. Primarul Éric Ciotti, ales în martie 2026, a optat pentru ea în loc de o închidere mai lungă, în așteptarea renovării. Reprezentanți ai sindicatului CGT au invocat îngrijorări privind starea clădirii, standardele de conservare, accesibilitatea și implicarea personalului în decizii; directoarea muzeului, Céline Kopp, a spus că prioritatea a fost siguranța operelor și a vizitatorilor.\n\nArhitectul inițial, João Luís Carrilho da Graça, a fost demis de oraș în februarie 2025, care a invocat că propunerea sa s-a îndepărtat prea mult de temă; el a contestat decizia și a cerut despăgubiri la tribunalul administrativ din Nisa, potrivit Le Monde. Renovarea este condusă acum de Freaks Architecture, al cărui cofondator, Guillaume Aubry, a numit redeschiderea un „miracol de Crăciun”. Bugetul renovării nu a fost făcut public.\n\nRestul lucrărilor, inclusiv un parc de sculptură, ar urma să înceapă în 2029 și să dureze aproximativ doi ani. Muzeul face parte din Promenade du Paillon, un proiect de parc urban de 20 de hectare.",
+   "de_ce_conteaza": "Redeschiderea parțială readuce colecția în fața publicului, dar renovarea rămâne neterminată și litigioasă, iar costul nu este cunoscut.",
+   "loc": "Nisa, Franța",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/22/nices-contemporary-art-museum-reopens-following-controversial-redevelopment",
+    "data": "2026-12-22"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Cele mai bune expoziții ale anului 2026, în The Art Newspaper (engleză)",
+     "url": "https://www.theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/e6cba524f6fe6b1258ac97984e9db53e28ca1116-2361x1553.jpg?rect=0,69,2361,1417&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a13"
+  },
+  {
+   "sectiune": "arta",
+   "titlu": "Fitzwilliam Museum atribuie lui Rossetti „Helen of Troy”, portret al muzei Annie Miller, socotit copie",
+   "rezumat": "Muzeul din Cambridge a reatribuit lucrarea, catalogată drept „The Flaming Heart” și socotită copie, pictorului prerafaelit Dante Gabriel Rossetti.",
+   "text": "Fitzwilliam Museum din Cambridge atribuie acum lui Dante Gabriel Rossetti o lucrare din 1863 catalogată până acum drept „The Flaming Heart” și socotită copie după Rossetti. Muzeul a redenumit-o „Helen of Troy”, relatează Gareth Harris în The Art Newspaper pe 24 decembrie. Pânza este un portret al lui Annie Miller, muză victoriană care fusese în adolescență servitoare și chelneriță. Atribuirea îi aparține curatoarei Jan Marsh.\n\nLucrarea fusese atribuită, când Fitzwilliam a achiziționat-o în 1937, lui Charles Fairfax Murray. Argumentele reatribuirii sunt tușa, similară cu cea a versiunii de la Kunsthalle Hamburg și „diferită de orice a produs Murray”, precum și suporturile identice ale celor două panouri. Versiunea din Hamburg a fost pictată în 1863, a părăsit atelierul lui Rossetti la sfârșitul acelui an și a ajuns direct la un întreprinzător din Manchester.\n\nPotrivit articolului, versiunea de la Fitzwilliam ar fi apărut la o casă de licitații de pe coasta de sud a Angliei la începutul anilor 1920; Miller locuia în aceeași zonă, iar lucrarea ar fi putut fi un cadou de nuntă cu ocazia căsătoriei ei cu căpitanul Thomas Thomson, ipoteză neconfirmată. Ulterior, a fost cumpărată de Charles Shannon și Charles de Sousy Ricketts, care și-au lăsat colecția prin testament muzeului.\n\nLucrarea este expusă în „A Call to Art: William Morris and the Pre-Raphaelites”, până pe 3 mai 2027. Marsh spune că nu a primit reacții de la specialiști în prerafaeliți și că nimeni nu a respins încă atribuirea.",
+   "de_ce_conteaza": "Este o atribuire nouă, făcută de muzeul-deținător, care nu a fost încă supusă criticii specialiștilor; pe ea se sprijină în prezent doar argumentele curatoarei.",
+   "loc": "Cambridge, Marea Britanie",
+   "sursa": {
+    "nume": "The Art Newspaper",
+    "url": "https://www.theartnewspaper.com/2026/12/24/was-painting-newly-attributed-to-dante-gabriel-rossetti-a-wedding-gift-to-his-muse",
+    "data": "2026-12-24"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Cele mai bune expoziții ale anului 2026, în The Art Newspaper (engleză)",
+     "url": "https://www.theartnewspaper.com/2026/12/22/best-exhibitions-of-2026-and-one-of-the-worst"
+    }
+   ],
+   "imagine": {
+    "url": "https://cdn.sanity.io/images/cxgd3urn/production/8574a3ef3eb04aea06a16634ba5c28be0616530f-7174x8563.jpg?rect=0,1111,7174,4304&w=1200&h=720&q=85&fit=crop&auto=format",
+    "credit": "The Art Newspaper"
+   },
+   "id": "a14"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Snøhetta și Batlleiroig proiectează Liceu Mar, spațiu pentru operă și spațiu public pe malul Barcelonei",
+   "rezumat": "Echipa a câștigat un concurs internațional cu 55 de propuneri, cu proiectul „Ona de Llum” pentru Moll d'Espanya din Port Vell.",
+   "text": "Echipa condusă de Snøhetta și Batlleiroig a fost aleasă pentru a proiecta Liceu Mar, un loc cultural și un spațiu public pe malul Barcelonei, aflat într-un parteneriat între Gran Teatre del Liceu și Portul Barcelona, relatează ArchDaily pe 23 decembrie. Amplasamentul este Moll d'Espanya, în Port Vell, lângă centrul istoric, parte din a doua mare transformare a zonei portuare.\n\nÎntreaga zonă de dezvoltare are 46.000 de metri pătrați, iar clădirea culturală va ocupa 10–15% din ea. Concursul internațional de arhitectură și urbanism a primit 55 de propuneri; cinci echipe au fost invitate să-și prezinte proiectele anonim, iar propunerea câștigătoare se numește „Ona de Llum” („Unda de lumină”). Criteriile au inclus calitatea arhitecturală, experiența utilizatorilor, confortul și accesibilitatea, cerințele acustice ale sălii de spectacole, sistemele audiovizuale și inovația.\n\nProgramul prevede un Centru Internațional pentru Opera Nouă, activități educative și pentru familii prin Petit Liceu, un sezon regulat de dans și un program de operă în mai multe formate. Portul Barcelonei va gestiona transformarea spațiului public, iar Barcelona d'Infraestructures Municipals (BIMSA) va conduce construcția clădirii culturale, în baza unui acord între Primăria Barcelonei și Liceu. Anunțul coincide cu anul în care Barcelona este Capitala Mondială a Arhitecturii 2026.\n\nArticolul nu indică bugetul, datele de început și de final ale construcției, înălțimea clădirii și capacitatea sălii.",
+   "de_ce_conteaza": "Proiectul leagă o instituție culturală de redesenarea malului unui port, dar fără buget și calendar publicat este încă o intenție de proiectare, nu o clădire cu termen de livrare.",
+   "loc": "Barcelona, Spania",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190751/snohetta-and-batlleiroig-to-design-liceu-mar-opera-venue-and-public-space-on-barcelonas-waterfront",
+    "data": "2026-12-23"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Barcelona: un nou local pe malul mării și un muzeu viitor la Istanbul, în revista săptămânii ArchDaily (engleză)",
+     "url": "https://www.archdaily.com/1190788/barcelonas-new-waterfront-venue-and-istanbuls-upcoming-museum-this-weeks-review"
+    },
+    {
+     "titlu": "Noutăți de arhitectură, ArchDaily (engleză)",
+     "url": "https://www.archdaily.com/architecture-news"
+    }
+   ],
+   "imagine": {
+    "url": "https://images.adsttc.com/media/images/6b2b/353f/70ad/ec54/dd7e/f8a1/large_jpg/snohetta-and-batlleiroig_4.jpg?1797993829",
+    "credit": "ArchDaily"
+   },
+   "id": "a15"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "New York: Fifth Avenue între străzile 40 și 60 primește trotuare de 22 de picioare și bandă de bicicliști",
+   "rezumat": "Primăria și NYC DOT au prezentat designul semnat Field Operations pentru Fifth Avenue între străzile 40 și 60, cu finalizare estimată în vara anului 2032.",
+   "text": "Primarul Zohran Kwame Mamdani și Departamentul de Transport al orașului New York (NYC DOT) au prezentat versiunea actualizată a proiectului pentru Fifth Avenue din Manhattan, relatează ArchDaily pe 22 decembrie. Designul este semnat de Field Operations, numit conducător al proiectării în 2023, și continuă inițiativa „Future of Fifth”, lansată în 2022.\n\nProiectul acoperă 20 de străzi, între străzile 40 și 60, și leagă Bryant Park de Central Park. Prevede o bandă de bicicliști protejată pe sensul sudic, la nivelul trotuarului, care completează o lacună din rețeaua de biciclete din Midtown, sute de copaci noi, mai multe zone plantate și locuri de ședere. Sunt planificate două benzi dedicate autobuzelor, care deservesc circa 121.000 de călători pe zi, și mai puține benzi pentru traficul general. Trotuarele se lărgesc de la 15 la aproximativ 22 de picioare pe fiecare parte; pietonii reprezintă peste două treimi din traficul de pe coridor.\n\nFaza de proiectare ar urma să se încheie în vara anului 2028, iar construcția în vara anului 2032. Articolul nu menționează costul. Proiectul se înscrie într-un cadru mai larg, Planul pentru străzi 2027–2031, și alte intervenții, precum redesenarea Park Avenue (proiect Starr Whitehouse, pe 11 străzi, între 46 și 57) și noua fază din Court Street și Cadman Plaza West din Brooklyn.",
+   "de_ce_conteaza": "Este una dintre cele mai vizibile străzi comerciale din lume; calendarul lung (finalizare în 2032) și absența unui cost public arată că este încă o etapă de proiectare.",
+   "loc": "New York, Statele Unite",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190692/new-york-city-unveils-updated-design-for-manhattans-fifth-avenue-by-field-operations",
+    "data": "2026-12-22"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Noutăți de arhitectură, ArchDaily (engleză)",
+     "url": "https://www.archdaily.com/architecture-news"
+    }
+   ],
+   "imagine": null,
+   "id": "a16"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Alvisi Kirimoto și Perkins&Will proiectează prima fază a școlii African SOUP din Uganda, din cărămidă locală",
+   "rezumat": "Fundația Andrea Bocelli construiește în Namutumba un campus a cărui primă fază, de 850 m², ar urma să fie gata în aprilie 2027.",
+   "text": "Alvisi Kirimoto și Perkins&Will proiectează prima fază a școlii African SOUP din Nabikabala, districtul Namutumba, în estul Ugandei, pentru Fundația Andrea Bocelli (ABF), în parteneriat cu organizația The African SOUP, potrivit ArchDaily din 21 decembrie. Planul general a fost realizat de Perkins&Will în 2023, prin programul Social Purpose, care alocă 1% din resursele anuale de proiectare. Lucrările pe campus au început în 2024, iar prima fază este programată pentru aprilie 2027.\n\nPrima fază are 850 m² construiți pe un teren de 2.500 m². Programul cuprinde Mwogo, un spațiu public circular acoperit, o agora umbrită și un amfiteatru în trepte, o sală polivalentă pentru muzică și teatru, birouri administrative, un punct de prim ajutor și infrastructură nouă de electricitate, apă și conectivitate digitală. Planul general include un coridor verde de peste 8.000 m².\n\nMaterialele includ cărămizi arse, procurate local. Mai mult de jumătate dintre muncitorii din construcție provin din satele învecinate, iar echipele au consultat locuitori, profesori, personalul școlii și constructori în timpul proiectării. Campusul va include ulterior internate separate pentru băieți și fete, o casă pentru oaspeți, facilități sportive, bibliotecă, sală de mese cu bucătărie, pavilioane de predare și spații pentru educația timpurie. Articolul nu indică capacitatea școlii.",
+   "de_ce_conteaza": "Este un proiect în execuție, nu o clădire încheiată: interesul său stă în folosirea materialelor și a forței de muncă locale, dar rezultatul se va putea judeca după finalizarea din 2027.",
+   "loc": "Namutumba, Uganda",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190616/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda",
+    "data": "2026-12-21"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Noutăți de arhitectură, ArchDaily (engleză)",
+     "url": "https://www.archdaily.com/architecture-news"
+    }
+   ],
+   "imagine": {
+    "url": "https://images.adsttc.com/media/images/6b28/e7e9/5068/a63b/4bff/2d37/large_jpg/alvisi-kirimoto-and-perkins-and-will-design-first-phase-of-abf-african-soup-school-in-uganda_3.jpg?1797842929",
+    "credit": "ArchDaily"
+   },
+   "id": "a17"
+  },
+  {
+   "sectiune": "arhitectura",
+   "titlu": "Premiul Rogelio Salmona: 17 finaliști pentru spații deschise și colective, din cinci țări",
+   "rezumat": "A cincea ediție, cu tema „Spații care ne unesc”, are finaliști din Mexic, Colombia, El Salvador, Venezuela și Brazilia; câștigătorii se anunță în aprilie 2027.",
+   "text": "Fundația Rogelio Salmona a anunțat 17 finaliști pentru a cincea ediție a Premiului Latino-American de Arhitectură Rogelio Salmona, cu tema „Espacios que nos unen” („Spații care ne unesc”), relatează ArchDaily pe 22 decembrie. Premiul colombian a fost creat în 2011 și distinge lucrări construite din America Latină și Caraibe care au spații deschise și colective; pot candida arhitecți, birouri, entități publice, persoane și colective. Ediția include și inițiativa „Confluencias Urbanas”, o serie de întâlniri și conversații în regiune.\n\nCei 17 finaliști provin din cinci țări: opt din Colombia, șase din Mexic și câte unul din El Salvador, Venezuela și Brazilia. Printre ei sunt Parque Xicoténcatl din Tijuana (2020), Parque Lineal Gran Canal din Ciudad de México (2020), Planul-cadru al Parque Cuscatlán din San Salvador (2019), Anexo Casa de Todos din Caracas (2020), Tropicario Jardín Botánico din Bogotá (2020), Cinemateca din Bogotá (Colectivo720, 2019) și Cais do Sertão din Recife (Brasil Arquitetura, 2018). Lucrările datează din 2013 până în 2020.\n\nCâștigătorii vor fi anunțați în aprilie 2027, ca parte a centenarului nașterii lui Rogelio Salmona. Lista nu include proiecte din afara a cinci țări, iar articolul notează o neconcordanță de credit pentru Parque Xicoténcatl, atribuit titlului Taller Capital, dar cu legenda foto care numește alți autori.",
+   "de_ce_conteaza": "Lista finaliștilor arată accentul pus pe spațiul public în arhitectura regională, dar este doar prima etapă: premiile se decid abia în 2027.",
+   "loc": "America Latină",
+   "sursa": {
+    "nume": "ArchDaily",
+    "url": "https://www.archdaily.com/1190614/the-rogelio-salmona-latin-american-architecture-award-announces-17-finalists-fostering-open-and-collective-spaces",
+    "data": "2026-12-22"
+   },
+   "alte_surse": [],
+   "trimiteri": [
+    {
+     "titlu": "Noutăți de arhitectură, ArchDaily (engleză)",
+     "url": "https://www.archdaily.com/architecture-news"
+    }
+   ],
+   "imagine": {
+    "url": "https://images.adsttc.com/media/images/6b28/63a2/5068/a63b/4bff/2d18/large_jpg/rogelio-salmona-award-2026_1.jpg?1797809129",
+    "credit": "ArchDaily"
+   },
+   "id": "a18"
+  }
+ ],
+ "versiune": "79aba13681cd"
+}
